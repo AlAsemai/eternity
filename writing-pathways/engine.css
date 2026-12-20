@@ -1,0 +1,27 @@
+.wp{--bg:light-dark(#fff,#10163a);--ink:light-dark(#17204a,#eef1ff);--soft:light-dark(#eaf5fd,#1c2557);--line:light-dark(#8592b8,#6d7bb5);--mute:light-dark(#4c567c,#b9c2e8);--act:light-dark(#1f3fae,#a9c4ff);--on:light-dark(#fff,#10163a);--sun:light-dark(#ffd65a,#6b5310);--good:light-dark(#0b6b4f,#7fe3bf);--bad:light-dark(#b3261e,#ffb1a6);background:var(--bg);color:var(--ink);font:17px/1.55 Rubik,system-ui,sans-serif}
+.wp *{box-sizing:border-box;min-width:0}.wp h1,.wp h2,.wp h3,.wp p{margin:0}.wp h1,.wp h2,.wp h3{font-weight:600;line-height:1.15}.wp h2{font-size:30px;outline:0}.wp h3{font-size:19px;line-height:1.3}
+.wp button,.wp input,.wp textarea{font:inherit;color:inherit}
+.wp button{min-height:44px;border-radius:12px;border:1.5px solid var(--line);background:transparent;padding:8px 16px;cursor:pointer}
+.wp :focus-visible{outline:3px solid var(--act);outline-offset:2px}
+.wp input,.wp textarea{background:var(--bg);border:1.5px solid var(--line);border-radius:12px;padding:9px 12px;min-height:44px;width:100%}
+.wp button.main{background:var(--act);color:var(--on);border-color:var(--act);font-weight:500}
+.wp .sky{position:relative;height:310px;overflow:hidden;color:#17204a;background:linear-gradient(#8ed3fb,#e4f6ff)}
+.wp .sky[data-s="0"]{background:linear-gradient(#ffb38a,#ffe7bd)}.wp .sky[data-s="2"]{background:linear-gradient(#4db5f3,#bfe8ff)}.wp .sky[data-s="3"]{background:linear-gradient(#ff9b62,#ffd894)}.wp .sky[data-s="4"]{background:linear-gradient(#131c52,#4455a8)}.wp .sky[data-s="4"] .top{color:#fff}
+.wp .top{position:relative;z-index:2;max-width:900px;margin:auto;padding:22px 20px 0}.wp .top h1{font-size:clamp(30px,7vw,44px)}
+.wp .sky>svg.land{position:absolute;inset:auto 0 0;width:100%;height:170px}.wp .sky>svg.mot{position:absolute;bottom:92px;height:112px;width:130px;transform:translateX(-50%);transition:left .7s}
+.wp nav{position:absolute;z-index:2;inset:auto 0 12px;max-width:900px;margin:auto;display:grid;grid-template-columns:repeat(5,minmax(0,1fr))}
+.wp nav button{border:0;padding:0;display:grid;justify-items:center;gap:4px;font-size:14px;font-weight:500;color:#fff}.wp nav i{width:34px;height:34px;border-radius:50%;background:#fff;color:#17204a;display:grid;place-items:center;font-style:normal;font-weight:600}
+.wp nav button[aria-current] i{background:#ffd65a;box-shadow:0 0 0 4px #fff}.wp nav .ok i{background:#bff0dc}.wp nav button:focus-visible{outline-color:#fff}
+.wp main{max-width:900px;margin:auto;padding:28px 20px 40px;display:grid;grid-template-columns:minmax(0,1fr);gap:20px}.wp .lead{max-width:62ch;margin-top:8px}
+.wp .row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.wp .chip[aria-pressed=true]{background:var(--act);color:var(--on);border-color:var(--act)}
+.wp .box{background:var(--soft);border-radius:18px;padding:18px;display:grid;gap:12px}.wp .model{display:block;white-space:pre-line;font-size:18px;line-height:1.75}.wp mark{background:none;color:inherit;border-radius:5px;padding:2px 0}.wp mark.on{background:var(--sun);font-weight:500}
+.wp .src{white-space:pre-line}.wp summary{cursor:pointer;font-weight:500;min-height:44px;padding:8px 0}
+.wp .item{display:grid;gap:8px}.wp .item label{font-weight:500}.wp .item textarea{resize:vertical;min-height:84px;display:block}
+.wp .hint{font-size:15px;color:var(--mute)}.wp .bad{color:var(--bad);font-size:15px}.wp .good{color:var(--good)}.wp .ideas button{min-height:40px;padding:5px 12px;font-size:15px}
+.wp .q button.r{border:2px solid var(--good);color:var(--good);font-weight:500}.wp .q button.w{border:2px solid var(--bad);color:var(--bad)}.wp .q .row button{text-align:left}
+.wp .bank{position:sticky;bottom:0;background:var(--bg);padding:10px 0;border-top:1.5px solid var(--line);display:flex;gap:8px;overflow-x:auto;z-index:3}.wp .bank button{flex:none;background:var(--soft)}
+.wp .para{white-space:pre-line;font-size:18px;line-height:1.7;overflow-wrap:anywhere}.wp .fix{display:grid;grid-template-columns:1fr auto;gap:12px;align-items:center}
+.wp .tick{display:flex;gap:12px;align-items:center;min-height:44px}.wp .tick input{width:24px;height:24px;min-height:0;flex:none;accent-color:var(--act)}
+.wp .foot{display:flex;justify-content:space-between;gap:10px;padding-top:6px}
+@media(prefers-reduced-motion:reduce){.wp *{transition:none!important}}
+.wp .item textarea{scroll-margin-bottom:90px}
