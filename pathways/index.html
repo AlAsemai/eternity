@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Speak and write pathways</title>
+<meta name="claude:search" content="Guided speaking and writing pathways for English learners on six common topics: last summer, the future, a memorable journey, a person I admire, my hometown and my hobby. Each topic has six steps: read a model, plan ideas, practise grammar, write a paragraph, check it, then speak with a cue card and timer. A sky scene moves from sunrise to night as students progress. Also: IELTS speaking part 2 practice, process writing scaffold, writing worksheet.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#10163a);--ink:light-dark(#17204a,#eef1ff);--soft:light-dark(#eaf5fd,#1c2557);--line:light-dark(#8592b8,#6d7bb5);--mute:light-dark(#4c567c,#b9c2e8);--act:light-dark(#1f3fae,#a9c4ff);--on:light-dark(#fff,#10163a);--sun:light-dark(#ffd65a,#6b5310);--good:light-dark(#0b6b4f,#7fe3bf);--bad:light-dark(#b3261e,#ffb1a6)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Rubik,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,p{margin:0}h1,h2,h3{font-weight:600;line-height:1.1}h2{font-size:30px;outline:0}h3{font-size:19px;line-height:1.3}
+button,input,textarea{font:inherit;color:inherit}
+button{min-height:44px;border-radius:12px;border:1.5px solid var(--line);background:transparent;padding:8px 16px;cursor:pointer}
+:focus-visible{outline:3px solid var(--act);outline-offset:2px}
+input,textarea{background:var(--bg);border:1.5px solid var(--line);border-radius:12px;padding:9px 12px;min-height:44px;width:100%}
+.main{background:var(--act);color:var(--on);border-color:var(--act);font-weight:500}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>
+#sky{position:relative;height:320px;overflow:hidden;background:linear-gradient(var(--a),var(--b));color:#17204a}
+#sky[data-s="0"]{--a:#ffb38a;--b:#ffe7bd}#sky[data-s="1"]{--a:#8ed3fb;--b:#dff4ff}#sky[data-s="2"]{--a:#4db5f3;--b:#bfe8ff}#sky[data-s="3"]{--a:#f7c56a;--b:#ffeab8}#sky[data-s="4"]{--a:#ff9b62;--b:#ffd894}#sky[data-s="5"]{--a:#131c52;--b:#4455a8}
+#sky[data-s="5"] .top{color:#fff}
+.top{position:relative;z-index:2;max-width:900px;margin:auto;padding:16px 20px 0}
+.back{color:inherit;font-weight:500;display:inline-block;min-height:32px}
+h1{font-size:clamp(28px,6.4vw,44px);max-width:16ch;margin-top:4px}
+#orb{position:absolute;width:60px;height:60px;border-radius:50%;background:#fff3b0;box-shadow:0 0 0 14px #fff3b055;transform:translate(-50%,0);transition:left .7s,top .7s}
+#sky[data-s="5"] #orb{background:#f4f1dc;box-shadow:inset -14px -6px 0 #cfcdbd}
+#sky svg{position:absolute;inset:auto 0 0;width:100%;height:170px}
+#stars{opacity:0}#sky[data-s="5"] #stars{opacity:1}
+nav{position:absolute;z-index:2;inset:auto 0 12px;max-width:900px;margin:auto;display:grid;grid-template-columns:repeat(6,minmax(0,1fr))}
+nav button{border:0;padding:0;display:grid;justify-items:center;gap:4px;font-size:13px;font-weight:500;color:#fff}
+nav i{width:34px;height:34px;border-radius:50%;background:#fff;color:#17204a;display:grid;place-items:center;font-style:normal;font-weight:600}
+nav button[aria-current] i{background:#ffd65a;box-shadow:0 0 0 4px #fff}nav .ok i{background:#bff0dc}
+nav button:focus-visible{outline-color:#fff}
+</style>
+<header id="sky" data-s="1"><div class="top" id="top"><h1>Speak and write</h1></div>
+<div id="orb"></div>
+<svg viewBox="0 0 900 170" preserveAspectRatio="none" aria-hidden="true">
+<g id="stars" fill="#fff"><circle cx="90" cy="18" r="2"/><circle cx="260" cy="36" r="2"/><circle cx="420" cy="10" r="2"/><circle cx="590" cy="30" r="2"/><circle cx="760" cy="22" r="2"/></g>
+<path d="M0 78Q130 20 270 66T560 52T900 70V170H0z" fill="#6f8fb0"/><path d="M0 96Q200 52 420 92T900 84V170H0z" fill="#3f6590"/><path d="M0 112Q240 88 480 108T900 102V170H0z" fill="#24407a"/>
+<path d="M0 119Q225 111 450 115T900 112" fill="none" stroke="#f4d79a" stroke-width="7"/></svg>
+<nav id="nav" aria-label="Steps"></nav></header>
+<style>
+main{max-width:900px;margin:auto;padding:28px 20px 40px;display:grid;gap:20px}
+.lead{max-width:62ch;margin-top:8px}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.chip[aria-pressed=true]{background:var(--act);color:var(--on);border-color:var(--act)}
+.box{background:var(--soft);border-radius:18px;padding:18px;display:grid;gap:12px}
+.model{font-size:19px;line-height:1.8;display:block}.model mark{background:none;color:inherit;border-radius:5px;padding:2px 0}
+.model[data-h=t] .t,.model[data-h=f] .f,.model[data-h=v] .v{background:var(--sun);font-weight:500}
+.part{display:grid;grid-template-columns:84px 1fr;gap:12px;padding:8px 0}.part b{font-weight:600}
+.item{display:grid;gap:8px}.item label{font-weight:500}.item textarea{resize:vertical;min-height:64px;display:block}
+.own input{flex:1 1 180px;width:auto}
+.hint{font-size:15px;color:var(--mute)}.bad{color:var(--bad);font-size:15px}.good{color:var(--good)}
+.q button.r{border:2px solid var(--good);color:var(--good);font-weight:500}.q button.w{border:2px solid var(--bad);color:var(--bad)}
+.bank{position:sticky;bottom:0;background:var(--bg);padding:10px 0;border-top:1.5px solid var(--line);display:flex;gap:8px;overflow-x:auto;z-index:3}.bank button{flex:none;background:var(--soft)}
+.para{font-size:19px;line-height:1.7;overflow-wrap:anywhere}
+.fix{display:grid;grid-template-columns:1fr auto;gap:12px;align-items:center}
+.tick{display:flex;gap:12px;align-items:center;min-height:44px}.tick input{width:24px;height:24px;min-height:0;flex:none;accent-color:var(--act)}
+.foot{display:flex;justify-content:space-between;gap:10px;padding-top:6px}
+.cue{border:2px dashed var(--line);border-radius:18px;padding:18px;display:grid;gap:8px}.cue ul,.say ul{margin:0;padding-inline-start:22px}
+.clock{font-size:64px;font-weight:600;line-height:1;font-variant-numeric:tabular-nums}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px}
+.card{background:var(--soft);border-radius:18px;padding:18px;display:grid;gap:8px;align-content:start;color:inherit;text-decoration:none}
+.card:hover{outline:2px solid var(--act)}.tag{font-size:14px;color:var(--mute)}.go{color:var(--act);font-weight:500}
+@media(min-width:720px){.item.act{grid-template-columns:220px 1fr;gap:6px 16px}.item.act>:nth-child(n+2){grid-column:2}}
+</style>
+<main id="app"></main>
+<script>{
+const $=i=>document.getElementById(i),esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const ROUTINE='https://tools.alasemai.com/english/my-daily-routine.html',GOAL=80,KEY='pathways-v1';
+const BASE=[
+[/^[a-z]/,'Start with a capital letter.'],
+[/[^.!?]$/,'Add a full stop at the end.'],
+[/(^|[^.\w])i(?![.\w])/,'Write “I” as a capital letter.']];
+const PAST=[
+[/\bdid(?:n[’']t| not) (?:went|saw|had|ate|came|took|made|got|bought|swam|ran|met|knew|wrote|felt|left|visited|played|travelled|stayed|enjoyed|watched|liked|wanted|walked|helped)\b/i,'After did or didn’t, use the simple verb (didn’t go, not didn’t went).'],
+[/\b(?:goed|buyed|eated|swimmed|taked|maked|seed|comed|runned|meeted|writed|drinked|catched|teached|thinked|bringed|leaved|feeled|sleeped|gived|finded|telled|sayed|payed|staied|studyed|drived|flyed|sitted|losed)\b/i,'Check the past form of this verb (go → went, buy → bought, eat → ate).'],
+[/\b(?:I|we|they|he|she) (?:was|were) (?:go|went|play|played|visit|visited|travel|travelled|see|saw|swim|swam|have|had|stay|stayed|eat|ate|drive|drove|arrive|arrived)\b/i,'Don’t use was or were before another verb (I went, not I was went).'],
+[/\b(?:we|they|you) was\b/i,'Use were with we, you and they.'],
+[/\b(?:on|at) (?:January|February|March|April|May|June|July|August|September|October|November|December)\b/,'Use “in” with months (in July).']];
+const T={
+summer:{title:'What I did last summer',ask:'Write and talk about your last summer.',focus:'Past simple',
+who:'This writer spent the summer as a volunteer.',hl:[['t','Time and order words'],['v','Past simple verbs'],['f','Feelings']],
+model:'{t|Last summer} {v|was} the most interesting summer of my life. {t|In July}, I {v|went} to Ras al Jinz with my older sister to work as a volunteer at the turtle reserve. {t|Every night}, we {v|walked} on the beach with the guides and {v|watched} the big green turtles. {t|One night}, I {v|saw} hundreds of baby turtles running to the sea. I was {f|so excited} that I {v|couldn’t} sleep! {t|During the day}, I {v|helped} visitors and {v|practised} my English with tourists. {t|At first}, I {f|felt shy}, but {t|after a week} I {f|felt confident}. I {v|didn’t earn} any money, but I {v|learned} a lot about nature and about myself.',
+parts:[['Opening','What was your summer like?'],['Middle','Where you were, who with, what you did, the best moment.'],['Ending','How do you feel about it now?']],
+secs:[
+{id:'open',q:'How was your summer?',ideas:['relaxing','busy','exciting','different','boring at first','unforgettable'],hint:'Give your opinion. You can start: Last summer was…'},
+{id:'where',q:'Where were you, and who with?',ideas:['at home','in my hometown','in Salalah','at my grandparents’ house','abroad','with my family','with my friends','with my cousins'],hint:'Use was and were: I was in…, we were…'},
+{id:'did',q:'What did you do?',ideas:['travelled','swam','played football','worked','studied','read books','visited relatives','went camping','learned a new skill'],hint:'Use the past simple: I went, I played, I visited. Say when and how often.'},
+{id:'best',q:'What was the best moment?',ideas:['a trip','a family party','a new friend','a match','a surprise','the Khareef festival'],hint:'Tell one short story. What happened first? Then?'},
+{id:'end',q:'How do you feel about it now?',ideas:['happy','proud','tired but happy','sad it ended','ready to study'],hint:'You can start: It was a great summer because…'}],
+qs:[['Last summer, I ___ to Muscat.',['go','went','goed'],1,'Go is irregular: go → went.'],
+['We ___ football every evening.',['played','plaid','playing'],0,'Regular verbs add -ed: play → played.'],
+['Which sentence is correct?',['I didn’t went to the beach.','I didn’t go to the beach.'],1,'After didn’t, use the simple verb: didn’t go, didn’t see.'],
+['The weather ___ very hot in July.',['were','was','is'],1,'“The weather” is one thing, so use was. Use were with we, you and they.'],
+['Which sentence is correct?',['I stayed home in August.','I stayed home on August.'],0,'Use in with months: in July, in August.'],
+['I was tired, ___ I was happy.',['because','so','but'],2,'But shows a contrast between two ideas.']],
+bank:['Last summer,','In July,','First,','Then','After that,','One day,','At first,','In the end,','I felt','because'],
+rules:[...PAST,[/\b(?:last (?:summer|year|month|week)|in (?:June|July|August))\b[^.!?]*\b(?:I|we) (?:go|play|visit|travel|swim|have|eat|see|stay|help|work|study)\b/i,'This is about the past. Use the past simple (I went, I played).']],
+ticks:['My first sentence gives my opinion of the summer.','I used the past simple for finished actions.','I used order words (first, then, after that, in the end).','I said how I felt and why.','I checked my spelling and full stops.'],
+cue:['Describe a summer you remember well.',['where you were','who you were with','what you did'],'and explain why you remember it.'],
+more:['Do people in your country travel more in summer? Why?','Is it better to rest or to work during the summer holiday?','How have summer holidays changed since your parents were young?']},
+future:{title:'Where I see myself in ten years',ask:'Write and talk about your future plans and dreams.',focus:'Will, going to, hope to',
+who:'This student imagines life ten years from now.',hl:[['t','Future time phrases'],['v','Will, going to, might'],['f','Hopes and dreams']],
+model:'I am a first-year student now, but {t|in ten years} my life {v|will be} very different. {t|After I graduate}, I {v|am going to work} as an engineer for a solar energy company. {f|My dream is to} design solar farms in the desert, because I care about clean energy. {t|By the time I am thirty}, I {f|hope to} have a small house near the sea. I {v|will probably get} married and have children. I {f|would also like to} visit Japan, because I love its fast trains. My plans {v|might change}, but I {v|will work} hard to reach my goals.',
+parts:[['Opening','How do you feel about your future?'],['Middle','Study, work, home and one big dream.'],['Ending','What will you do now to reach your goals?']],
+secs:[
+{id:'open',q:'How do you feel about your future?',ideas:['excited','hopeful','a little worried','sure about my plans','not sure yet'],hint:'You can start: In ten years, I think my life will be…'},
+{id:'study',q:'What will you study or finish?',ideas:['graduate from university','finish my degree','study for a master’s','take IELTS','learn another language','study abroad'],hint:'Use going to for plans: I am going to study…'},
+{id:'job',q:'What job would you like?',ideas:['teacher','engineer','doctor','nurse','business owner','IT specialist','pilot','translator'],hint:'You can start: I would like to be a … because…'},
+{id:'life',q:'Where and how will you live?',ideas:['in Salalah','in Muscat','abroad','near my family','married','in my own house','near the sea'],hint:'Use will or might: I will probably live… I might…'},
+{id:'dream',q:'What is one big dream?',ideas:['travel the world','start a business','help my community','write a book','build a house for my parents'],hint:'You can start: My biggest dream is to…'},
+{id:'end',q:'How will you reach your goals?',ideas:['work hard','save money','improve my English','never give up','learn new skills'],hint:'You can start: To reach my goals, I will…'}],
+qs:[['After I graduate, I ___ work in a bank.',['will','will to','am will'],0,'After will, use the simple verb: will work, will live.'],
+['I ___ study for a master’s degree.',['am going to','going to','go to'],0,'You need am, is or are: I am going to study.'],
+['Which sentence is correct?',['I would like to be a pilot.','I would like be a pilot.'],0,'Use to after would like: I would like to be.'],
+['Which sentence is correct?',['I hope to have my own business.','I hope having my own business.'],0,'After hope, use to + verb: I hope to have.'],
+['I’m not sure. I ___ live abroad.',['might','will certainly','am'],0,'Use might when you are not sure.'],
+['___ ten years, I will be thirty.',['After','In','On'],1,'Use in for a time from now: in ten years, in five years.']],
+bank:['In ten years,','After I graduate,','I will','I am going to','I would like to','I hope to','My dream is to','probably','might','because'],
+rules:[[/\bwill (?:not )?to\b/i,'After will, don’t use “to” (I will work).'],
+[/\bwill (?:working|living|studying|going|having|being|worked|lived|studied|goes|works|lives|has|studies)\b/i,'After will, use the simple verb (will work, not will working).'],
+[/\b(?:I|we|they|you|he|she) going to\b/i,'Add am, is or are before going to (I am going to).'],
+[/\b(?:would like|want|hope|plan|wish)(?: not)? (?:be|have|work|study|live|travel|go|get|become|start|buy|make|help|visit)\b/i,'Add “to” after want, hope, plan and would like (I want to be).'],
+[/\bwill can\b/i,'Say “will be able to”, not “will can”.'],
+[/\bafter (?:\w+ )?years?\b/i,'For a time from now, say “in ten years”, not “after ten years”.']],
+ticks:['My first sentence says how I feel about my future.','I used will, going to, hope to or would like to correctly.','I gave reasons with because.','I used time phrases (in ten years, after I graduate).','I checked my spelling and full stops.'],
+cue:['Describe your life in ten years’ time.',['what you will be doing','where you will live','what you hope to have'],'and explain why this future is important to you.'],
+more:['Is it important for young people to plan their future? Why?','Which jobs will be popular in your country in the future?','Should young people follow their dreams or choose a safe job?']},
+journey:{title:'A memorable journey',ask:'Write and talk about a journey you will never forget.',focus:'Past simple and past continuous',
+who:'This writer remembers a road trip that went wrong.',hl:[['t','Story words'],['v','Past continuous'],['f','Feelings and descriptions']],
+model:'{t|Two years ago}, my father and I drove from Salalah to Muscat, and I will never forget that journey. We left {t|early in the morning}. {t|While} we {v|were driving} through the desert, the sky {v|was getting} darker. {t|Suddenly}, a sandstorm started, and we couldn’t see the road. I was {f|really scared}. My father stopped at a small petrol station, and we waited there for three hours. An old man {v|was selling} tea, and he told us {f|funny} stories about his life. {t|When} the storm {t|finally} ended, the desert looked {f|calm and golden}. We arrived very late, {f|tired but happy}.',
+parts:[['Opening','When and where did you go?'],['Middle','The story in order: the start, the scene, what happened, the end.'],['Ending','Why do you remember it?']],
+secs:[
+{id:'open',q:'Which journey is it?',ideas:['a family trip','a school trip','my first flight','a road trip','a trip abroad','a journey to a new city'],hint:'Say when and where. You can start: Two years ago, I travelled to…'},
+{id:'start',q:'How did it start?',ideas:['by car','by plane','by bus','early in the morning','at night','with my family','with my friends'],hint:'Who was with you? How did you travel? When did you leave?'},
+{id:'scene',q:'What was happening around you?',ideas:['the sun was shining','it was raining','people were talking','we were listening to music','the road was busy','everyone was sleeping'],hint:'Set the scene with the past continuous: we were driving, it was raining.'},
+{id:'event',q:'What happened? A surprise or a problem?',ideas:['we got lost','the car broke down','we missed the flight','we met someone kind','we saw something amazing','the weather changed'],hint:'Use suddenly, then, after that. What did you do?'},
+{id:'arrive',q:'How did it end?',ideas:['we arrived late','we found the way','we stayed in a hotel','we laughed about it','we went home'],hint:'Tell the end of the story.'},
+{id:'end',q:'Why do you remember it?',ideas:['it was funny','it was scary','I learned something','it was my first time','I made a friend'],hint:'You can start: I will never forget this journey because…'}],
+qs:[['While we ___ through the desert, a storm started.',['were driving','was driving','are driving'],0,'Use were with we. While + past continuous gives the background.'],
+['___, the car stopped in the middle of the road.',['Suddenly','Usually','Tomorrow'],0,'Suddenly tells the reader that something surprising happened.'],
+['Which sentence is correct?',['We arrived to Muscat at night.','We arrived in Muscat at night.'],1,'Arrive in a city or country, arrive at a place such as the airport. Never arrive to.'],
+['It was my first flight, so I ___ very nervous.',['felt','feeled','was feel'],0,'Feel is irregular: feel → felt.'],
+['Which sentence is correct?',['The trip was very bored.','The trip was very boring.'],1,'Things are boring; people feel bored. The same with exciting and excited.'],
+['We ___ in a small hotel for two nights.',['stayed','staied','were stay'],0,'Stay → stayed. Keep the y when a vowel comes before it.']],
+bank:['Two years ago,','Early in the morning,','While we were','Suddenly,','Then','After that,','Finally,','I felt','I will never forget'],
+rules:[...PAST,[/\barrived? to\b/i,'Say arrive in (a city) or arrive at (a place), not arrive to.'],
+[/\b(?:I|we|they|he|she) (?:was|were|felt|feel|am|are) (?:very |so |really )?(?:boring|exciting|interesting|tiring|frightening)\b/i,'People feel bored, excited or interested. Things are boring, exciting or interesting.'],
+[/\b(?:trip|journey|flight|it|day|road) (?:was|is) (?:very |so |really )?(?:bored|excited|interested)\b/i,'Things are boring, exciting or interesting. People feel bored, excited or interested.'],
+[/\b(?:ago|last year)\b[^.!?]*\b(?:I|we) (?:go|drive|travel|see|arrive|stay|leave|fly)\b/i,'This is about the past. Use the past simple (we drove, we arrived).']],
+ticks:['My first sentence says when and where the journey was.','My story is in the correct order.','I used the past simple and the past continuous.','I described my feelings.','I checked my spelling and full stops.'],
+cue:['Describe a journey you remember well.',['where you went','how you travelled','what happened on the way'],'and explain why you remember it.'],
+more:['Do you prefer travelling by car or by plane? Why?','What can people learn from travelling?','Will people travel more or less in the future?']},
+person:{title:'A person I admire',ask:'Write and talk about someone you look up to.',focus:'Present simple with he and she',
+who:'This writer describes an uncle who works as a nurse.',hl:[['v','Verbs with -s'],['f','Personality words'],['t','Examples and details']],
+model:'The person I admire most is my uncle Salem. He {v|works} as a nurse in a small clinic in the mountains. He is {f|patient}, {f|kind} and very {f|hard-working}. He {v|wakes} up before sunrise and {v|drives} for an hour on a difficult road to reach his patients. {t|For example}, {t|last winter} he stayed at the clinic for two nights because an old woman was very ill. He never {v|complains}, and he always {v|has} time to listen. He is also {f|funny}: he {v|tells} jokes to children when they are afraid. I admire him because he {v|shows} me that small actions can change lives.',
+parts:[['Opening','Who is the person?'],['Middle','What they do, what they are like, a real example.'],['Ending','Why do you admire them?']],
+secs:[
+{id:'open',q:'Who is the person?',ideas:['my mother','my father','my grandmother','my teacher','my older brother','my older sister','a friend'],hint:'Say who and how you know them. You can start: The person I admire most is…'},
+{id:'job',q:'What does this person do?',ideas:['works as a teacher','runs a business','studies at university','takes care of the family','is retired','volunteers'],hint:'Use the present simple with -s: he works, she teaches.'},
+{id:'like',q:'What is he or she like?',ideas:['kind','patient','hard-working','generous','funny','honest','brave','wise','calm'],hint:'Use two or three adjectives: She is kind and patient.'},
+{id:'example',q:'What is a good example?',ideas:['helped me with a problem','works long hours','helps people in need','never gives up','taught me something'],hint:'Give a real example. You can start: For example, last year…'},
+{id:'end',q:'Why do you admire him or her?',ideas:['inspires me','taught me to be strong','is my role model','I want to be like them'],hint:'You can start: I admire him / her because…'}],
+qs:[['My mother ___ as a teacher.',['work','works','working'],1,'With he, she or one person, add -s: she works.'],
+['He ___ time for everyone.',['have','has','haves'],1,'Have is irregular with he and she: he has.'],
+['Which sentence is correct?',['She doesn’t like to complain.','She don’t like to complain.'],0,'With he and she, use doesn’t.'],
+['He is very ___. He gives his time and money to others.',['generous','lazy','shy'],0,'Generous people like giving to others.'],
+['Which sentence is correct?',['He is a person very kind.','He is a very kind person.'],1,'In English, the adjective comes before the noun: a kind person.'],
+['I admire her ___ she never gives up.',['because','but','so'],0,'Because gives the reason.']],
+bank:['The person I admire most is','He is','She is','For example,','always','never','also','because','I admire'],
+rules:[[/\b(?:he|she|my (?:mother|father|brother|sister|teacher|uncle|aunt|grandmother|grandfather|friend)) (?:always |usually |often |never |also )?(?:work|go|have|help|teach|take|live|make|like|love|give|study|do|tell|listen|wake|drive)\b/i,'With he or she, add -s to the verb (she works, he has).'],
+[/\b(?:he|she) don[’']?t\b/i,'With he and she, use doesn’t.'],
+[/\bdoesn[’']?t (?:works|goes|has|likes|helps|gives|lives|teaches)\b/i,'After doesn’t, use the simple verb (doesn’t work).'],
+[/\ba (?:person|man|woman) (?:very |so )?(?:kind|good|nice|strong|patient|generous|funny|honest)\b/i,'Put the adjective before the noun: a kind person.']],
+ticks:['My first sentence says who the person is.','I used -s with he and she verbs.','I used at least three personality words.','I gave a real example.','I explained why I admire this person.'],
+cue:['Describe a person you admire.',['who this person is','how you know them','what they are like'],'and explain why you admire them.'],
+more:['What qualities make a good role model?','Do young people admire famous people more than family members today?','Can a teacher change a student’s life? How?']},
+hometown:{title:'My hometown',ask:'Write and talk about the place you come from.',focus:'There is / there are, comparing',
+who:'This writer describes a small city on the coast.',hl:[['v','There is / there are'],['f','Describing and comparing'],['t','Place words']],
+model:'My hometown is Sur, a small city on the east coast of Oman. It is famous for its {f|beautiful} wooden boats, called dhows. {v|There is} an old lighthouse {t|near the beach}, and {v|there are} many {f|colourful} houses {t|along the water}. In the evening, families sit {t|on the corniche} and watch the fishermen come back. The weather is {f|hot and humid} in summer, but the winters are {f|warm and pleasant}. My favourite place is a small café {t|next to the bridge}, where the tea is {f|sweeter than} anywhere else. Sur is {f|quieter than} Muscat, but it has a {f|friendly} heart. If you visit Oman, you should come and see it.',
+parts:[['Opening','Where is it?'],['Middle','What it is famous for, places, weather, your favourite spot.'],['Ending','Why should people visit?']],
+secs:[
+{id:'open',q:'Where is your hometown?',ideas:['Salalah','Muscat','Sohar','Nizwa','a village in Dhofar','a city abroad','small','big','by the sea','in the mountains'],hint:'Say where it is and how big it is. You can start: My hometown is…'},
+{id:'famous',q:'What is it famous for?',ideas:['its beaches','its mountains','the Khareef season','its old fort','its markets','its food','its friendly people'],hint:'You can start: It is famous for…'},
+{id:'places',q:'What is there?',ideas:['a big mall','an old souq','parks','a fort','beaches','farms','a university','a museum'],hint:'Use there is, there are and place words: near, next to, in the centre.'},
+{id:'weather',q:'What is the weather like?',ideas:['hot','humid','rainy in Khareef','cool','windy','sunny all year'],hint:'Describe the weather in different seasons.'},
+{id:'fav',q:'What is your favourite place there?',ideas:['the beach','a café','my grandparents’ farm','the park','the market'],hint:'Say where it is and why you like it. Compare it: quieter than, more beautiful than.'},
+{id:'end',q:'Why should people visit?',ideas:['it is peaceful','it is beautiful','people are kind','the food is great'],hint:'You can start: If you visit…, you should…'}],
+qs:[['___ many beaches in my city.',['There is','There are','There be'],1,'Use there are with plural nouns: there are many beaches.'],
+['___ an old fort in the centre.',['There is','There are','There have'],0,'Use there is with one thing.'],
+['Which sentence is correct?',['Salalah is greener than Muscat.','Salalah is more green than Muscat.'],0,'Short adjectives add -er: green → greener.'],
+['Which sentence is correct?',['The souq is more beautiful than the mall.','The souq is beautifuller than the mall.'],0,'Long adjectives use more: more beautiful.'],
+['The café is ___ the bridge.',['next to','next','near to of'],0,'Next to means very close, beside.'],
+['My city is famous ___ its beaches.',['of','for','with'],1,'We say famous for.']],
+bank:['My hometown is','It is famous for','There is','There are','near','next to','in the centre','than','If you visit'],
+rules:[[/\bfamous (?:of|with|by)\b/i,'Say famous for.'],
+[/\bmore \w+er than\b/i,'Don’t use more with -er (greener, not more greener).'],
+[/\bmore (?:big|small|hot|cold|green|nice|old|new|quiet|busy|cheap|clean|warm|cool|tall|large|fast|easy|happy) than\b/i,'Short adjectives add -er: bigger, hotter, quieter.'],
+[/\bthere is (?:many|a lot of|lots of|two|three|four|five)\b/i,'Use there are with plural nouns.'],
+[/\bthere are an?\b/i,'Use there is with one thing.'],
+[/\bin my (?:city|town|village|hometown),? (?:have|has)\b/i,'Say “In my city, there are…” or “My city has…”.']],
+ticks:['My first sentence says where my hometown is.','I used there is and there are correctly.','I used describing words and at least one comparison.','I talked about places and the weather.','I checked my spelling and full stops.'],
+cue:['Describe your hometown.',['where it is','what it is famous for','what people can do there'],'and explain how you feel about it.'],
+more:['Is it better to grow up in a city or a village? Why?','How has your hometown changed in the last ten years?','What should tourists know before they visit your country?']},
+hobby:{title:'My favourite hobby',ask:'Write and talk about what you love doing in your free time.',focus:'Enjoy + -ing, for and since',
+who:'This writer’s hobby is drawing.',hl:[['v','-ing after enjoy and love'],['f','How often'],['t','How long (for, since)']],
+model:'In my free time, I {v|love drawing}, especially funny pictures of my friends and family. I have drawn {t|since I was nine}, so it is a big part of my life. I {f|usually} draw {t|for about an hour} in the evening, after I finish my homework. I {v|enjoy using} coloured pencils, but I {f|sometimes} draw on my tablet too. Drawing helps me relax when I am stressed. Last month, I painted a big tree on the wall of my little sister’s bedroom, and she loved it. {t|Since then}, two neighbours have asked me to paint their walls. I would like to turn my hobby into a small business one day.',
+parts:[['Opening','What is your hobby?'],['Middle','When you started, how often, why you enjoy it, one special moment.'],['Ending','Your plans for it.']],
+secs:[
+{id:'open',q:'What is your hobby?',ideas:['reading','drawing','playing football','swimming','cooking','gaming','photography','writing','hiking','coding'],hint:'You can start: In my free time, I love…'},
+{id:'start',q:'When and how did you start?',ideas:['when I was a child','last year','my father taught me','I watched videos','at school'],hint:'Use for and since: I have played football since I was seven.'},
+{id:'how',q:'How often and where do you do it?',ideas:['every day','at the weekend','in the evening','at home','at a club','with my friends','alone'],hint:'Use usually, sometimes, every weekend.'},
+{id:'why',q:'Why do you enjoy it?',ideas:['it helps me relax','it is fun','I meet friends','it keeps me fit','I learn new things','it makes me creative'],hint:'Use enjoy, like, love + -ing: I enjoy meeting new people.'},
+{id:'story',q:'One special moment?',ideas:['I won a prize','I made something special','I met a new friend','I made a mistake and learned'],hint:'Tell one short story in the past simple.'},
+{id:'end',q:'What are your plans for this hobby?',ideas:['get better','teach others','join a club','turn it into a job','try something new'],hint:'You can start: In the future, I would like to…'}],
+qs:[['I enjoy ___ books in the evening.',['read','reading','to reading'],1,'After enjoy, use -ing: enjoy reading.'],
+['I have played football ___ I was seven.',['for','since','from'],1,'Use since with a starting point: since 2019, since I was seven.'],
+['I have played football ___ ten years.',['for','since','during'],0,'Use for with a length of time: for ten years.'],
+['Which sentence is correct?',['I go swimming every weekend.','I go to swimming every weekend.'],0,'Say go swimming, go shopping, go camping, without “to”.'],
+['Which sentence is correct?',['I am interested in photography.','I am interesting in photography.'],0,'People are interested in something.'],
+['Football keeps me ___.',['fit','fitness','fitting'],0,'Keep me + adjective: keeps me fit, keeps me busy.']],
+bank:['In my free time,','I enjoy','I love','every weekend','usually','sometimes','since','for','because','It helps me'],
+rules:[[/\b(?:enjoy|enjoys|enjoyed|mind) (?:to )?(?:read|play|swim|draw|cook|watch|go|write|make|take|learn|run)\b/i,'After enjoy, use -ing (enjoy reading).'],
+[/\bgo(?:es)? to (?:swimming|shopping|camping|fishing|hiking|running)\b/i,'Say go swimming, without “to”.'],
+[/\bsince (?:\d+|two|three|four|five|six|seven|eight|nine|ten|many|a few) (?:years|months|weeks|days)\b/i,'Use for with a length of time (for ten years).'],
+[/\bfrom (?:\d+|two|three|four|five|six|seven|eight|nine|ten) (?:years|months)\b/i,'Say “for five years” or “five years ago”.'],
+[/\binteresting in\b/i,'Say interested in.']],
+ticks:['My first sentence names my hobby.','I used -ing after enjoy, like or love.','I used for or since correctly.','I explained why I enjoy it.','I checked my spelling and full stops.'],
+cue:['Describe a hobby you enjoy.',['what it is','when you started it','how often you do it'],'and explain why you enjoy it.'],
+more:['Why are hobbies important for students?','Do young people spend too much free time on screens?','Should schools teach more hobbies like art and music?']}};
+const names=['Read','Plan','Practise','Write','Check','Speak'];
+const spTicks=['I spoke for at least one minute.','I talked about every point on the card.','I looked at my notes, not my paragraph.','I used linking words (first, then, because, but).','I spoke clearly and not too fast.'];
+const phrases=['I’d like to talk about…','The first thing I want to say is…','What I remember most is…','Another thing is that…','So that’s why…'];
+let all={},id=null,tp=null,st=null,last='',tm=null,end=0,ac=null,sure=0;
+try{all=JSON.parse(localStorage.getItem(KEY))||{}}catch(e){}
+const blank=()=>({step:0,h:'',plan:{},text:{},quiz:{},ticks:{},sp:{},name:''});
+const save=()=>{if(id)all[id]=st;try{localStorage.setItem(KEY,JSON.stringify(all))}catch(e){}};
+const mark=s=>s.replace(/\{(\w)\|([^}]*)\}/g,'<mark class="$1">$2</mark>');
+const notes=s=>st.plan[s.id]||[];
+const para=()=>tp.secs.map(s=>(st.text[s.id]||'').trim()).filter(Boolean).join(' ');
+const count=s=>(s.match(/[A-Za-z0-9’':.]*[A-Za-z0-9]/g)||[]).length;
+const check=s=>{s=s.trim();return s?[...BASE,...tp.rules].filter(r=>r[0].test(s)).map(r=>r[1]):[]};
+const head=(t,l)=>`<div><h2 id="h" tabindex="-1">${t}</h2><p class="lead">${l}</p></div>`;
+const views=[
+()=>{const h=st.h||tp.hl[0][0];return head('Read an example',tp.who+' Read it, then tap each button to see how it is built.')+
+`<div class="row">${tp.hl.map(b=>`<button class="chip" id="h-${b[0]}" data-h="${b[0]}" aria-pressed="${h==b[0]}">${b[1]}</button>`).join('')}</div>
+<p class="box model" data-h="${h}">${mark(tp.model)}</p>
+<div><h3>The paragraph has three parts</h3>${tp.parts.map(p=>`<p class="part"><b>${p[0]}</b><span>${p[1]}</span></p>`).join('')}</div>`},
+()=>{const n=tp.secs.filter(s=>notes(s).length).length;return head('Plan your ideas','For each question, tap one or more ideas, or add your own. These are notes, not sentences.')+
+tp.secs.map(s=>{const own=notes(s).filter(x=>!s.ideas.includes(x));return`<div class="item"><h3>${s.q}</h3><div class="row">${[...s.ideas,...own].map((x,j)=>`<button class="chip" id="c-${s.id}-${j}" data-sec="${s.id}" data-idea="${esc(x)}" aria-pressed="${notes(s).includes(x)}">${esc(x)}</button>`).join('')}</div>
+<form class="row own" data-own="${s.id}"><input id="o-${s.id}" maxlength="60" placeholder="Add your own idea" aria-label="Your own idea for: ${esc(s.q)}"><button>Add</button></form></div>`}).join('')+
+`<p class="box">${n<tp.secs.length?`You have ideas for ${n} of ${tp.secs.length} questions.`:'Good plan. You are ready for the next step.'}</p>`},
+()=>head('Practise the language','Six quick questions. You will use all of this in your paragraph.')+
+tp.qs.map((q,i)=>{const c=st.quiz[i],d=c!=null,ok=c==q[2];return`<div class="item q"><h3>${q[0]}</h3><div class="row">${q[1].map((o,j)=>`<button id="q${i}-${j}" data-q="${i}" data-o="${j}" class="${d&&c==j?(ok?'r':'w'):''}" aria-pressed="${c==j}">${o}</button>`).join('')}</div><p aria-live="polite" class="${ok?'good':'bad'}">${d?(ok?'Correct. ':'Not yet. ')+q[3]+(ok?'':' Try again.'):''}</p></div>`}).join(''),
+()=>head('Write your sentences','Write one or two sentences for each question. Tap a word at the bottom to add it to your sentence.')+
+tp.secs.map(s=>`<div class="item act"><label for="s-${s.id}">${s.q}</label><p class="hint">${notes(s).length?'Your ideas: '+notes(s).map(esc).join(', '):'No ideas planned for this yet.'}</p><textarea id="s-${s.id}" data-s="${s.id}" lang="en" rows="2" maxlength="700">${esc(st.text[s.id]||'')}</textarea><p class="hint">${s.hint}</p><p class="bad" id="e-${s.id}" aria-live="polite">${check(st.text[s.id]||'').join(' ')}</p></div>`).join('')+
+`<p id="wc" class="hint"></p><div class="bank" role="group" aria-label="Useful words">${tp.bank.map(w=>`<button data-w="${esc(w)}">${w}</button>`).join('')}</div>`,
+()=>{const p=para(),w=count(p),iss=tp.secs.flatMap(x=>{const s=(st.text[x.id]||'').trim(),c=check(s);return s?(c.length?[[x.id,s,c.join(' ')]]:[]):[[x.id,x.q,'You haven’t written this part yet.']]});
+const more=w<GOAL?[`You have ${w} words. Try to write at least ${GOAL}. Add details: where, who with, why.`]:[];
+return head('Check and finish','Read your paragraph slowly, correct it, then copy it and send it to your teacher.')+
+`<div class="box"><p class="para">${p?esc(p):'Your paragraph will appear here when you write your sentences.'}</p><p class="hint">${w} words</p></div>
+<div class="item"><h3>Look again at these</h3>${iss.map(x=>`<div class="fix"><p>${esc(x[1])}<br><span class="bad">${x[2]}</span></p><button data-fix="${x[0]}">Fix it</button></div>`).join('')}${more.map(m=>`<p>${m}</p>`).join('')}${iss.length||more.length?'':'<p class="good">The page found no common mistakes.</p>'}<p class="hint">This page finds only some common mistakes. Check the rest yourself.</p></div>
+<div><h3>My checklist</h3>${tp.ticks.map((x,i)=>`<label class="tick"><input type="checkbox" id="k${i}" data-k="${i}" ${st.ticks[i]?'checked':''}>${x}</label>`).join('')}</div>
+<div class="item"><label for="nm">Your name</label><input id="nm" maxlength="80" autocomplete="name" value="${esc(st.name)}"></div>
+<div class="row"><button class="main" id="copy" ${p?'':'disabled'}>Copy my paragraph</button><button id="reset">Start again</button></div><p id="msg" aria-live="polite"></p><textarea id="out" readonly hidden rows="8" aria-label="Your paragraph to copy"></textarea>`},
+()=>head('Speak about it','Now say it aloud. Prepare for one minute, then talk for one to two minutes. Use your notes, not your paragraph.')+
+`<div class="cue"><h3>${tp.cue[0]}</h3><p>You should say:</p><ul>${tp.cue[1].map(x=>`<li>${x}</li>`).join('')}</ul><p>${tp.cue[2]}</p></div>
+<div class="box"><p class="clock" id="clock" aria-live="off">1:00</p><p id="tlab" class="hint" aria-live="polite">Press a button to start the timer.</p><div class="row"><button class="main" id="prep">Prepare: 1 minute</button><button id="talk">Speak: 2 minutes</button><button id="stop">Stop</button></div></div>
+<div class="item"><h3>My notes</h3>${tp.secs.map(s=>`<p><b>${s.q}</b> ${notes(s).length?notes(s).map(esc).join(', '):'<span class="hint">no notes</span>'}</p>`).join('')}</div>
+<div class="say"><h3>Useful phrases for speaking</h3><ul>${phrases.map(x=>`<li>${x}</li>`).join('')}</ul></div>
+<div class="say"><h3>Talk with a partner</h3><p class="hint">Ask each other these questions and give reasons.</p><ul>${tp.more.map(x=>`<li>${x}</li>`).join('')}</ul></div>
+<p class="hint">Tip: record yourself with your phone’s voice recorder, then listen and try again.</p>
+<div><h3>How did I speak?</h3>${spTicks.map((x,i)=>`<label class="tick"><input type="checkbox" id="p${i}" data-p="${i}" ${st.sp[i]?'checked':''}>${x}</label>`).join('')}</div>`];
+const done=i=>[st.step>0,tp.secs.every(s=>notes(s).length),tp.qs.every((q,k)=>st.quiz[k]==q[2]),tp.secs.every(s=>(st.text[s.id]||'').trim()),tp.ticks.every((x,k)=>st.ticks[k]),spTicks.every((x,k)=>st.sp[k])][i];
+const wc=()=>{const e=$('wc');if(e)e.textContent=`${count(para())} words so far. Your goal is at least ${GOAL}.`};
+const nav=()=>{if(!id)return;$('nav').innerHTML=names.map((n,i)=>`<button id="n${i}" data-go="${i}" class="${done(i)?'ok':''}" ${i==st.step?'aria-current="step"':''}><i>${i+1}</i>${n}</button>`).join('')};
+const sky=s=>{$('sky').dataset.s=s;$('orb').style.left=8+s*16.8+'%';$('orb').style.top=[128,104,90,96,112,98][s]+'px'};
+const hub=()=>{sky(1);$('nav').innerHTML='';$('top').innerHTML='<h1>Speak and write</h1><p>Choose a topic. Each one takes you from ideas to a paragraph and a short talk.</p>';
+$('app').innerHTML=`<div><h2 id="h" tabindex="-1">Choose a topic</h2><p class="lead">Each topic has six steps: read, plan, practise, write, check and speak. Your work is saved on this phone.</p></div>
+<div class="cards">${Object.entries(T).map(([k,t])=>{const s=all[k];return`<a class="card" href="#${k}"><span class="tag">${t.focus}</span><h3>${t.title}</h3><p>${t.ask}</p><span class="go">${s?`Continue: step ${s.step+1} of 6`:'Start this topic'}</span></a>`}).join('')}
+<a class="card" href="${ROUTINE}"><span class="tag">Present simple</span><h3>My daily routine</h3><p>Write about a normal day: what you do and when.</p><span class="go">Open (separate page)</span></a></div>`};
+const draw=f=>{if(!id){hub();return}
+$('top').innerHTML=`<a class="back" href="#">All topics</a><h1>${tp.title}</h1>`;sky(st.step);
+$('app').innerHTML=views[st.step]()+`<div class="foot">${st.step?`<button data-go="${st.step-1}">Back</button>`:'<span></span>'}${st.step<5?`<button class="main" data-go="${st.step+1}">Next: ${names[st.step+1]}</button>`:''}</div>`;
+nav();wc();save();if(f&&$(f))$(f).focus({preventScroll:f!='h'})};
+const go=i=>{clearInterval(tm);st.step=i;draw('h');scrollTo(0,0)};
+const route=()=>{clearInterval(tm);const h=location.hash.slice(1);id=T[h]?h:null;tp=id?T[id]:null;st=id?{...blank(),...(all[id]||{})}:null;last=id?'s-'+tp.secs[0].id:'';draw()};
+const tick=()=>{const c=$('clock');if(!c)return clearInterval(tm);const r=Math.max(0,Math.ceil((end-Date.now())/1000));c.textContent=Math.floor(r/60)+':'+String(r%60).padStart(2,'0');
+if(!r){clearInterval(tm);$('tlab').textContent='Time is up.';try{const o=ac.createOscillator(),g=ac.createGain();o.frequency.value=880;g.gain.value=.15;o.connect(g);g.connect(ac.destination);o.start();o.stop(ac.currentTime+.5)}catch(e){}}};
+const run=(sec,lab)=>{try{ac=ac||new(window.AudioContext||window.webkitAudioContext)();ac.resume()}catch(e){}clearInterval(tm);end=Date.now()+sec*1000;$('tlab').textContent=lab;tick();tm=setInterval(tick,250)};
+document.addEventListener('click',async e=>{const b=e.target.closest('button');if(!b||!id)return;const d=b.dataset;
+if(d.go)go(+d.go);
+else if(d.h){st.h=d.h;draw(b.id)}
+else if(d.sec){const l=st.plan[d.sec]||(st.plan[d.sec]=[]),k=l.indexOf(d.idea);k<0?l.push(d.idea):l.splice(k,1);draw(b.id)}
+else if(d.q){st.quiz[d.q]=+d.o;draw(b.id)}
+else if(d.w){const x=$(last)||document.querySelector('[data-s]'),s=x.selectionStart??x.value.length,l=x.value.slice(0,s),r=x.value.slice(x.selectionEnd??s);const ins=(l&&!/\s$/.test(l)?' ':'')+d.w+(/^\s/.test(r)?'':' ');x.value=l+ins+r;x.focus();x.setSelectionRange(s+ins.length,s+ins.length);x.dispatchEvent(new Event('input',{bubbles:true}))}
+else if(d.fix){go(3);const x=$('s-'+d.fix);x.focus();x.scrollIntoView({block:'center'})}
+else if(b.id=='prep')run(60,'Prepare: think about each point on the card.');
+else if(b.id=='talk')run(120,'Speak now. Try to keep talking until the time ends.');
+else if(b.id=='stop'){clearInterval(tm);$('tlab').textContent='Timer stopped.'}
+else if(b.id=='copy'){const s=(st.name.trim()?st.name.trim()+'\n':'')+tp.title+'\n\n'+para();try{await navigator.clipboard.writeText(s);$('msg').textContent='Copied. Now paste it in your message to your teacher.'}catch(x){const o=$('out');o.hidden=false;o.value=s;o.focus();o.select();$('msg').textContent='Select the text below and copy it.'}}
+else if(b.id=='reset'){if(sure){sure=0;st=blank();go(0)}else{sure=1;b.textContent='Delete all my work on this topic?';setTimeout(()=>{sure=0;if($('reset'))$('reset').textContent='Start again'},4000)}}});
+document.addEventListener('pointerdown',e=>{if(e.target.closest('.bank button')&&e.pointerType=='mouse')e.preventDefault()});
+document.addEventListener('focusin',e=>{if(e.target.tagName=='TEXTAREA'&&e.target.dataset.s)last=e.target.id});
+document.addEventListener('input',e=>{if(!id)return;const x=e.target,d=x.dataset;if(x.tagName=='TEXTAREA'&&d.s){st.text[d.s]=x.value;$('e-'+d.s).textContent='';wc();nav()}else if(x.id=='nm')st.name=x.value;else if(d.k){st.ticks[d.k]=x.checked;nav()}else if(d.p){st.sp[d.p]=x.checked;nav()}save()});
+document.addEventListener('focusout',e=>{const d=e.target.dataset;if(id&&d?.s&&$('e-'+d.s))$('e-'+d.s).textContent=check(e.target.value).join(' ')});
+document.addEventListener('submit',e=>{e.preventDefault();const f=e.target,k=f.dataset.own,i=$('o-'+k),v=i.value.trim();if(!v)return;const l=st.plan[k]||(st.plan[k]=[]);if(!l.includes(v))l.push(v);draw('o-'+k)});
+addEventListener('hashchange',()=>{route();scrollTo(0,0)});
+const start=d=>{if(d?.all)all=d.all;route()};
+const hot=window.claude?.hot;hot?.snapshot?.(()=>{if(id)all[id]=st;return{all}});hot?.ready?hot.ready(start):start(hot?.data);
+}</script></body></html>
