@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Eternity</title>
-<meta name="claude:search" content="Eternity is a catalogue of interactive English teaching tools that open and run in the browser: four-skills companions, speaking and writing pathways, grammar and exam practice, vocabulary and science, careers and medical study tools, plus teacher AI tools and research tools available on request. Every tool has a short description, a brief teacher guide and its references, grouped by classification with search and filters. Ivory and gold light-luxury design with lilac headings and a gold laptop showing an infinity symbol; like an educational app store or teaching resource hub.">
+<meta name="claude:search" content="Eternity is a catalogue of interactive English teaching tools that open and run in the browser: four-skills companions, speaking and writing pathways, grammar and exam practice, vocabulary and science, and careers tools, plus teacher AI tools and research tools available on request. Every tool has a short description, a brief teacher guide and its references, grouped by classification with search and filters. Ivory and gold light-luxury design with lilac headings and a gold laptop showing an infinity symbol; like an educational app store or teaching resource hub.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
@@ -169,8 +169,7 @@ const groups=[
  {id:'vs',name:'Vocabulary and Science',sub:'Words in four dimensions and interactive science.'},
  {id:'tc',name:'Teacher Tools',sub:'Tools that build lessons, games and marks with AI. Available on request.'},
  {id:'rs',name:'Research Tools',sub:'Tools for researchers and research students. Available on request.'},
- {id:'cr',name:'Careers',sub:'Preparing young people for online and remote work.'},
- {id:'md',name:'Medical Studies',sub:'Study aids for medical and pharmacy students.'}
+ {id:'cr',name:'Careers',sub:'Preparing young people for online and remote work.'}
 ];
 const T=[
  {g:'sk',n:'Listening Companion',who:'Students and teachers',u:'1%20Listening/My%20IELTS%20Listening%20Companion.html',
@@ -244,16 +243,7 @@ const T=[
   tg:['Sit with the learner for the first session and review the CV together.'],rf:['own']},
  {g:'cr',n:'AI Platform Readiness Toolkit',who:'Young people',u:AS+'ai-platform-readiness.html',
   d:'Prepares young people for work on AI-training platforms: a CV builder, a guide to suitable platforms, and practice for annotation, labelling and transcription tasks.',
-  tg:['Work through one practice task together before learners try the rest alone.'],rf:['own']},
- {g:'md',n:'Ismail App',who:'Biology and medical students',u:A+'5aALuar1sa7LPtv5FxMmK1',
-  d:'An interactive 3D human body atlas: rotate the organs and read their labels.',
-  tg:['Use it on the projector to introduce each body system.'],rf:['own']},
- {g:'md',n:'Bone Mnemonics',who:'Medical students',u:'bone-mnemonics/',
-  d:'Memory aids for learning the bones of the human body.',
-  tg:['Students quiz each other with one mnemonic a day.'],rf:['own']},
- {g:'md',n:'Pharmacology II Study Kit',who:'Pharmacy and medical students',lock:1,
-  d:'A study kit for Pharmacology II: drug groups, key facts and self-testing.',
-  tg:['Pair it with lecture notes; revise one drug group per session.'],rf:['own']}
+  tg:['Work through one practice task together before learners try the rest alone.'],rf:['own']}
 ];
 let pick='all',q='';
 const $=i=>document.getElementById(i);
