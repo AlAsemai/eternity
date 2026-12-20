@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Eternity</title>
+<meta name="claude:search" content="Eternity is a catalogue of interactive English teaching tools that open and run in the browser: four-skills companions, speaking and writing pathways, grammar and exam practice, vocabulary and science, careers and medical study tools, plus teacher AI tools and research tools available on request. Every tool has a short description, a brief teacher guide and its references, grouped by classification with search and filters. Ivory and gold light-luxury design with lilac headings and a gold laptop showing an infinity symbol; like an educational app store or teaching resource hub.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#FAF8F2;--pearl:#FFFFFF;--beige:#EEE5D4;--champ:#C7AC77;--rgold:#A48648;--dgold:#80602D;--dgold3:#5C4522;--lil:#6f4fbf;--lil2:#9b7fd6;--ink:#5a4a86;--mute:#80602D;--line:rgba(199,172,119,.55);--shadow:0 18px 40px -30px rgba(92,69,34,.35)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.65 Manrope,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;line-height:1.08;margin:0;font-weight:600;color:var(--lil)}
+h1{font-weight:500}
+::selection{background:#EEE5D4;color:#5C4522}
+em{font-style:italic;color:var(--lil2)}
+button,input{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--dgold);outline-offset:3px}
+.wrap{max-width:1240px;margin:0 auto;padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.bar{background:rgba(250,248,242,.94);border-bottom:1px solid var(--line)}
+.bar .wrap{display:flex;align-items:center;gap:14px;padding-top:14px;padding-bottom:14px}
+.logo{display:flex;align-items:center;gap:12px;margin-right:auto;text-decoration:none}
+.logo svg{width:44px;height:30px}
+.nm{font-family:Cinzel,Georgia,serif;font-size:14px;letter-spacing:.08em;color:var(--lil);font-weight:600;text-align:right}
+@media(max-width:640px){.bar .wrap{flex-wrap:wrap}.nm{order:3;width:100%;text-align:left;font-size:12.5px}}
+.logo b{font-family:Cinzel,Georgia,serif;font-size:22px;font-weight:600;color:var(--lil);letter-spacing:.08em;line-height:1}
+.logo small{display:block;font-size:10.5px;letter-spacing:.14em;color:var(--dgold);font-weight:500;margin-top:4px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 24px;border-radius:3px;font-weight:600;letter-spacing:.06em;cursor:pointer;text-decoration:none;border:1px solid var(--champ);background:transparent;color:var(--dgold);transition:background .25s,border-color .25s,box-shadow .25s}
+.btn:hover{border-color:var(--dgold);background:var(--pearl)}
+.btn.gold{background:var(--dgold);border-color:var(--dgold);color:#fff}
+.btn.gold:hover{background:var(--dgold3);border-color:var(--dgold3);box-shadow:0 10px 24px -14px rgba(92,69,34,.6)}
+.hero{background:radial-gradient(900px 480px at 80% 40%,rgba(199,172,119,.20),transparent 62%),linear-gradient(180deg,#FFFFFF 0%,#FAF8F2 100%);border-bottom:1px solid var(--line)}
+.hx{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center;padding-top:clamp(36px,6vw,72px);padding-bottom:clamp(36px,6vw,72px)}
+.eye{display:inline-flex;align-items:center;gap:10px;font-size:12px;font-weight:600;color:var(--rgold);letter-spacing:.22em}
+.eye::before{content:"";width:7px;height:7px;background:var(--rgold);transform:rotate(45deg)}
+.hero h1{font-size:clamp(2.6rem,5.4vw,4.3rem);line-height:1.04;margin:18px 0 0}
+.hero p.lead{font-size:18px;margin:18px 0 0;max-width:48ch;color:var(--ink)}
+.motto{display:flex;align-items:center;gap:14px;margin:24px 0 0;font-family:Cinzel,Georgia,serif;font-size:13px;letter-spacing:.2em;color:var(--rgold)}
+.motto::before{content:"";width:40px;height:1px;background:var(--champ)}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.frame{padding:7px;border:1px solid var(--champ);border-radius:14px;background:var(--pearl);box-shadow:0 30px 50px -30px rgba(92,69,34,.4)}
+.frame img{display:block;width:100%;height:auto;border-radius:8px}
+@media(max-width:860px){.hx{grid-template-columns:minmax(0,1fr)}.frame{max-width:460px}}
+.find{border-bottom:1px solid var(--line);background:var(--pearl)}
+.find .wrap{display:grid;gap:14px;padding-top:28px;padding-bottom:24px}
+.find input{min-height:52px;border:1px solid var(--line);border-radius:3px;background:var(--pearl);padding:0 18px;font-size:16px;max-width:620px;width:100%;color:var(--ink)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips button{min-height:44px;padding:0 16px;border-radius:2px;border:1px solid var(--line);background:var(--pearl);cursor:pointer;font-weight:600;font-size:14.5px;color:var(--dgold)}
+.chips button[aria-pressed=true]{background:var(--dgold);border-color:var(--dgold);color:#fff}
+.count{font-size:14px;color:var(--mute);margin:0}
+</style>
+<header>
+  <div class="bar"><div class="wrap">
+    <a class="logo" href="#top" id="top"><svg viewBox="0 0 44 30" aria-hidden="true"><defs><linearGradient id="lg" x1="0" x2="1"><stop offset="0" stop-color="#80602D"/><stop offset=".5" stop-color="#d9bd82"/><stop offset="1" stop-color="#A48648"/></linearGradient></defs><path d="M22 15c-4-6-8-9-12-9a9 9 0 0 0 0 18c4 0 8-3 12-9zm0 0c4 6 8 9 12 9a9 9 0 0 0 0-18c-4 0-8 3-12 9z" fill="none" stroke="url(#lg)" stroke-width="3.2"/></svg><span><b>ETERNITY</b><small>TEACHING TOOLS</small></span></a>
+    <span class="nm">Dr. Kholoud Ismail Srour AlZaanin</span>
+    <button class="btn" id="who" type="button">Who Am I</button>
+  </div></div>
+  <div class="hero"><div class="wrap hx">
+    <div>
+      <span class="eye">INTERACTIVE LEARNING TOOLS</span>
+      <h1>Learning Tools Crafted with <em>Care</em> for Every Classroom</h1>
+      <p class="lead">Meticulously crafted, thoughtfully designed, and offered entirely free of charge.</p>
+      <p class="motto">LEARNING THAT LASTS.</p>
+      <div class="cta"><a class="btn gold" href="#cat">Explore the Tools</a><button class="btn" type="button" id="who3">Who Am I</button></div>
+    </div>
+    <div class="frame"><img src="eternity-laptop.jpg" width="1080" height="1080" alt="Gold laptop showing a gold infinity symbol, the Eternity sign"></div>
+  </div></div>
+  <div class="find"><div class="wrap">
+    <input id="q" type="search" placeholder="Search tools, e.g. listening, grammar, games" aria-label="Search tools">
+    <div class="chips" id="chips" role="group" aria-label="Filter by classification"></div>
+    <p class="count" id="count" aria-live="polite"></p>
+  </div></div>
+</header>
+
+<style>
+.sec{padding-block:clamp(36px,5vw,64px)}
+.sec{border-top:1px solid var(--line)}
+.sec:nth-of-type(even){background:var(--beige)}
+.sec h2{font-size:clamp(32px,4vw,44px);text-align:center}
+.sec h2::after{content:"";display:block;width:120px;height:9px;margin:14px auto 0;background:linear-gradient(var(--champ),var(--champ)) left 50%/45px 1px no-repeat,linear-gradient(var(--champ),var(--champ)) right 50%/45px 1px no-repeat,linear-gradient(45deg,transparent 40%,var(--rgold) 40% 60%,transparent 60%) center/9px 9px no-repeat;background-color:transparent}
+.sec .sub{color:var(--mute);margin:14px auto 28px;max-width:62ch;text-align:center}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:18px}
+.card{background:var(--pearl);border:1px solid var(--line);border-top:2px solid var(--champ);border-radius:6px;padding:26px;display:flex;flex-direction:column;gap:10px;box-shadow:var(--shadow);transition:transform .25s,box-shadow .25s}
+.card:hover{transform:translateY(-2px);box-shadow:0 24px 46px -30px rgba(92,69,34,.45)}
+.tags{display:flex;flex-wrap:wrap;gap:6px}
+.tag{font-size:12.5px;padding:3px 10px;border-radius:2px;background:#F5EFE3;color:#80602D;font-weight:700;border:1px solid var(--line)}
+.tag.lock{background:var(--dgold);color:#fff;border-color:var(--dgold)}
+.tag.soon{background:var(--pearl);color:var(--rgold);border-color:var(--champ)}
+.card h3{font-size:1.6em;font-weight:700}
+.card p{margin:0;color:var(--ink)}
+details{border-top:1px solid var(--line);padding-top:8px}
+summary{cursor:pointer;font-weight:600;color:var(--dgold);min-height:32px;display:flex;align-items:center}
+details ul{margin:6px 0 0;padding-left:20px}
+details li{margin:4px 0}
+details a{color:var(--lil)}
+.links{display:flex;flex-wrap:wrap;gap:6px;margin-top:4px}
+.links a{font-size:14px;padding:6px 12px;border-radius:2px;border:1px solid var(--line);color:var(--dgold);text-decoration:none;background:var(--bg)}
+.links a:hover{border-color:var(--rgold)}
+.act{margin-top:auto;padding-top:8px}
+.act a,.act button{display:inline-flex;align-items:center;min-height:44px;padding:0 20px;border-radius:3px;font-weight:600;text-decoration:none;cursor:pointer}
+.act a{background:var(--dgold);color:#fff;border:1px solid var(--dgold);letter-spacing:.06em}
+.act a:hover{background:var(--dgold3)}
+.act button{background:transparent;border:1px solid var(--champ);color:var(--dgold);letter-spacing:.06em}
+.act span{color:var(--mute);font-size:15px;font-style:italic}
+.none{color:var(--mute);text-align:center}
+footer{background:var(--pearl);border-top:1px solid var(--line)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-between;align-items:center;padding-top:32px;padding-bottom:32px}
+footer p{margin:0;max-width:70ch;font-size:15px}
+footer .m{font-family:Cinzel,Georgia,serif;letter-spacing:.14em;color:var(--lil);font-weight:600}
+dialog{border:1px solid var(--line);border-radius:6px;box-shadow:var(--shadow);padding:0;max-width:560px;width:calc(100% - 32px);background:var(--pearl);color:var(--ink)}
+dialog::backdrop{background:rgba(60,45,20,.45)}
+.dlg{padding:26px;display:grid;gap:12px}
+.dlg h2{font-size:32px}
+.dlg p{margin:0}
+.dlg .row{display:flex;flex-wrap:wrap;gap:8px;justify-content:flex-end;margin-top:6px}
+.mail{font-weight:700;overflow-wrap:anywhere;color:var(--lil)}
+</style>
+<main id="cat"></main>
+
+<footer><div class="wrap">
+  <div><p class="m">ETERNITY · LEARNING THAT LASTS.</p><p>Any work a learner does is saved only on their own device.</p></div>
+  <button class="btn" id="who2" type="button">About the Creator</button>
+</div></footer>
+
+<dialog id="about" aria-labelledby="ab-h"><div class="dlg">
+  <h2 id="ab-h">Who Am I</h2>
+  <p>I am Dr. Kholoud Ismail Srour AlZaanin, a lecturer at the Centre for Preparatory Studies, Dhofar University, Oman, with a PhD in Teaching English as a Foreign Language and 17 years of teaching experience.</p>
+  <p>I design and build every tool on Eternity myself and use them with my own students. The name comes from my first name, Kholoud, which means eternity in Arabic.</p>
+  <div class="row"><button class="btn gold" type="button" data-close>Close</button></div>
+</div></dialog>
+
+<dialog id="req" aria-labelledby="rq-h"><div class="dlg">
+  <h2 id="rq-h">Request Access</h2>
+  <p id="rq-t"></p>
+  <p>Email your name, institution and how you plan to use the tool to:</p>
+  <p class="mail">kalzaanin@du.edu.om</p>
+  <div class="row"><button class="btn" type="button" id="cp">Copy email address</button><a class="btn gold" id="ml" href="mailto:kalzaanin@du.edu.om" style="display:inline-flex;align-items:center;text-decoration:none">Open email</a><button class="btn" type="button" data-close>Close</button></div>
+  <p class="count" id="cpm" aria-live="polite"></p>
+</div></dialog>
+
+<script>
+{
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const A='https://claude.ai/artifact/';
+const R={
+ bc:['British Council, LearnEnglish: grammar explanations','https://learnenglish.britishcouncil.org'],
+ ielts:['IELTS official website: test format and task types','https://ielts.org'],
+ cam:['Cambridge English: Cambridge English Placement Test','https://www.cambridgeenglish.org'],
+ inside:['Full references for every text, recording and fact are listed inside the tool'],
+ own:['Model texts, questions and feedback written for this tool by its creator'],
+ gen:['Lesson content is generated by AI from the teacher\'s own material or topic, then reviewed and edited by the teacher'],
+ rub:['Marking criteria come from the rubric the teacher uploads'],
+ req:['Sources are listed for each user when access is given']
+};
+const TS='https://tools.alasemai.com/',AS='https://alasemai.com/tools/';
+const groups=[
+ {id:'sk',name:'The Four Skills',sub:'Listening, reading, writing and speaking companions, with the Mindset Companion.'},
+ {id:'sw',name:'Speaking and Writing Pathways',sub:'Step-by-step pathways from first ideas to a finished paragraph and a short talk.'},
+ {id:'gr',name:'Grammar',sub:'Self-checking practice with instant answers.'},
+ {id:'ex',name:'Exam Practice',sub:'Timed practice for placement and exit exams.'},
+ {id:'vs',name:'Vocabulary and Science',sub:'Words in four dimensions and interactive science.'},
+ {id:'tc',name:'Teacher Tools',sub:'Tools that build lessons, games and marks with AI. Available on request.'},
+ {id:'rs',name:'Research Tools',sub:'Tools for researchers and research students. Available on request.'},
+ {id:'cr',name:'Careers',sub:'Preparing young people for online and remote work.'},
+ {id:'md',name:'Medical Studies',sub:'Study aids for medical and pharmacy students.'}
+];
+const T=[
+ {g:'sk',n:'Listening Companion',who:'Students and teachers',u:'My%20IELTS%20Listening%20Companion.html',
+  d:'Eight units forming two full 40-question practice tests, with recorded conversations, talks, discussions and lectures. Learners preview, listen, answer and get immediate feedback on spelling, number, correction and distractor traps.',
+  tg:['Show the set-up card and teach the useful words, then run the 30-second preview.','Play once; switch on test mode for exam conditions.','After checking, replay the part where each trap happened and ask what changed.'],rf:['inside','ielts']},
+ {g:'sk',n:'Reading Companion',who:'Students and teachers',u:TS+'english/reading-companion.html',
+  d:'Sixteen short texts in eight units, with 192 questions and the proof in the text for every answer.',
+  tg:['Teach one question type at a time, then practise it in the tool.','Ask students to show the line in the text that proves each answer.'],rf:['own','ielts']},
+ {g:'sk',n:'Writing Companion',who:'Students and teachers',u:TS+'english/writing-companion.html',
+  d:'Plan it, build it, write it and check it: guided practice for charts, processes and essays, with model answers and checklists.',
+  tg:['Work through one model answer together before students write their own.','Students use the checklist before handing in.'],rf:['own','ielts']},
+ {g:'sk',n:'Speaking Cards',who:'Students and teachers',u:TS+'english/speaking-cards.html',
+  d:'Sixteen speaking cards with an examiner voice, timers for each part, sample answers and answering techniques.',
+  tg:['Teach one answering technique first, then use the cards in pairs with the timer.','Students record themselves and listen back.'],rf:['own','ielts']},
+ {g:'sk',n:'Mindset Companion',who:'Students and teachers',lock:1,
+  d:'An interactive companion for the eight units of a popular IELTS-preparation coursebook: games, puzzles, vocabulary and extra practice set in local contexts, large enough for the projector.',
+  tg:['Use one game at the start of each unit as a warm-up, and the extra practice as homework.'],rf:['own']},
+ {g:'sw',n:'Speak and Write Pathways',who:'Students and teachers',u:A+'Y2YcGd4HsixEKBpfoqfBsP',
+  d:'Six topics, each in six steps: read a model, plan ideas, practise the grammar, write sentence by sentence, check the paragraph, then speak from a cue card with a timer.',
+  sl:[['What I Did Last Summer','HpPNXEM989WPSjwEfhbzuP'],['Where I See Myself in Ten Years','XQfEtuLTaffCgiLDhhSiUV'],['A Memorable Journey','SX1BBg5HYYUDV8YcPyB6xm'],['A Person I Admire','F1YzkKDeJxaVwC7KmezqYj'],['My Hometown','Mm7VX11DyXf3iidvvQaE8S'],['My Favourite Hobby','HBL4Vu7VV2Pdn2AtNC6mWC']],
+  tg:['Give students one topic link or QR code; work is saved on their phone.','The checker flags common mistakes only; students send you their paragraph for full feedback.','Use the speaking step in class: one minute to prepare, one to two minutes to talk.'],rf:['own','ielts']},
+ {g:'sw',n:'My Daily Routine',who:'Students and teachers',u:TS+'english/my-daily-routine.html',
+  d:'Write a paragraph about your day in five small steps: read a model, plan, practise the grammar, write and check.',
+  tg:['Ideal for early learners: model the first sentence together.'],rf:['own']},
+ {g:'sw',n:'Writing Pathways',who:'Students and teachers',u:A+'23YpcrN36NX7BxqbHrvCTd',
+  d:'Nine guided writing lessons: family, a city, emails, a story, a description, essays and a summary.',
+  tg:['Each lesson has its own link and QR code; choose the one that matches your unit.','Ask students to bring their checked draft for peer review.'],rf:['own']},
+ {g:'gr',n:'Tenses and Passive Practice',who:'Students and teachers',u:TS+'english/present-passive-practice.html',
+  d:'Seven practice sets on present, past and future tenses (simple, continuous and perfect), active and passive: 288 questions with answers checked at once.',
+  sl:[['Present Tenses','BjT7gsYegmeFdzUKbrJR56'],['Past Tenses','R2ugXrLjjqzJzuTJvmNM6q'],['Future Tenses','GuSbgbZi4kknH2mtLmzwSH'],['Present Perfect','UBEc35AhnQRYYR9gYV9RiK'],['Past Perfect','SxGPyDKKgQvRua4bSy1f5F'],['Future Perfect','V9u5awJejCs8FU5QpYzr78'],['Present Passive','YRtrrDomamq8Um5XAR93b1']],
+  tg:['Set one tense after you teach it, as homework or a warm-up.','Use wrong answers to choose what to reteach.'],rf:['own','bc']},
+ {g:'ex',n:'English Mock Exams',who:'Students and teachers',u:TS+'english/exit-exam-1.html',
+  d:'Six full timed mock exams for placement and exit exams: reading, listening, grammar and vocabulary, with built-in recordings and a report showing which skills to practise next.',
+  sx:[['Version 1',TS+'english/exit-exam-1.html'],['Version 2',TS+'english/exit-exam-2.html'],['Version 3',TS+'english/exit-exam-3.html'],['Version 4',TS+'english/exit-exam-4.html'],['Version 5',TS+'english/exit-exam-5.html'],['Version 6',TS+'english/exit-exam-6.html']],
+  tg:['Use one version in class first, then let students practise the others on their phones.','Go through each student\'s report and set the skills it names.'],rf:['own','cam']},
+ {g:'ex',n:'Exit Exam Mock with Lessons',who:'Students and teachers',u:A+'Vi8TE7vedKQRNxmMbLz4a8',
+  d:'A 60-question mock in one sitting, with adaptive and class modes, a 90-minute clock, a result report and twelve grammar and vocabulary lessons linked to mistakes.',
+  tg:['Run it in class mode, then assign the lessons linked to each student\'s mistakes.'],rf:['own','cam']},
+ {g:'vs',n:'4D Dictionary',who:'Students',u:TS+'4d-dictionary.html',
+  d:'Everyday English words in four layers: meaning, sound, picture and use in context, with the story of each word and its neighbours in other languages.',
+  tg:['Give each student one word to present to the class from its four layers.'],rf:['own']},
+ {g:'vs',n:'Energy Lab',who:'Science students',u:TS+'energy-lab.html',
+  d:'An interactive Arabic physics unit on energy: drop a ball and watch potential energy turn into kinetic energy, with calculations, a matching game and a self-test.',
+  tg:['Run the ball simulation on the projector before students try the calculations.'],rf:['own']},
+ {g:'tc',n:'Eternity Game Maker',who:'Teachers',lock:1,
+  d:'Photograph a lesson page or upload a Word or PDF file, and get a ready-made quiz game: live in class through a QR code on the board, or solo on each student\'s phone.',
+  tg:['Show the QR code on the board; students join on their phones.'],rf:['gen']},
+ {g:'tc',n:'Eternity Assistant',who:'Teachers and early researchers',lock:1,
+  d:'Upload a lesson or type a topic and get an interactive lesson tool, adapted to learners\' age, level, setting and the teaching approach you choose.',
+  tg:['Choose level, setting and approach before generating; check every item before class.'],rf:['gen']},
+ {g:'tc',n:'Writing Pathway Maker',who:'Teachers',lock:1,
+  d:'Type a writing topic and level; AI drafts a five-step guided lesson with a model text, planning questions, language practice, useful words and a checklist, which you edit and try as a student.',
+  tg:['Edit the model text so it matches your students\' context before sharing.'],rf:['gen']},
+ {g:'tc',n:'Set Maker',who:'Teachers',lock:1,
+  d:'Type one topic and get a whole practice set: vocabulary, two reading texts, a listening with recording, two writing tasks, a speaking card and a mini test, with answers checked twice.',
+  tg:['Build extra practice for a unit topic; review the answers before class.'],rf:['gen','ielts']},
+ {g:'tc',n:'Writing Marker',who:'Teachers',lock:1,
+  d:'Add your rubric, the writing question and numbered student texts without names. AI suggests a mark and a reason for each criterion; you change and confirm every mark.',
+  tg:['Never enter student names or IDs; add them only after you have your numbered scoresheet.'],rf:['rub','gen']},
+ {g:'rs',n:'Eternity Proposal Builder',who:'Researchers and postgraduates',lock:1,
+  d:'Type a research topic and build a complete proposal draft: problem statement, variables, questions and hypotheses, and methodology, in English or Arabic.',
+  tg:['Use it alongside the course; every section still needs supervisor feedback.'],rf:['req']},
+ {g:'rs',n:'Eternity Research Studio',who:'Researchers',lock:1,
+  d:'A research companion from finding a research gap to manuscript quality control. It keeps the researcher\'s decisions and voice and never invents references, data or results.',
+  tg:['Access is arranged individually.'],rf:['req']},
+ {g:'rs',n:'Eternity Integrity',who:'Researchers',lock:1,
+  d:'Looks for signs that a research paper was written by AI rather than a person, using indicators beyond similarity checking.',
+  tg:['Results are evidence to discuss, not a final judgement.'],rf:['req']},
+ {g:'cr',n:'Eternity Employability',who:'Young people and their mentors',u:AS+'eternity-employability-agent.html',
+  d:'Builds a CV, recommends online work suited to the user\'s country and skills, and prepares them for real tasks.',
+  tg:['Sit with the learner for the first session and review the CV together.'],rf:['own']},
+ {g:'cr',n:'AI Platform Readiness Toolkit',who:'Young people',u:AS+'ai-platform-readiness.html',
+  d:'Prepares young people for work on AI-training platforms: a CV builder, a guide to suitable platforms, and practice for annotation, labelling and transcription tasks.',
+  tg:['Work through one practice task together before learners try the rest alone.'],rf:['own']},
+ {g:'md',n:'Ismail App',who:'Biology and medical students',u:A+'5aALuar1sa7LPtv5FxMmK1',
+  d:'An interactive 3D human body atlas: rotate the organs and read their labels.',
+  tg:['Use it on the projector to introduce each body system.'],rf:['own']},
+ {g:'md',n:'Bone Mnemonics',who:'Medical students',u:A+'2rD82h881cpQwMtdxGbfoB',
+  d:'Memory aids for learning the bones of the human body.',
+  tg:['Students quiz each other with one mnemonic a day.'],rf:['own']},
+ {g:'md',n:'Pharmacology II Study Kit',who:'Pharmacy and medical students',lock:1,
+  d:'A study kit for Pharmacology II: drug groups, key facts and self-testing.',
+  tg:['Pair it with lecture notes; revise one drug group per session.'],rf:['own']}
+];
+let pick='all',q='';
+const $=i=>document.getElementById(i);
+const chips=()=>{$('chips').innerHTML=[['all','All Tools'],...groups.map(g=>[g.id,g.name])].map(([k,v])=>`<button type="button" id="c-${k}" data-k="${k}" aria-pressed="${pick===k}">${esc(v)}</button>`).join('')};
+const card=t=>{const ref=t.rf.map(k=>R[k]).map(r=>`<li>${r[1]?`<a href="${esc(r[1])}">${esc(r[0])}</a>`:esc(r[0])}</li>`).join('');
+ const act=t.lock?`<button type="button" data-req="${esc(t.n)}">Request Access</button>`:t.u?`<a href="${esc(t.u)}">Open the Tool</a>`:'';
+ const sub=t.sl?t.sl.map(s=>[s[0],A+s[1]]):t.sx||null;
+ return `<article class="card"><div class="tags"><span class="tag">${esc(t.who)}</span>${t.lock?'<span class="tag lock">On Request</span>':'<span class="tag soon">Free</span>'}</div>
+ <h3>${esc(t.n)}</h3><p>${esc(t.d)}</p>
+ ${sub?`<div class="links">${sub.map(s=>`<a href="${esc(s[1])}">${esc(s[0])}</a>`).join('')}</div>`:''}
+ <details><summary>Teacher Guide</summary><ul>${t.tg.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></details>
+ <details><summary>References</summary><ul>${ref}</ul></details>
+ <div class="act">${act}</div></article>`};
+const draw=()=>{const s=q.toLowerCase().trim();let n=0;
+ $('cat').innerHTML=groups.filter(g=>pick==='all'||g.id===pick).map(g=>{const list=T.filter(t=>t.g===g.id&&(!s||(t.n+' '+t.d+' '+g.name+' '+t.who).toLowerCase().includes(s)));n+=list.length;if(!list.length&&s)return'';
+ return `<section class="sec" id="g-${g.id}"><div class="wrap"><h2>${esc(g.name)}</h2><p class="sub">${esc(g.sub)}</p><div class="grid">${list.map(card).join('')}</div></div></section>`}).join('')||'<section class="sec"><div class="wrap"><p class="none">No tools match your search.</p></div></section>';
+ $('count').textContent=`${n} tool${n===1?'':'s'} shown`};
+$('chips').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;pick=b.dataset.k;chips();draw();$('c-'+pick).focus()});
+$('q').addEventListener('input',e=>{q=e.target.value;draw()});
+const open=id=>{const d=$(id);try{d.showModal()}catch(_){d.setAttribute('open','')}};
+$('who').addEventListener('click',()=>open('about'));$('who3').addEventListener('click',()=>open('about'));$('who2').addEventListener('click',()=>open('about'));
+$('cat').addEventListener('click',e=>{const b=e.target.closest('[data-req]');if(!b)return;$('rq-t').textContent=b.dataset.req+' is shared with teachers and researchers on request.';$('ml').href='mailto:kalzaanin@du.edu.om?subject='+encodeURIComponent('Eternity access request: '+b.dataset.req);$('cpm').textContent='';open('req')});
+document.addEventListener('click',e=>{if(e.target.closest('[data-close]'))e.target.closest('dialog').close()});
+$('cp').addEventListener('click',async()=>{try{await navigator.clipboard.writeText('kalzaanin@du.edu.om');$('cpm').textContent='Email address copied.'}catch(_){$('cpm').textContent='Copy the address above by hand.'}});
+addEventListener('claude:export',e=>e.detail.setRows('#cat',T.map(t=>({Tool:t.n,Classification:groups.find(g=>g.id===t.g).name,For:t.who,Access:t.lock?'On request':'Free',Link:t.u||'',Description:t.d,'Teacher guide':t.tg.join(' '),References:t.rf.map(k=>R[k][0]).join('; ')}))));
+chips();draw();
+}
+</script>
+</body>
+</html>
