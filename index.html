@@ -122,6 +122,17 @@ dialog::backdrop{background:rgba(60,45,20,.45)}
 .dlg p{margin:0}
 .dlg .row{display:flex;flex-wrap:wrap;gap:8px;justify-content:flex-end;margin-top:6px}
 .mail{font-weight:700;overflow-wrap:anywhere;color:var(--lil)}
+.rqf{display:grid;gap:10px}
+.rqf label{display:grid;gap:4px;font-size:14px;font-weight:600;color:var(--dgold)}
+.rqf input,.rqf select,.rqf textarea{font:inherit;font-size:16px;color:var(--ink);background:#fff;border:1px solid var(--line);border-radius:4px;padding:9px 10px;width:100%}
+.rqf textarea{min-height:84px;resize:vertical}
+.rqf input:focus,.rqf select:focus,.rqf textarea:focus{outline:2px solid var(--lil2);outline-offset:1px}
+.rqf .hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.rqf .two{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+@media (max-width:520px){.rqf .two{grid-template-columns:1fr}}
+.rq-ok{color:var(--ink);font-weight:600}
+.rq-or{font-size:14px;color:var(--mute)}
+dialog{max-height:calc(100vh - 32px);overflow:auto}
 </style>
 <main id="cat"></main>
 
@@ -140,10 +151,22 @@ dialog::backdrop{background:rgba(60,45,20,.45)}
 <dialog id="req" aria-labelledby="rq-h"><div class="dlg">
   <h2 id="rq-h">Request Access</h2>
   <p id="rq-t"></p>
-  <p>Email your name, institution and how you plan to use the tool to:</p>
-  <p class="mail">kalzaanin@du.edu.om</p>
-  <div class="row"><button class="btn" type="button" id="cp">Copy email address</button><a class="btn gold" id="ml" href="mailto:kalzaanin@du.edu.om" style="display:inline-flex;align-items:center;text-decoration:none">Open email</a><button class="btn" type="button" data-close>Close</button></div>
-  <p class="count" id="cpm" aria-live="polite"></p>
+  <form class="rqf" id="rqf" novalidate>
+    <input type="hidden" name="Tool" id="rq-tool">
+    <div class="two">
+      <label>Full name<input name="Name" id="rq-name" autocomplete="name" required></label>
+      <label>Email<input name="email" id="rq-mail" type="email" autocomplete="email" required></label>
+    </div>
+    <div class="two">
+      <label>Institution<input name="Institution" id="rq-inst" autocomplete="organization" required></label>
+      <label>I am a<select name="Role" id="rq-role"><option>Teacher</option><option>Researcher</option><option>Research student</option><option>Other</option></select></label>
+    </div>
+    <label>How will you use the tool?<textarea name="Purpose" id="rq-why" required></textarea></label>
+    <div class="hp" aria-hidden="true"><label>Leave this empty<input name="_honey" tabindex="-1" autocomplete="off"></label></div>
+    <p class="count" id="rq-msg" aria-live="polite"></p>
+    <div class="row"><button class="btn" type="button" data-close>Close</button><button class="btn gold" type="submit" id="rq-send">Send Request</button></div>
+  </form>
+  <p class="rq-or">Or email <a class="mail" id="ml" href="mailto:Kholoud@alasemai.com">Kholoud@alasemai.com</a></p>
 </div></dialog>
 
 <script>
@@ -277,9 +300,17 @@ $('chips').addEventListener('click',e=>{const b=e.target.closest('button');if(!b
 $('q').addEventListener('input',e=>{q=e.target.value;draw()});
 const open=id=>{const d=$(id);try{d.showModal()}catch(_){d.setAttribute('open','')}};
 $('who').addEventListener('click',()=>open('about'));$('who3').addEventListener('click',()=>open('about'));$('who2').addEventListener('click',()=>open('about'));
-$('cat').addEventListener('click',e=>{const b=e.target.closest('[data-req]');if(!b)return;$('rq-t').textContent=b.dataset.req+' is shared with teachers and researchers on request.';$('ml').href='mailto:kalzaanin@du.edu.om?subject='+encodeURIComponent('Eternity access request: '+b.dataset.req);$('cpm').textContent='';open('req')});
+$('cat').addEventListener('click',e=>{const b=e.target.closest('[data-req]');if(!b)return;$('rq-t').className='';$('rq-t').textContent=b.dataset.req+' is shared with teachers and researchers on request. Fill in the form and I will reply by email.';$('rq-tool').value=b.dataset.req;$('ml').href='mailto:Kholoud@alasemai.com?subject='+encodeURIComponent('Eternity access request: '+b.dataset.req);$('rqf').hidden=false;$('rq-msg').textContent='';$('rq-send').disabled=false;open('req')});
 document.addEventListener('click',e=>{if(e.target.closest('[data-close]'))e.target.closest('dialog').close()});
-$('cp').addEventListener('click',async()=>{try{await navigator.clipboard.writeText('kalzaanin@du.edu.om');$('cpm').textContent='Email address copied.'}catch(_){$('cpm').textContent='Copy the address above by hand.'}});
+$('rqf').addEventListener('submit',async e=>{e.preventDefault();const f=$('rqf'),m=$('rq-msg');
+ for(const [id,lab] of [['rq-name','your name'],['rq-mail','your email'],['rq-inst','your institution'],['rq-why','how you will use the tool']]){const x=$(id);if(!x.value.trim()||(id=='rq-mail'&&!x.checkValidity())){m.textContent='Please add '+lab+'.';x.focus();return}}
+ const d=Object.fromEntries(new FormData(f));if(d._honey)return;
+ d._subject='Eternity access request: '+d.Tool;d._template='table';d._replyto=d.email;
+ $('rq-send').disabled=true;m.textContent='Sending...';
+ try{const r=await fetch('https://formsubmit.co/ajax/Kholoud@alasemai.com',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(d)});const j=await r.json().catch(()=>({}));
+  if(!r.ok||String(j.success)!=='true')throw 0;
+  f.reset();f.hidden=true;$('rq-t').textContent='Thank you. Your request for '+d.Tool+' has been sent. I will reply to '+d.email+'.';$('rq-t').className='rq-ok'}
+ catch(_){$('rq-send').disabled=false;m.textContent='The form could not be sent just now. Please email Kholoud@alasemai.com instead.'}});
 addEventListener('claude:export',e=>e.detail.setRows('#cat',T.map(t=>({Tool:t.n,Classification:groups.find(g=>g.id===t.g).name,For:t.who,Access:t.lock?'On request':'Free',Link:t.u||'',Description:t.d,'Teacher guide':t.tg.join(' '),References:t.rf.map(k=>R[k][0]).join('; ')}))));
 chips();draw();
 }
