@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Future continuous tense</title>
+<meta name="claude:search" content="An interactive English grammar lesson on the future continuous tense, set in the day of the big festival. Learners read the rule with time lines, build sentences, answer 50 questions in five stages with feedback, and write their own examples. Includes a teacher guide and answer key. Also called a grammar practice tool or tense quiz.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bowlby+One&amp;family=DM+Sans:wght@400;700;800&display=swap">
+<style>
+:root{color-scheme:light;--bg:#fff6e0;--ink:#3a0633;--card:#ffffff;--line:#f0d3c0;--main:#b5127a;--mainInk:#ffffff;--accent:#00716b;--accentInk:#ffffff;--soft:#ffe08a;--softInk:#3a0633;--mark:#ffc2e2;--markInk:#4d0532;--accentLine:#00716b;--good:#c9f0d3;--goodInk:#07351a;--bad:#ffd6d3;--badInk:#57090a;--r:30px;--head:"Bowlby One";--body:"DM Sans";--hw:400}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.55 var(--body),system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:var(--head),var(--body),sans-serif;line-height:1.1;margin:0;text-wrap:balance;font-weight:var(--hw,700)}
+h1{font-size:clamp(34px,6vw,54px);line-height:1.04}h2{font-size:clamp(25px,3.6vw,34px)}h3{font-size:19px}
+p{margin:0;max-width:68ch}
+.band{padding:clamp(28px,4vw,56px) max(5vw,16px)}.in{max-width:1160px;margin:auto;display:grid;grid-template-columns:minmax(0,1fr);gap:20px}
+button,input,textarea{font:inherit;color:inherit}
+button{color:var(--ink);min-height:44px;padding:8px 16px;border:2px solid var(--ink);border-radius:var(--r);background:var(--card);cursor:pointer;text-align:start}
+button.go{background:var(--accent);color:var(--accentInk);border-color:var(--accent);font-weight:700}
+button:disabled{opacity:.55;cursor:default}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+input,textarea{background:var(--card);border:2px solid var(--ink);border-radius:var(--r);padding:8px 12px;min-height:44px;font-size:17px}
+textarea{width:100%;min-height:84px;resize:vertical;display:block}
+mark{background:var(--mark);color:var(--markInk);padding:1px 5px;border-radius:4px;font-weight:700}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body data-l="a">
+<style>
+.bar{position:sticky;top:0;z-index:5;background:var(--main);color:var(--mainInk);padding:8px max(5vw,16px);display:flex;gap:6px 20px;align-items:center;flex-wrap:wrap}
+.bar b{font-family:var(--head),sans-serif;font-size:18px;margin-inline-end:auto}
+.bar nav{display:flex;gap:4px;overflow-x:auto;max-width:100%}
+.bar button{flex:none;border:0;background:none;color:inherit;padding:8px 12px}
+.bar button[aria-current=page]{background:var(--mainInk);color:var(--main);font-weight:700}
+.hero{background:var(--main);color:var(--mainInk);display:grid;grid-template-columns:1fr 1.15fr;align-items:stretch}
+.hero svg{width:100%;height:100%;min-height:300px;max-height:460px;display:block}
+.hero div{padding:clamp(24px,4vw,56px) max(5vw,16px);display:grid;gap:16px;align-content:center;justify-items:start}
+.hero .go{margin-top:6px}
+.hero p{font-size:18px}
+[data-l=b] .hero{grid-template-columns:1fr}[data-l=b] .hero svg{height:300px;order:-1}
+[data-l=c] .hero svg{order:-1}
+@media(max-width:680px){.hero,[data-l=b] .hero{grid-template-columns:1fr}.hero svg,[data-l] .hero svg{order:-1;height:220px;min-height:0}.bar button{padding:8px 9px;font-size:15px}.bar nav{gap:0}}
+.think li{display:grid;grid-template-columns:1fr auto;gap:12px;align-items:center;padding:12px 0;border-top:1px solid var(--line)}
+.think,.uses,.forms,.key,.plain{list-style:none;margin:0;padding:0}
+@media(max-width:560px){.think li{grid-template-columns:1fr}}
+button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.forms{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr))}
+.forms li{color:var(--ink);background:var(--card);border-radius:var(--r);padding:18px;display:grid;gap:8px;align-content:start}
+.forms .f{font-weight:700;font-size:18px}.forms .e{font-size:18px}
+.soft{background:var(--soft);color:var(--softInk)}
+.uses li{display:grid;grid-template-columns:1fr 1fr;gap:8px 32px;align-items:center;padding:18px 0;border-top:2px solid var(--line)}
+.uses div{display:grid;gap:6px}.uses svg{width:100%;height:auto;max-width:460px}
+@media(max-width:640px){.uses li{grid-template-columns:1fr}}
+.in.two{display:grid;gap:24px 40px;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}
+</style>
+<header class="bar"><b>Future continuous</b><nav aria-label="Steps"><button data-go="rule">Rule</button><button data-go="build">Build</button><button data-go="practise">Practise</button><button data-go="create">Create</button><button data-go="teacher">Teacher</button></nav></header>
+<main>
+<section data-v="rule">
+<div class="hero"><div><h1>Future continuous</h1><p>At eight tomorrow night the band will be playing. Learn the rule for actions in progress in the future, then use it to run a festival.</p><button class="go" data-go="build">Build with the rule</button></div><svg viewBox="0 0 600 400" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Picture of the day of the big festival"><rect x="0" y="0" width="600" height="400" fill="#5a0f63" /><path d="M128 110L166 110" fill="none" stroke="#ffcf3f" stroke-width="6" stroke-linecap="round" /><circle cx="178" cy="110" r="4" fill="#ffcf3f" /><path d="M125.5884462484929 119.00001908652685L158.49738832864458 138.00005938030574" fill="none" stroke="#ffcf3f" stroke-width="6" stroke-linecap="round" /><circle cx="168.88968582763985" cy="144.000072104657" r="4" fill="#ffcf3f" /><path d="M118.99996182690582 125.58847930730377L137.99988123926255 158.4974911782784" fill="none" stroke="#ffcf3f" stroke-width="6" stroke-linecap="round" /><circle cx="143.9998557905331" cy="168.88981071648095" r="4" fill="#ffcf3f" /><path d="M109.99993388230814 127.99999999987857L109.99979430051422 165.99999999962222" fill="none" stroke="#ffcf3f" stroke-width="6" stroke-linecap="round" /><circle cx="109.99975022205298" cy="177.99999999954127" r="4" fill="#ffcf3f" /><path d="M100.99992365397355 125.58841318947171L81.99976247902885 158.4972854783564" fill="none" stroke="#ffcf3f" stroke-width="6" stroke-linecap="round" /><circle cx="75.99971158167787" cy="168.8895609380042" r="4" fill="#ffcf3f" /><path d="M94.41148763409568 118.99990456716336L61.502405972742096 137.99970309784158" fill="none" stroke="#ffcf3f" stroke-width="6" stroke-linecap="round" /><circle cx="51.11006439547255" cy="143.9996394759505" r="4" fill="#ffcf3f" /><path d="M92.00000000048573 109.99986776461628L54.000000001511154 109.99958860102845" fill="none" stroke="#ffcf3f" stroke-width="6" stroke-linecap="round" /><circle cx="42.00000000183498" cy="109.99950044410598" r="4" fill="#ffcf3f" /><path d="M94.41161986975982 100.99986639459539L61.50281737258612 81.99958433874123" fill="none" stroke="#ffcf3f" stroke-width="6" stroke-linecap="round" /><circle cx="51.110563952426006" cy="75.99949526847149" r="4" fill="#ffcf3f" /><path d="M101.00015269270052 94.41145457570545L82.0004750439572 61.50230312441697" fill="none" stroke="#ffcf3f" stroke-width="6" stroke-linecap="round" /><circle cx="76.00057683909088" cy="51.109939508220606" r="4" fill="#ffcf3f" /><path d="M110.00019835307558 92.00000000109289L110.00061709845734 54.000000003400096" fill="none" stroke="#ffcf3f" stroke-width="6" stroke-linecap="round" /><circle cx="110.00074933384106" cy="42.000000004128694" r="4" fill="#ffcf3f" /><path d="M119.00019086466133 94.41165292920168L138.0005938011686 61.502920224183" fill="none" stroke="#ffcf3f" stroke-width="6" stroke-linecap="round" /><circle cx="144.0007210442762" cy="51.110688843650784" r="4" fill="#ffcf3f" /><path d="M125.58857848247445 101.00020995268585L158.49779972325382 82.00065318613376" fill="none" stroke="#ffcf3f" stroke-width="6" stroke-linecap="round" /><circle cx="168.89018537823677" cy="76.000793154591" r="4" fill="#ffcf3f" /><path d="M487.64119840114233 93.57604795431111L524.8837283591096 101.12548252452342" fill="none" stroke="#3fd6c4" stroke-width="6" stroke-linecap="round" /><circle cx="536.6445272932044" cy="103.50951449406416" r="4" fill="#3fd6c4" /><path d="M483.4896873995595 101.9175640909611L511.96791635418515 127.07686606076786" fill="none" stroke="#3fd6c4" stroke-width="6" stroke-linecap="round" /><circle cx="520.9610412872248" cy="135.02190878807525" r="4" fill="#3fd6c4" /><path d="M475.7236090363027 107.0657639617907L487.8067836684973 143.0934878811266" fill="none" stroke="#3fd6c4" stroke-width="6" stroke-linecap="round" /><circle cx="491.6225230260324" cy="154.47066385565375" r="4" fill="#3fd6c4" /><path d="M466.42388724597305 107.64118526546574L458.8743158763605 144.88368749256009" fill="none" stroke="#3fd6c4" stroke-width="6" stroke-linecap="round" /><circle cx="456.4902407070092" cy="156.64447766953725" r="4" fill="#3fd6c4" /><path d="M458.08238635873073 103.48964362381126L432.92297978271773 131.96778016296838" fill="none" stroke="#3fd6c4" stroke-width="6" stroke-linecap="round" /><circle cx="424.97790402187155" cy="140.9608759121759" r="4" fill="#3fd6c4" /><path d="M452.93421501433454 95.7235463502128L416.9064467112629 107.8065886451065" fill="none" stroke="#3fd6c4" stroke-width="6" stroke-linecap="round" /><circle cx="405.52925672081926" cy="111.62228621191504" r="4" fill="#3fd6c4" /><path d="M452.35882787044886 86.42382244630541L415.1163533747299 78.87411427739461" fill="none" stroke="#3fd6c4" stroke-width="6" stroke-linecap="round" /><circle cx="403.3555719550291" cy="76.48999590826489" r="4" fill="#3fd6c4" /><path d="M456.51040015211896 78.0823368085833L428.0323560288146 52.92282562670362" fill="none" stroke="#3fd6c4" stroke-width="6" stroke-linecap="round" /><circle cx="419.0392894635606" cy="44.97771683242582" r="4" fill="#3fd6c4" /><path d="M464.2765163359543 72.93419399068998L452.1936063785245 36.90638130436882" fill="none" stroke="#3fd6c4" stroke-width="6" stroke-linecap="round" /><circle cx="448.377950602494" cy="25.52917729816214" r="4" fill="#3fd6c4" /><path d="M473.57624235331394 72.35884100660154L481.1260873214212 35.11639424276034" fill="none" stroke="#3fd6c4" stroke-width="6" stroke-linecap="round" /><circle cx="483.5102488902972" cy="23.3556215804947" r="4" fill="#3fd6c4" /><path d="M481.9177127414033 76.51044392823124L507.07732852881026 48.032492221163864" fill="none" stroke="#3fd6c4" stroke-width="6" stroke-linecap="round" /><circle cx="515.0224703564124" cy="39.039454839984685" r="4" fill="#3fd6c4" /><path d="M487.0658270327243 84.27657902219865L523.0936841018089 72.19380140239579" fill="none" stroke="#3fd6c4" stroke-width="6" stroke-linecap="round" /><circle cx="534.4709021236251" cy="68.37818741719488" r="4" fill="#3fd6c4" /><path d="M336.57909789205195 77.00953016155572L371.57941566416156 91.80742716928444" fill="none" stroke="#ff7bbd" stroke-width="6" stroke-linecap="round" /><circle cx="382.6321475921962" cy="96.48044727698823" r="4" fill="#ff7bbd" /><path d="M330.8531372831759 84.35999342313697L353.76531599210284 114.6755350942039" fill="none" stroke="#ff7bbd" stroke-width="6" stroke-linecap="round" /><circle cx="361.00074084755346" cy="124.24886404296187" r="4" fill="#ff7bbd" /><path d="M322.21907401531496 87.86269046125342L326.90378582542434 125.57281476834397" fill="none" stroke="#ff7bbd" stroke-width="6" stroke-linecap="round" /><circle cx="328.383168502301" cy="137.48127507584627" r="4" fill="#ff7bbd" /><path d="M312.9904089400646 86.57907214449813L298.19238336908984 121.57933556066084" fill="none" stroke="#ff7bbd" stroke-width="6" stroke-linecap="round" /><circle cx="293.51932266246627" cy="132.6320503236596" r="4" fill="#ff7bbd" /><path d="M305.63996671116064 80.85308453590157L275.32434087916647 103.76515188947157" fill="none" stroke="#ff7bbd" stroke-width="6" stroke-linecap="round" /><circle cx="265.75098535327356" cy="111.00054158007262" r="4" fill="#ff7bbd" /><path d="M302.1373013877531 72.21900840197424L264.4271598730096 76.90358169503094" fill="none" stroke="#ff7bbd" stroke-width="6" stroke-linecap="round" /><circle cx="252.51869413151167" cy="78.38292062968043" r="4" fill="#ff7bbd" /><path d="M303.4209536032794 62.990348041779484L268.4207445435358 48.19219390775838" fill="none" stroke="#ff7bbd" stroke-width="6" stroke-linecap="round" /><circle cx="257.3680469457221" cy="43.519092602278036" r="4" fill="#ff7bbd" /><path d="M309.1469682115192 55.63992684565203L286.2350122136153 25.32421685313964" fill="none" stroke="#ff7bbd" stroke-width="6" stroke-linecap="round" /><circle cx="278.9996576879614" cy="15.75083475024099" r="4" fill="#ff7bbd" /><path d="M317.78105721139644 52.137293237000605L313.09662243545563 14.427134515112996" fill="none" stroke="#ff7bbd" stroke-width="6" stroke-linecap="round" /><circle cx="311.61732724305324" cy="2.518663339780062" r="4" fill="#ff7bbd" /><path d="M327.00971285641106 53.420979351280565L341.8079955532789 18.420824648428436" fill="none" stroke="#ff7bbd" stroke-width="6" stroke-linecap="round" /><circle cx="346.48113745755296" cy="7.368144215948817" r="4" fill="#ff7bbd" /><path d="M334.36011301966283 59.14702095908642L364.67590717228444 36.23517631715775" fill="none" stroke="#ff7bbd" stroke-width="6" stroke-linecap="round" /><circle cx="374.2493158520597" cy="28.999856956548705" r="4" fill="#ff7bbd" /><path d="M337.86271491351084 67.78112282479707L375.5728908420338 63.0968265660353" fill="none" stroke="#ff7bbd" stroke-width="6" stroke-linecap="round" /><circle cx="387.481367451041" cy="61.6175751159" r="4" fill="#ff7bbd" /><path d="M150 200H450L480 330H120Z" fill="#ff7bbd" /><path d="M150 200H450L456 226H144Z" fill="#ffcf3f" /><rect x="120" y="326" width="360" height="20" fill="#2f0536" /><path d="M200 226l-26 100h52z" fill="#ffd9ec" opacity=".55"/><path d="M290 226l-26 100h52z" fill="#ffd9ec" opacity=".55"/><path d="M380 226l-26 100h52z" fill="#ffd9ec" opacity=".55"/><circle cx="210" cy="262" r="13" fill="#2f0536" /><path d="M190 326q0-48 20-48t20 48z" fill="#2f0536" /><path d="M196 292l-16-20M224 292l16-32" fill="none" stroke="#2f0536" stroke-width="7" stroke-linecap="round" /><circle cx="300" cy="262" r="13" fill="#2f0536" /><path d="M280 326q0-48 20-48t20 48z" fill="#2f0536" /><path d="M286 292l-16-26M314 292l16-26" fill="none" stroke="#2f0536" stroke-width="7" stroke-linecap="round" /><circle cx="390" cy="262" r="13" fill="#2f0536" /><path d="M370 326q0-48 20-48t20 48z" fill="#2f0536" /><path d="M376 292l-16-32M404 292l16-20" fill="none" stroke="#2f0536" stroke-width="7" stroke-linecap="round" /><circle cx="20" cy="384" r="24" fill="#2f0536" /><circle cx="61" cy="377" r="24" fill="#2f0536" /><circle cx="102" cy="370" r="24" fill="#2f0536" /><circle cx="143" cy="384" r="24" fill="#2f0536" /><circle cx="184" cy="377" r="24" fill="#2f0536" /><circle cx="225" cy="370" r="24" fill="#2f0536" /><circle cx="266" cy="384" r="24" fill="#2f0536" /><circle cx="307" cy="377" r="24" fill="#2f0536" /><circle cx="348" cy="370" r="24" fill="#2f0536" /><circle cx="389" cy="384" r="24" fill="#2f0536" /><circle cx="430" cy="377" r="24" fill="#2f0536" /><circle cx="471" cy="370" r="24" fill="#2f0536" /><circle cx="512" cy="384" r="24" fill="#2f0536" /><circle cx="553" cy="377" r="24" fill="#2f0536" /><circle cx="594" cy="370" r="24" fill="#2f0536" /><path d="M40 372v-36" fill="none" stroke="#2f0536" stroke-width="9" stroke-linecap="round" /><path d="M124 372v-50" fill="none" stroke="#2f0536" stroke-width="9" stroke-linecap="round" /><path d="M208 372v-36" fill="none" stroke="#2f0536" stroke-width="9" stroke-linecap="round" /><path d="M292 372v-50" fill="none" stroke="#2f0536" stroke-width="9" stroke-linecap="round" /><path d="M376 372v-36" fill="none" stroke="#2f0536" stroke-width="9" stroke-linecap="round" /><path d="M460 372v-50" fill="none" stroke="#2f0536" stroke-width="9" stroke-linecap="round" /><path d="M544 372v-36" fill="none" stroke="#2f0536" stroke-width="9" stroke-linecap="round" /></svg></div>
+<div class="band"><div class="in"><h2>Before you read: what do you think now?</h2><p>Answer from what you already know. There are no marks here. You will come back to these answers at the end and see what changed.</p><ul class="think" id="think"></ul></div></div>
+<div class="band soft"><div class="in"><h2>The rule: how to form it</h2><ul class="forms"><li><h3>Positive form</h3><p class="f">subject + will be + verb-ing</p><p class="e">The band <mark>will be playing</mark>.</p></li>
+<li><h3>Negative form</h3><p class="f">subject + will not be + verb-ing</p><p class="e">We <mark>will not be selling</mark> tickets at the gate.</p></li>
+<li><h3>Question form</h3><p class="f">Will + subject + be + verb-ing</p><p class="e"><mark>Will</mark> you <mark>be using</mark> this stage?</p></li>
+<li><h3>State verbs and time words</h3><p class="f">state verbs use will + base verb; after when and while, use a present form</p><p class="e">You <mark>will know</mark> the way when you <mark>see</mark> the lights.</p></li></ul></div></div>
+<div class="band"><div class="in"><h2>The rule: when to use it</h2><ul class="uses"><li><div><h3>In progress at a future time</h3><p>We use it for an action that will be in the middle at a certain time in the future.</p><p>This time tomorrow we <mark>will be dancing</mark>.</p></div><svg viewBox="0 0 320 78" role="img" aria-label="Time line" style="font:14px var(--body),sans-serif;fill:var(--ink)"><path d="M8 40H312" stroke="var(--ink)" stroke-width="2.5"/><path d="M306 33l10 7l-10 7" fill="none" stroke="var(--ink)" stroke-width="2.5"/><path d="M160 26v28" stroke="var(--ink)" stroke-width="2.5"/><text x="160" y="70" text-anchor="middle">now</text><path d="M208 40q7.8 -10 15.6 0q7.8 10 15.6 0q7.8 -10 15.6 0q7.8 10 15.6 0q7.8 -10 15.6 0" fill="none" stroke="var(--accentLine)" stroke-width="6" stroke-linecap="round"/><path d="M247 26v28" stroke="var(--accentLine)" stroke-width="4"/><text x="247" y="70" text-anchor="middle">8 pm</text></svg></li>
+<li><div><h3>Expected as part of the plan</h3><p>We use it for something that will happen as a normal part of the programme.</p><p>The mayor <mark>will be giving</mark> a short speech after lunch.</p></div><svg viewBox="0 0 320 78" role="img" aria-label="Time line" style="font:14px var(--body),sans-serif;fill:var(--ink)"><path d="M8 40H312" stroke="var(--ink)" stroke-width="2.5"/><path d="M306 33l10 7l-10 7" fill="none" stroke="var(--ink)" stroke-width="2.5"/><path d="M160 26v28" stroke="var(--ink)" stroke-width="2.5"/><text x="160" y="70" text-anchor="middle">now</text><path d="M160 40H226" stroke="var(--accentLine)" stroke-width="12" stroke-linecap="round"/><circle cx="238" cy="40" r="8" fill="var(--accentLine)"/><text x="238" y="70" text-anchor="middle">planned</text></svg></li>
+<li><div><h3>Polite questions about plans</h3><p>We use it in questions to ask about someone’s plans without asking them to change anything.</p><p><mark>Will</mark> you <mark>be staying</mark> for the fireworks?</p></div><svg viewBox="0 0 320 78" role="img" aria-label="Time line" style="font:14px var(--body),sans-serif;fill:var(--ink)"><path d="M8 40H312" stroke="var(--ink)" stroke-width="2.5"/><path d="M306 33l10 7l-10 7" fill="none" stroke="var(--ink)" stroke-width="2.5"/><path d="M160 26v28" stroke="var(--ink)" stroke-width="2.5"/><text x="160" y="70" text-anchor="middle">now</text><text x="244" y="32" text-anchor="middle" style="font-size:32px;font-weight:700;fill:var(--accentLine)">?</text></svg></li></ul></div></div>
+<div class="band soft"><div class="in two"><div><h2>Words that often help</h2><p style="margin-top:12px">at eight tomorrow night, this time tomorrow, this time next week, all evening, from six to nine, when you arrive</p></div><div><h2>Do not mix it up</h2><p style="margin-top:12px">The future continuous is in progress at a future time: "At eight, she will be singing." The future simple is a complete event: "She will sing her new song."</p></div></div></div>
+</section>
+
+<style>
+.frame{background:var(--card);border-radius:var(--r);padding:clamp(18px,3vw,32px);display:flex;flex-wrap:wrap;gap:10px;align-items:center;font-size:clamp(19px,2.6vw,25px)}
+.slot{min-width:84px;min-height:48px;border:2px dashed var(--ink);background:none;text-align:center;font-weight:700}
+.slot.full{border-style:solid;background:var(--mark);color:var(--markInk)}
+.say{border-radius:var(--r);padding:14px 18px;background:var(--soft);color:var(--softInk);display:grid;gap:6px}
+.say.ok{background:var(--good);color:var(--goodInk)}.say.no{background:var(--bad);color:var(--badInk)}
+.lab{font-weight:700;flex:0 0 84px}
+</style>
+<section data-v="build" hidden><div class="band"><div class="in">
+<h2>Build your own sentence from the rule</h2>
+<p>You choose the ideas. The rule tells you which words you need. Pick a subject, an action and a sentence type, then fill the empty spaces.</p>
+<div class="row" id="bs"></div><div class="row" id="bv"></div><div class="row" id="bm"></div>
+<div class="frame" id="frame"></div>
+<div class="row" id="pal" aria-label="Word bank"></div>
+<div class="row"><button class="go" id="bcheck">Check my sentence</button><button id="bclear">Clear</button><span id="bcount"></span></div>
+<div class="say" id="bsay" aria-live="polite"></div>
+</div></div></section>
+
+<style>
+.stages{display:grid;grid-template-columns:repeat(5,1fr);gap:8px}.stages button{display:grid;gap:2px;padding:10px 12px;align-content:start}.stages small{font-size:14px}
+.stages [aria-current=step]{background:var(--main);color:var(--mainInk);border-color:var(--main)}
+@media(max-width:680px){.stages{display:flex;overflow-x:auto}.stages button{flex:0 0 132px}}
+.pips{display:flex;flex-wrap:wrap;gap:6px}.pips button{width:44px;padding:0;text-align:center;border-width:1.5px;font-size:15px}
+.pips .r2{background:var(--good);color:var(--goodInk)}.pips .r1{background:var(--mark);color:var(--markInk)}.pips .r0{background:var(--bad);color:var(--badInk)}
+.pips [aria-current=true]{outline:3px solid var(--accent);outline-offset:1px}
+.card{background:var(--card);border-radius:calc(var(--r)*1.4);padding:clamp(18px,3.4vw,40px);display:grid;grid-template-columns:minmax(0,1fr);gap:18px;}
+.s{font-size:clamp(20px,2.7vw,27px);line-height:1.5;max-width:46ch}
+.s input{width:min(100%,11em);font-size:inherit;margin:2px 4px}
+.opts{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr))}
+.opts .right{background:var(--good);color:var(--goodInk);opacity:1}.opts .wrong{background:var(--bad);color:var(--badInk);opacity:1}
+.tray{min-height:62px;border-bottom:3px solid var(--ink);padding-bottom:8px}
+.fix button{padding:4px 9px;border-color:var(--line);font-size:clamp(19px,2.5vw,24px)}.fix button:disabled{opacity:1}.fix .bad{background:var(--bad);color:var(--badInk);text-decoration:line-through}
+.meter{display:grid;grid-template-columns:minmax(0,15em) 1fr 3.4em;gap:6px 14px;align-items:center}
+.meter i{display:block;height:16px;background:var(--line);border-radius:9px;overflow:hidden}.meter i::before{content:"";display:block;height:100%;width:var(--w);background:var(--accent)}
+@media(max-width:560px){.meter{grid-template-columns:1fr 3.4em}.meter{grid-auto-flow:dense}.meter i{grid-column:1/-1}}
+</style>
+<section data-v="practise" hidden><div class="band"><div class="in">
+<div class="row" style="justify-content:space-between"><h2>50 questions</h2><strong id="score"></strong></div>
+<div class="stages" id="stages"></div>
+<div class="card" id="card"></div>
+<div class="row"><button id="prev">Back</button><button class="go" id="next">Next question</button></div>
+<div class="pips" id="pips" aria-label="Questions in this stage"></div>
+</div></div>
+<div class="band soft"><div class="in"><h2>What your answers show about each rule</h2><div class="meter" id="meter"></div><p id="advice"></p><div class="row"><button id="redo">Try again the ones I missed</button><button id="reset">Start all 50 again</button></div></div></div>
+</section>
+
+<style>
+.write{display:grid;gap:22px}.write label{font-weight:700;display:grid;gap:8px}.write textarea{font-weight:400}
+.back li{padding:14px 0;border-top:1px solid var(--line);display:grid;gap:4px}
+</style>
+<section data-v="create" hidden><div class="band"><div class="in">
+<h2>Now make the rule yours</h2><p>Use the rule to say something new and true about your own life. The checker looks only at the form. Ask a partner or your teacher about the meaning.</p>
+<div class="write" id="write"></div>
+</div></div>
+<div class="band soft"><div class="in"><h2>What did you think at the start?</h2><ul class="back plain" id="back"></ul></div></div>
+<div class="band"><div class="in"><h2>Share your work</h2><div class="row"><label for="who">Your name</label><input id="who" autocomplete="off"><button class="go" id="copy">Copy my work and score</button><span id="copied" role="status"></span></div><p>Paste it into a message or a document for your teacher.</p></div></div>
+</section>
+
+<style>
+details{border-top:2px solid var(--line);padding:14px 0}summary{cursor:pointer;font-weight:700;font-size:18px;min-height:32px}details>*+*{margin-top:12px}
+.key{display:grid;gap:8px;padding-inline-start:2em;list-style:decimal}
+.refs{padding-inline-start:1.2em;display:grid;gap:8px}
+</style>
+<section data-v="teacher" hidden><div class="band"><div class="in">
+<h2>Teacher guide</h2>
+<p>This tool is deductive because the rule comes first. It is constructivist because learners then do the work: they state what they believe, build sentences from the rule, justify their choices, repair errors and return to their first ideas.</p>
+<details open><summary>Lesson plan, about 100 minutes in two sessions</summary><ol>
+<li><strong>Before you read (5 minutes).</strong> Learners answer alone, then compare with a partner. Do not correct them yet.</li>
+<li><strong>Rule (15 minutes).</strong> Project the forms and time lines. Ask learners to explain each time line to each other.</li>
+<li><strong>Build (15 minutes).</strong> Pairs build at least six sentences: two positive, two negative and two questions.</li>
+<li><strong>Practise (45 minutes).</strong> Five stages of ten questions. A wrong first answer brings the rule back, so learners reason again before they see the answer.</li>
+<li><strong>Create (20 minutes).</strong> Learners write about their own lives, put the rule into their own words and revisit their first answers.</li></ol></details>
+<details><summary>What the five stages train</summary><ol>
+<li><strong>Match.</strong> Decide which use of the rule explains a sentence.</li><li><strong>Form.</strong> Produce the verb form.</li><li><strong>Order.</strong> Construct the word order.</li><li><strong>Repair.</strong> Find a mistake and correct it.</li><li><strong>Decide.</strong> Choose between this tense and similar ones in context.</li></ol></details>
+<details><summary>Colours and marking</summary><p>A full mark is a right answer on the first try. A half mark is a right answer after seeing the rule again. Contractions such as "don't" and "do not" are both accepted. Progress stays only in the browser on that device.</p></details>
+<details><summary>Answer key for all 50 questions</summary><ol class="key" id="key"></ol></details>
+<details><summary>References</summary><ul class="refs">
+<li>Bruner, J. S. (1961). The act of discovery. <em>Harvard Educational Review, 31</em>, 21–32.</li>
+<li>Ellis, R. (2006). Current issues in the teaching of grammar: An SLA perspective. <em>TESOL Quarterly, 40</em>(1), 83–107.</li>
+<li>Murphy, R. (2019). <em>English grammar in use</em> (5th ed.). Cambridge University Press.</li>
+<li>Swan, M. (2016). <em>Practical English usage</em> (4th ed.). Oxford University Press.</li>
+<li>Thornbury, S. (1999). <em>How to teach grammar</em>. Longman.</li>
+<li>Vygotsky, L. S. (1978). <em>Mind in society: The development of higher psychological processes</em>. Harvard University Press.</li></ul>
+<p>The examples and questions were written for this tool and are not taken from these books.</p></details>
+</div></div></section>
+</main>
+<footer class="band" style="background:var(--main);color:var(--mainInk);padding-block:22px"><div class="in"><p>Created by Dr. Kholoud Ismail Srour AlZaanin, Al Asem</p></div></footer>
+<script>
+{
+// D holds this tool's rules and questions. The code below is the same in all 12 tools.
+const D={"id":"fc","n":"Future continuous","time":"at eight tomorrow night","subs":[["I","I"],
+["The singer","s"],
+["The dancers","p"],
+["The cameraman","s"],
+["We","p"]],"verbs":[["wear","wears","wore","worn","wearing","a gold costume"],
+["play","plays","played","played","playing","the drums"],
+["wait for","waits for","waited for","waited for","waiting for","the show"],
+["sell","sells","sold","sold","selling","hot corn"]],"uses":["1","2","3"],"rules":{"1":{"t":"In progress at a future time","d":"We use it for an action that will be in the middle at a certain time in the future."},"2":{"t":"Expected as part of the plan","d":"We use it for something that will happen as a normal part of the programme."},"3":{"t":"Polite questions about plans","d":"We use it in questions to ask about someone’s plans without asking them to change anything."},"a":{"t":"Positive form","f":"subject + will be + verb-ing"},"n":{"t":"Negative form","f":"subject + will not be + verb-ing"},"q":{"t":"Question form","f":"Will + subject + be + verb-ing"},"s":{"t":"State verbs and time words","f":"state verbs use will + base verb; after when and while, use a present form"}},"think":[["\"I will sing at eight\" and \"I will be singing at eight\" tell us exactly the same thing.",false,"The first says that I start at eight. The second says that I am in the middle of it at eight."],
+["\"Will you be using this?\" is a polite way to ask about plans.",true,"It asks about the plan without pushing the other person."],
+["After \"when\", we say \"when you will arrive\".",false,"We use the present simple: \"When you arrive, we will be dancing.\""]],"make":["Write what you and two friends will be doing this time tomorrow.","Write what you will not be doing next Friday.","Write three polite questions about a visitor’s plans.","Imagine a festival in your town. Write what people will be doing at eight in the evening."],"q":[["At nine tomorrow night, thousands of people will be watching the fireworks.","1"],
+["Doctor Reem will be visiting the first-aid tent as usual on Friday.","2"],
+["Will you be using the microphone after the show?","3"],
+["This time next week, we will be taking down the tents.","1"],
+["As usual, the school band will be opening the festival this year.","2"],
+["Will you be bringing your own chairs?","3"],
+["Don't call me at six. I will be driving to the stadium.","1"],
+["Our food trucks will be serving the usual menu again on Saturday.","2"],
+["Will your group be eating with us on Sunday?","3"],
+["When you arrive, the children will be painting the wall.","1"],
+["At eight tomorrow, the choir ___ (sing) on the main stage.","will be singing","1"],
+["This time on Saturday, I ___ (sit) in the front row.","will be sitting","1"],
+["The dancers ___ (not / practise) at noon because it is too hot.","will not be practising/will not be practicing","n"],
+["We ___ (not / use) plastic cups all weekend.","will not be using","n"],
+["___ (you / sell) T-shirts at the gate tomorrow?","will you be selling","q"],
+["What ___ (the band / do) at five o'clock?","will the band be doing","q"],
+["From ten to twelve, the clowns ___ (walk) around the park.","will be walking","a"],
+["You ___ (know) the answer tomorrow.","will know","s"],
+["When you ___ (see) the red tent, turn left.","see","s"],
+["At midnight, the cleaners ___ (collect) the rubbish.","will be collecting","a"],
+["The drummers will be practising all_afternoon.","a"],
+["I won't be working on_the_last_day.","n"],
+["Will the singer be signing photos?","q"],
+["We'll be dancing this_time_tomorrow.","1"],
+["Where will the buses be waiting?","q"],
+["The gates won't be opening before_noon.","n"],
+["How long will you be staying?","3"],
+["Everyone will be wearing bright colours.","a"],
+["Who will be filming the show?","q"],
+["My brother will be selling juice all_day.","a"],
+["At nine o'clock, she will {singing>be singing} on stage.","a"],
+["The guards {will be stand>will be standing} near the gate all night.","a"],
+["We {won't be sell>won't be selling/will not be selling} food after ten.","n"],
+["{Will be you using>Will you be using} this table later?","q"],
+["This time tomorrow, I {will be sleep>will be sleeping} in a tent.","1"],
+["The children {will being playing>will be playing} games at four.","a"],
+["You {will be knowing>will know} the winner tonight.","s"],
+["When you {will arrive>arrive}, we will be cooking.","s"],
+["What {the artists will be doing>will the artists be doing} at noon?","q"],
+["They {will not being dancing>will not be dancing/won't be dancing} at five.","n"],
+["Don't phone at 7.30. The show starts at seven, so I ___ it.","'ll be watching","watch","'ve watched","At 7.30 the action will be in progress.","1"],
+["\"The speaker isn't working.\" \"I ___ it right now.\"","'ll fix","'ll be fixing at eight","fixed","The speaker decides now, so the future simple is right.","1"],
+["\"___ past the shop later? I need some batteries.\"","Will you be going","Have you gone","Did you go","This is a polite question about someone's plans.","3"],
+["Look for me at the gate at six. I ___ a yellow hat.","'ll be wearing","wore","have worn","At six, the action will be in progress.","1"],
+["By tomorrow night, the workers ___ the stage. It will be ready.","will have built","will be building","are building","\"By\" and \"ready\" show a finished action, so we use the future perfect.","1"],
+["This time next Sunday, the festival will be over and we ___ at home.","will be resting","rested","have rested","\"This time next Sunday\" is a moment in the future.","1"],
+["The mayor ___ the prize to the winner, and then everyone will go home.","will give","gave","is give","These are complete events in order, so the future simple is right.","2"],
+["You can stay with us. We ___ the guest room this weekend.","won't be using","didn't use","haven't used","This is a normal part of our weekend and it is not in our plans to use the room.","2"],
+["While you ___ the lights, I'll be preparing the sound.","are testing","will be testing","tested","After while we use a present form for the future.","s"],
+["In two hours, everyone ___ hungry.","will be","will be being","is been","Be is a state here, so we use will + base verb.","s"]]};
+const $=i=>document.getElementById(i),KEY='tense-'+D.id;
+const STAGES=[['Match','Which use of the rule explains this sentence?'],['Form','Write the missing words. Use the verb in brackets.'],['Order','Tap the words in the correct order.'],['Repair','One part breaks the rule. Tap it, then write the correction.'],['Decide','Read the situation and choose the best answer.']];
+let S={v:'rule',i:0,a:{},b:{},w:{},n:0,who:''};
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}window.claude?.hot?.snapshot(()=>S)};
+const mix=(arr,seed)=>{const a=arr.slice();let x=seed*7919+13;for(let i=a.length-1;i>0;i--){x=(x*1103515245+12345)%2147483648;const j=Math.floor(x/2147483648*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+const el=(tag,props={},...kids)=>{const e=Object.assign(document.createElement(tag),props);e.append(...kids);return e};
+
+// Comparing answers: capitals, punctuation and contractions do not matter
+const forms=s=>{let t=s.toLowerCase().replace(/[’‘`]/g,"'").replace(/[.,?!;:"]/g,' ').replace(/won't/g,'will not').replace(/can't|cannot/g,'can not').replace(/n't/g,' not').replace(/'ll/g,' will').replace(/'ve/g,' have').replace(/'re/g,' are').replace(/\bi'm/g,'i am').replace(/'d\b/g,' had').replace(/\s+/g,' ').trim();return [t.replace(/'s\b/g,' is'),t.replace(/'s\b/g,' has')]};
+const same=(a,b)=>{const x=forms(a),y=forms(b);return x.some(v=>y.includes(v))};
+
+// Views
+const show=v=>{if(!document.querySelector(`[data-v="${v}"]`))v='rule';S.v=v;document.querySelectorAll('[data-v]').forEach(s=>s.hidden=s.dataset.v!==v);document.querySelectorAll('nav [data-go]').forEach(b=>b.dataset.go===v?b.setAttribute('aria-current','page'):b.removeAttribute('aria-current'));if(v==='create')drawBack();save()};
+document.querySelectorAll('[data-go]').forEach(b=>b.onclick=()=>{show(b.dataset.go);try{history.replaceState(null,'','#'+b.dataset.go)}catch(e){}scrollTo(0,0)});
+addEventListener('hashchange',()=>show(location.hash.slice(1)));
+
+// First ideas
+function drawThink(){$('think').replaceChildren(...D.think.map(([t],k)=>el('li',{},el('span',{textContent:t}),el('div',{className:'row'},...['Agree','Disagree'].map(w=>{const b=el('button',{textContent:w,onclick(){S.b[k]=w;save();drawThink()}});b.setAttribute('aria-pressed',S.b[k]===w);return b})))))}
+function drawBack(){$('back').replaceChildren(...D.think.map(([t,ok,why],k)=>el('li',{},el('strong',{textContent:t}),el('span',{textContent:S.b[k]?`At the start you said: ${S.b[k]}. ${(S.b[k]==='Agree')===ok?'The rule supports you.':'The rule says something different.'}`:'You did not answer this at the start. Decide now, then read on.'}),el('span',{textContent:why}))))}
+
+// Sentence builder
+const B={s:0,v:0,m:0,put:[]};let need=[],bank=[];
+const who=D.subs,acts=D.verbs,TYPES=['Positive','Negative','Question'];
+function words(){const [,p]=who[B.s],[base,s,past,pp,ing]=acts[B.v],is=p==='I'?'am':p==='s'?'is':'are',was=p==='p'?'were':'was',has=p==='s'?'has':'have',n=B.m>0;
+ const t={ps:n?[p==='s'?'does':'do',base]:[p==='s'?s:base],pc:[is,ing],pp:[has,pp],ppc:[has,'been',ing],pas:n?['did',base]:[past],pac:[was,ing],pap:['had',pp],papc:['had','been',ing],fs:['will',base],fc:['will','be',ing],fp:['will','have',pp],fpc:['will','have','been',ing]}[D.id].slice();
+ if(B.m===1)t.splice(1,0,'not');return t}
+function newBuild(){B.put=[];need=words();const v=acts[B.v].slice(0,5),h=['do','does','did','am','is','are','was','were','has','have','had','been','be','will'];
+ const seed=B.s*31+B.v*7+B.m+3,extra=[...mix(h.filter(w=>!need.includes(w)),seed).slice(0,3),...mix([...new Set(v)].filter(w=>!need.includes(w)),seed).slice(0,2)];bank=mix([...need,...extra],seed+5);
+ $('bsay').className='say';$('bsay').textContent='Rule: '+D.rules['anq'[B.m]].f;drawBuild()}
+function chips(id,label,list,k){$(id).replaceChildren(el('span',{className:'lab',textContent:label}),...list.map((t,j)=>{const b=el('button',{textContent:t,onclick(){B[k]=j;newBuild()}});b.setAttribute('aria-pressed',B[k]===j);return b}))}
+function drawBuild(){chips('bs','Subject',who.map(x=>x[0]),'s');chips('bv','Action',acts.map(x=>x[0]+' '+x[5]),'v');chips('bm','Type',TYPES,'m');
+ const slot=j=>el('button',{className:'slot'+(B.put[j]!=null?' full':''),textContent:B.put[j]!=null?bank[B.put[j]]:'',ariaLabel:B.put[j]!=null?'Remove '+bank[B.put[j]]:'Empty space '+(j+1),onclick(){B.put[j]=null;drawBuild()}});
+ const sub=who[B.s][0],low=/^(I|[A-Z]\w+ and I|Omar|Salma|Huda|Yusuf|Dr|Mr|Captain|Captain .*)$/.test(sub)||/^(Dr|Captain|Inspector) /.test(sub)?sub:sub[0].toLowerCase()+sub.slice(1),q=B.m===2,sl=need.map((_,j)=>slot(j));
+ $('frame').replaceChildren(...(q?[sl[0],el('span',{textContent:low}),...sl.slice(1)]:[el('span',{textContent:sub}),...sl]),el('span',{textContent:acts[B.v][5]+' '+D.time+(q?'?':'.')}));
+ $('pal').replaceChildren(...bank.map((w,j)=>el('button',{textContent:w,disabled:B.put.includes(j),onclick(){let k=need.findIndex((_,x)=>B.put[x]==null);if(k<0)return;B.put[k]=j;drawBuild()}})));
+ $('bcount').textContent=S.n?`Sentences built: ${S.n}`:''}
+$('bclear').onclick=()=>newBuild();
+$('bcheck').onclick=()=>{const say=$('bsay'),got=need.map((_,j)=>B.put[j]!=null?bank[B.put[j]]:null);
+ if(got.includes(null)){say.className='say';say.textContent='Fill every space first. Read the rule: '+D.rules['anq'[B.m]].f;return}
+ const bad=got.findIndex((w,j)=>w!==need[j]);
+ if(bad<0){S.n++;save();drawBuild();say.className='say ok';say.textContent='Your sentence follows the rule: '+D.rules['anq'[B.m]].f+'. Now change the subject or the type. Which words must change?'}
+ else{say.className='say no';say.textContent=`Look again at space ${bad+1}: "${got[bad]}". Compare it with the rule: ${D.rules['anq'[B.m]].f}.`}};
+
+// Practice
+const Q=D.q;let T={};
+const kind=i=>Math.floor(i/10);
+const fixParts=t=>{const m=t.match(/^(.*?)\{(.+?)>(.+?)\}(.*)$/);return{pre:m[1].trim(),bad:m[2],good:m[3].split('/'),post:m[4].trim()}};
+const answer=i=>{const x=Q[i];switch(kind(i)){case 0:return D.rules[x[1]].t;case 1:return x[0].replace(/___/,x[1].split('/')[0]).replace(/ \([^)]*\)/,'');case 2:return x[0].replace(/_/g,' ');case 3:{const p=fixParts(x[0]);return `${p.pre} ${p.good[0]} ${p.post}`.trim().replace(/ ([.,?!])/g,'$1')}default:return x[0].replace(/___/,x[1])}};
+const ruleOf=i=>kind(i)===0?Q[i][1]:kind(i)===4?Q[i][5]:Q[i][2]??Q[i][1];
+function orderOK(s,got){const raw=s.replace(/[.,?!]/g,'').split(' '),j=a=>a.join(' ').replace(/_/g,' ').toLowerCase(),ok=[j(raw)];
+ if(!s.endsWith('?')){const l=raw[raw.length-1];if(l.includes('_')||/^(yesterday|now|today|tomorrow|tonight|soon)$/.test(l))ok.push(j([l,...raw.slice(0,-1)]));
+  const c=raw.findIndex((w,k)=>k>1&&/^(when|while|because|before|after|until|by_the_time|as_soon_as|if)(_|$)/.test(w));if(c>0)ok.push(j([...raw.slice(c),...raw.slice(0,c)]))}
+ return ok.includes(got.toLowerCase())}
+function finish(r,val){const i=S.i;S.a[i]={r,val};T={};save();drawQ()}
+function miss(msg,val){const t=(T.n||0)+1;if(t>=2)return finish(0,val);T.n=t;T.msg=msg;drawQ()}
+const hit=val=>finish(T.n?1:2,val);
+function drawQ(){const i=S.i,x=Q[i],k=kind(i),done=S.a[i],card=$('card');if(T.i!==i)T={i};
+ const kids=[el('strong',{textContent:`Question ${i+1}. ${STAGES[k][1]}`})];
+ if(k===0||k===4){kids.push(el('p',{className:'s',textContent:x[0].replace('___','______')}));
+  const list=k===0?D.uses.map(u=>[D.rules[u].t,u]):mix([1,2,3].map(n=>[x[n],x[n]]),i+D.id.length*3),right=k===0?x[1]:x[1];
+  kids.push(el('div',{className:'opts'},...list.map(([t,v])=>el('button',{textContent:t,disabled:!!done||(T.no||[]).includes(v),className:done&&v===right?'right':(done?done.val===v:(T.no||[]).includes(v))?'wrong':'',onclick(){if(v===right)hit(v);else{T.no=[...(T.no||[]),v];miss('Not this one. Read the rule again and compare the time.',v)}}}))))}
+ if(k===1){const [a,b]=x[0].split('___'),inp=el('input',{id:'gap',value:done?done.val:T.val||'',disabled:!!done,autocomplete:'off',autocapitalize:'off',spellcheck:false,ariaLabel:'Missing words',oninput(){T.val=this.value}});
+  const f=el('form',{className:'write',onsubmit(e){e.preventDefault();const v=inp.value.trim();if(!v)return inp.focus();x[1].split('/').some(o=>same(o,v))?hit(v):miss('Not yet. Check the helper verb and the ending against the rule.',v)}},el('p',{className:'s'},a,inp,b));
+  if(!done)f.append(el('div',{},el('button',{className:'go',textContent:'Check'})));kids.push(f)}
+ if(k===2){const end=x[0].slice(-1),tiles=mix(x[0].slice(0,-1).replace(/,/g,'').split(' ').map((w,n)=>{w=w.replace(/_/g,' ');return n===0&&!/^(I|I'm|I've|I'd|I'll|Dr|Captain|Inspector|Huda|Omar|Salma|Yusuf|Grandfather|Muscat)\b/.test(w)?w[0].toLowerCase()+w.slice(1):w}),i+5);T.o=T.o||[];
+  if(done)kids.push(el('p',{className:'s',textContent:answer(i)}));else kids.push(
+   el('div',{className:'row tray s',ariaLabel:'Your sentence'},...T.o.map((n,p)=>el('button',{textContent:tiles[n],onclick(){T.o.splice(p,1);drawQ()}})),end),
+   el('div',{className:'row'},...tiles.map((w,n)=>el('button',{textContent:w,disabled:T.o.includes(n),onclick(){T.o.push(n);drawQ()}}))),
+   el('div',{},el('button',{className:'go',textContent:'Check',disabled:T.o.length<tiles.length,onclick(){const g=T.o.map(n=>tiles[n]).join(' ');orderOK(x[0],g)?hit(g):miss('Not yet. Where does the rule put the subject and the helper verb?',g)}})))}
+ if(k===3){const p=fixParts(x[0]),toks=[...p.pre.split(' ').filter(Boolean).map(w=>[w,0]),...p.bad.split(' ').map(w=>[w,1])],post=p.post.match(/^[.,?!]/)?(toks[toks.length-1][0]+=p.post[0],p.post.slice(1)):p.post;toks.push(...post.split(' ').filter(Boolean).map(w=>[w,0]));
+  kids.push(el('div',{className:'row fix'},...toks.map(([w,b])=>el('button',{textContent:w,className:b&&(T.found||done)?'bad':'',disabled:!!done||!!T.found,onclick(){if(b){T.found=1;drawQ();$('fixin')?.focus()}else miss(`"${w}" is correct here. Look for the part that breaks the rule.`,w)}}))));
+  if(T.found&&!done){const inp=el('input',{id:'fixin',value:T.val||'',autocomplete:'off',autocapitalize:'off',spellcheck:false,ariaLabel:'Correction',oninput(){T.val=this.value}});
+   kids.push(el('form',{className:'row',onsubmit(e){e.preventDefault();const v=inp.value.trim();if(!v)return;p.good.some(g=>same(g,v))?hit(v):miss('You found the place. Now check the form against the rule.',v)}},el('label',{htmlFor:'fixin',textContent:`Write it correctly instead of "${p.bad}"`}),inp,el('button',{className:'go',textContent:'Check'})))}}
+ const R=D.rules[ruleOf(i)],why=k===4&&done?x[4]:R.d||R.f;
+ if(done){const h={2:'Right on the first try.',1:'Right. You used the rule to correct yourself.',0:'Not this time. Study the answer, then try it again later.'}[done.r];
+  kids.push(el('div',{className:'say '+(done.r?'ok':'no'),role:'status'},el('strong',{textContent:h}),...(k!==2||!done.r?[el('span',{textContent:'Answer: '+answer(i)})]:[]),el('span',{textContent:`Why: ${why}`})))}
+ else if(T.msg)kids.push(el('div',{className:'say no',role:'status'},el('strong',{textContent:T.msg}),el('span',{textContent:`Rule: ${R.t}. ${k===0?'Ask yourself when it happens and whether it is finished.':R.d||R.f}`})));
+ card.replaceChildren(...kids);drawMap()}
+function drawMap(){const k=kind(S.i),A=S.a,n=Object.keys(A).length,pts=Object.values(A).reduce((t,a)=>t+a.r/2,0);
+ $('score').textContent=`${n} of 50 answered, ${pts} marks`;
+ $('stages').replaceChildren(...STAGES.map(([t],s)=>{const c=Q.slice(0,10).filter((_,j)=>A[s*10+j]).length,b=el('button',{onclick(){S.i=s*10;save();drawQ()}},el('strong',{textContent:t}),el('small',{textContent:c+' of 10'}));if(s===k)b.setAttribute('aria-current','step');return b}));
+ $('pips').replaceChildren(...Array.from({length:10},(_,j)=>{const i=k*10+j,b=el('button',{textContent:i+1,className:A[i]?'r'+A[i].r:'',onclick(){S.i=i;save();drawQ()}});if(i===S.i)b.setAttribute('aria-current','true');return b}));
+ $('prev').disabled=S.i===0;$('next').textContent=S.i===49?'See my results':'Next question';
+ const by={};Q.forEach((_,i)=>{const r=ruleOf(i);(by[r]??=[0,0]);if(A[i]){by[r][0]+=A[i].r/2;by[r][1]++}});
+ $('meter').innerHTML=Object.keys(D.rules).filter(r=>by[r]).map(r=>`<span>${D.rules[r].t}</span><i style="--w:${by[r][1]?by[r][0]/by[r][1]*100:0}%"></i><span>${by[r][1]?Math.round(by[r][0]/by[r][1]*100)+'%':'new'}</span>`).join('');
+ const low=Object.keys(by).filter(r=>by[r][1]>1&&by[r][0]/by[r][1]<.7).map(r=>D.rules[r].t);
+ $('advice').textContent=n<5?'Answer a few questions and this chart will show which rules you control.':low.length?'Go back to the Rule page and read again: '+low.join('; ')+'.':'You are controlling the rules you have met so far.';
+ $('redo').disabled=!Object.values(A).some(a=>a.r<2)}
+const go=d=>{if(d>0&&S.i===49)return $('meter').scrollIntoView({block:'center'});S.i=Math.min(49,Math.max(0,S.i+d));save();drawQ()};
+$('next').onclick=()=>go(1);$('prev').onclick=()=>go(-1);
+$('redo').onclick=()=>{const m=Object.keys(S.a).filter(i=>S.a[i].r<2);m.forEach(i=>delete S.a[i]);S.i=Math.min(...m.map(Number));T={};save();drawQ();$('stages').scrollIntoView()};
+let sure=0;$('reset').onclick=()=>{if(!sure){sure=1;$('reset').textContent='Tap again to clear all answers';setTimeout(()=>{sure=0;$('reset').textContent='Start all 50 again'},4000);return}sure=0;$('reset').textContent='Start all 50 again';S.a={};S.i=0;T={};save();drawQ()};
+
+// Free writing: a form checker only
+const PP='(?:\\w+(?:ed|en)|gone|done|been|seen|made|had|met|left|built|bought|brought|caught|taught|thought|found|kept|slept|felt|lost|sent|spent|told|said|sold|heard|held|read|put|cut|won|run|come|become|begun|drunk|sung|swum|known|grown|flown|shown|worn|understood|paid|laid|set|hit|let|learnt|stood|sat|ate|led|fed|hung|shut|cost|hurt)',M='(?: \\w+){0,4} ',ING='\\w+ing\\b';
+const PAT={pc:`(am|is|are)${M}${ING}`,pp:`(have|has)${M}${PP}\\b`,ppc:`(have|has)${M}been ${ING}`,pas:`(did\\b|was\\b|were\\b|\\w+ed\\b|went|had|made|saw|came|took|got|ate|drank|bought|brought|wrote|read|met|left|found|gave|told|said|knew|thought|taught|slept|spent|sent|won|lost|built|began|ran|swam|flew|drove|spoke|felt|heard|kept|put|cut|sat|stood|wore|sold|paid|broke|chose|fell|grew|sang|understood|forgot)`,pac:`(was|were)${M}${ING}`,pap:`had${M}${PP}\\b`,papc:`had${M}been ${ING}`,fs:`will (?!be \\w+ing|have )(?:\\w+ ){0,3}\\w+`,fc:`will${M}be ${ING}`,fp:`will${M}have (?!been \\w+ing)(?:\\w+ ){0,2}${PP}\\b`,fpc:`will${M}have been ${ING}`};
+function check(t){const s=forms(t)[0]+' | '+forms(t)[1];if(D.id==='ps')return !/\b(am|is|are|was|were) \w+ing\b|\b(did|will|had)\b|\b(has|have) \w+(ed|en)\b/.test(s);if(/^(pp|pap|fp)$/.test(D.id)&&/\bbeen \w+ing\b/.test(s))return false;return new RegExp('\\b'+PAT[D.id]).test(s)}
+function drawWrite(){$('write').replaceChildren(...D.make.map((p,k)=>{const say=el('div',{className:'say',hidden:true,role:'status'}),ta=el('textarea',{id:'make'+k,value:S.w[k]||'',oninput(){S.w[k]=this.value;save()}});
+  return el('div',{className:'write',style:'gap:10px'},el('label',{},p,ta),el('div',{},el('button',{textContent:'Check the form',onclick(){say.hidden=false;const v=ta.value.trim();if(v.split(/\s+/).length<3){say.className='say';say.textContent='Write a full sentence first.';return}const ok=check(v);say.className='say '+(ok?'ok':'no');say.textContent=ok?(D.id==='ps'?'No other tense found. Now check two things yourself: the -s after he, she and it, and do or does in negatives and questions.':'I can see the pattern of this tense. Now check yourself: which use of the rule does your sentence show?'):`I cannot see the pattern yet. The rule is: ${D.rules.a.f}.`}})),say)}),
+ el('label',{},`Explain the ${D.n.toLowerCase()} to a friend in your own words`,el('textarea',{id:'mine',value:S.w.mine||'',oninput(){S.w.mine=this.value;save()}})))}
+$('who').oninput=function(){S.who=this.value;save()};
+$('copy').onclick=async()=>{const pts=Object.values(S.a).reduce((t,a)=>t+a.r/2,0),txt=[D.n,`Name: ${S.who||''}`,`Marks: ${pts} out of 50 (${Object.keys(S.a).length} answered)`,`Sentences built: ${S.n}`,'',...D.make.map((p,k)=>p+'\n'+(S.w[k]||'(empty)')+'\n'),'The rule in my own words:',S.w.mine||'(empty)'].join('\n');
+ try{await navigator.clipboard.writeText(txt);$('copied').textContent='Copied.'}catch(e){$('copied').textContent='Copying was blocked. Select your text and copy it by hand.'}};
+$('key').replaceChildren(...Q.map((x,i)=>el('li',{textContent:kind(i)===0?`${x[0]} (${answer(i)})`:answer(i)})));
+
+function start(d){let old=null;try{old=JSON.parse(localStorage.getItem(KEY))}catch(e){}S={...S,...(old||{}),...(d&&d.a?d:{})};$('who').value=S.who||'';drawThink();newBuild();drawQ();drawWrite();show(location.hash.slice(1)||S.v)}
+window.claude?.hot?.ready?window.claude.hot.ready(start):start(window.claude?.hot?.data??{});
+
+}
+</script>
+</body>
+</html>

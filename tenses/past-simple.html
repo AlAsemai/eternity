@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Past simple tense</title>
+<meta name="claude:search" content="An interactive English grammar lesson on the past simple tense, set in a museum of discoveries. Learners read the rule with time lines, build sentences, answer 50 questions in five stages with feedback, and write their own examples. Includes a teacher guide and answer key. Also called a grammar practice tool or tense quiz.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Marcellus&amp;family=Mulish:wght@400;700;800&display=swap">
+<style>
+:root{color-scheme:light;--bg:#ffffff;--ink:#2a1a12;--card:#f6ece2;--line:#ddc9b8;--main:#9c3f1f;--mainInk:#ffffff;--accent:#174a7c;--accentInk:#ffffff;--soft:#f0dcc9;--softInk:#2a1a12;--mark:#cfe2f5;--markInk:#0c2a48;--accentLine:#174a7c;--good:#c9f0d3;--goodInk:#07351a;--bad:#ffd6d3;--badInk:#57090a;--r:0px;--head:"Marcellus";--body:"Mulish";--hw:400}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.55 var(--body),system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:var(--head),var(--body),sans-serif;line-height:1.1;margin:0;text-wrap:balance;font-weight:var(--hw,700)}
+h1{font-size:clamp(34px,6vw,54px);line-height:1.04}h2{font-size:clamp(25px,3.6vw,34px)}h3{font-size:19px}
+p{margin:0;max-width:68ch}
+.band{padding:clamp(28px,4vw,56px) max(5vw,16px)}.in{max-width:1160px;margin:auto;display:grid;grid-template-columns:minmax(0,1fr);gap:20px}
+button,input,textarea{font:inherit;color:inherit}
+button{color:var(--ink);min-height:44px;padding:8px 16px;border:2px solid var(--ink);border-radius:var(--r);background:var(--card);cursor:pointer;text-align:start}
+button.go{background:var(--accent);color:var(--accentInk);border-color:var(--accent);font-weight:700}
+button:disabled{opacity:.55;cursor:default}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+input,textarea{background:var(--card);border:2px solid var(--ink);border-radius:var(--r);padding:8px 12px;min-height:44px;font-size:17px}
+textarea{width:100%;min-height:84px;resize:vertical;display:block}
+mark{background:var(--mark);color:var(--markInk);padding:1px 5px;border-radius:4px;font-weight:700}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body data-l="c">
+<style>
+.bar{position:sticky;top:0;z-index:5;background:var(--main);color:var(--mainInk);padding:8px max(5vw,16px);display:flex;gap:6px 20px;align-items:center;flex-wrap:wrap}
+.bar b{font-family:var(--head),sans-serif;font-size:18px;margin-inline-end:auto}
+.bar nav{display:flex;gap:4px;overflow-x:auto;max-width:100%}
+.bar button{flex:none;border:0;background:none;color:inherit;padding:8px 12px}
+.bar button[aria-current=page]{background:var(--mainInk);color:var(--main);font-weight:700}
+.hero{background:var(--main);color:var(--mainInk);display:grid;grid-template-columns:1fr 1.15fr;align-items:stretch}
+.hero svg{width:100%;height:100%;min-height:300px;max-height:460px;display:block}
+.hero div{padding:clamp(24px,4vw,56px) max(5vw,16px);display:grid;gap:16px;align-content:center;justify-items:start}
+.hero .go{margin-top:6px}
+.hero p{font-size:18px}
+[data-l=b] .hero{grid-template-columns:1fr}[data-l=b] .hero svg{height:300px;order:-1}
+[data-l=c] .hero svg{order:-1}
+@media(max-width:680px){.hero,[data-l=b] .hero{grid-template-columns:1fr}.hero svg,[data-l] .hero svg{order:-1;height:220px;min-height:0}.bar button{padding:8px 9px;font-size:15px}.bar nav{gap:0}}
+.think li{display:grid;grid-template-columns:1fr auto;gap:12px;align-items:center;padding:12px 0;border-top:1px solid var(--line)}
+.think,.uses,.forms,.key,.plain{list-style:none;margin:0;padding:0}
+@media(max-width:560px){.think li{grid-template-columns:1fr}}
+button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.forms{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr))}
+.forms li{color:var(--ink);background:var(--card);border-radius:var(--r);padding:18px;display:grid;gap:8px;align-content:start}
+.forms .f{font-weight:700;font-size:18px}.forms .e{font-size:18px}
+.soft{background:var(--soft);color:var(--softInk)}
+.uses li{display:grid;grid-template-columns:1fr 1fr;gap:8px 32px;align-items:center;padding:18px 0;border-top:2px solid var(--line)}
+.uses div{display:grid;gap:6px}.uses svg{width:100%;height:auto;max-width:460px}
+@media(max-width:640px){.uses li{grid-template-columns:1fr}}
+.in.two{display:grid;gap:24px 40px;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}
+</style>
+<header class="bar"><b>Past simple</b><nav aria-label="Steps"><button data-go="rule">Rule</button><button data-go="build">Build</button><button data-go="practise">Practise</button><button data-go="create">Create</button><button data-go="teacher">Teacher</button></nav></header>
+<main>
+<section data-v="rule">
+<div class="hero"><div><h1>Past simple</h1><p>Every object in a museum has a finished story. Learn the rule for actions that are complete, then use it among inventors, explorers and ancient cities.</p><button class="go" data-go="build">Build with the rule</button></div><svg viewBox="0 0 600 400" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Picture of a museum of discoveries"><rect x="0" y="0" width="600" height="400" fill="#e9b48c" /><circle cx="300" cy="150" r="130" fill="#f3cda9" /><rect x="0" y="330" width="600" height="70" fill="#6b2a14" /><rect x="0" y="322" width="600" height="12" fill="#8b3a1e" /><rect x="48" y="322" width="64" height="0" fill="none" /><rect x="50" y="96" width="60" height="16" fill="#fff3e6" /><rect x="60" y="112" width="40" height="196" fill="#fbe6d2" /><rect x="86" y="112" width="14" height="196" fill="#e2bfa0" /><path d="M67 118v184" fill="none" stroke="#d8b292" stroke-width="2" stroke-linecap="round" /><path d="M76 118v184" fill="none" stroke="#d8b292" stroke-width="2" stroke-linecap="round" /><path d="M85 118v184" fill="none" stroke="#d8b292" stroke-width="2" stroke-linecap="round" /><rect x="48" y="306" width="64" height="18" fill="#fff3e6" /><rect x="488" y="322" width="64" height="0" fill="none" /><rect x="490" y="96" width="60" height="16" fill="#fff3e6" /><rect x="500" y="112" width="40" height="196" fill="#fbe6d2" /><rect x="526" y="112" width="14" height="196" fill="#e2bfa0" /><path d="M507 118v184" fill="none" stroke="#d8b292" stroke-width="2" stroke-linecap="round" /><path d="M516 118v184" fill="none" stroke="#d8b292" stroke-width="2" stroke-linecap="round" /><path d="M525 118v184" fill="none" stroke="#d8b292" stroke-width="2" stroke-linecap="round" /><rect x="488" y="306" width="64" height="18" fill="#fff3e6" /><path d="M255 120q-6-26-14-34h118q-8 8-14 34q72 40 40 122q-14 52-54 68v12h-62v-12q-40-16-54-68q-32-82 40-122z" fill="#9c3f1f" /><path d="M345 120q72 40 40 122q-14 52-54 68v12h-22q50-90 14-202z" fill="#7a2d14" /><rect x="212" y="196" width="176" height="34" fill="#2a1a12" /><path d="M222 224v-20h14v12" fill="none" stroke="#f3cda9" stroke-width="4" stroke-linecap="round" /><path d="M247 224v-20h14v12" fill="none" stroke="#f3cda9" stroke-width="4" stroke-linecap="round" /><path d="M272 224v-20h14v12" fill="none" stroke="#f3cda9" stroke-width="4" stroke-linecap="round" /><path d="M297 224v-20h14v12" fill="none" stroke="#f3cda9" stroke-width="4" stroke-linecap="round" /><path d="M322 224v-20h14v12" fill="none" stroke="#f3cda9" stroke-width="4" stroke-linecap="round" /><path d="M347 224v-20h14v12" fill="none" stroke="#f3cda9" stroke-width="4" stroke-linecap="round" /><path d="M372 224v-20h14v12" fill="none" stroke="#f3cda9" stroke-width="4" stroke-linecap="round" /><path d="M250 130q-62 0-50 66M350 130q62 0 50 66" fill="none" stroke="#7a2d14" stroke-width="11" stroke-linecap="round" /><rect x="150" y="322" width="300" height="10" fill="#fff3e6" /></svg></div>
+<div class="band"><div class="in"><h2>Before you read: what do you think now?</h2><p>Answer from what you already know. There are no marks here. You will come back to these answers at the end and see what changed.</p><ul class="think" id="think"></ul></div></div>
+<div class="band soft"><div class="in"><h2>The rule: how to form it</h2><ul class="forms"><li><h3>Positive form</h3><p class="f">subject + past form of the verb, the same for every person</p><p class="e">She <mark>discovered</mark> a statue. They <mark>found</mark> a tomb.</p></li>
+<li><h3>Negative form</h3><p class="f">subject + did not + base verb (with be: was not / were not)</p><p class="e">He <mark>did not open</mark> the box.</p></li>
+<li><h3>Question form</h3><p class="f">Did + subject + base verb (with be: Was / Were + subject)</p><p class="e"><mark>Did</mark> they <mark>find</mark> the city?</p></li>
+<li><h3>Regular -ed and irregular verbs</h3><p class="f">regular verbs take -ed; many common verbs have their own past form</p><p class="e">study, <mark>studied</mark>; stop, <mark>stopped</mark>; write, <mark>wrote</mark>; build, <mark>built</mark></p></li></ul></div></div>
+<div class="band"><div class="in"><h2>The rule: when to use it</h2><ul class="uses"><li><div><h3>A finished action at a finished time</h3><p>We use it when an action is complete and we know, say or understand when it happened.</p><p>Astronauts <mark>landed</mark> on the Moon in 1969.</p></div><svg viewBox="0 0 320 78" role="img" aria-label="Time line" style="font:14px var(--body),sans-serif;fill:var(--ink)"><path d="M8 40H312" stroke="var(--ink)" stroke-width="2.5"/><path d="M306 33l10 7l-10 7" fill="none" stroke="var(--ink)" stroke-width="2.5"/><path d="M160 26v28" stroke="var(--ink)" stroke-width="2.5"/><text x="160" y="70" text-anchor="middle">now</text><circle cx="76" cy="40" r="8" fill="var(--accentLine)"/><text x="76" y="70" text-anchor="middle">1969</text></svg></li>
+<li><div><h3>Events one after another in a story</h3><p>We use it to tell the steps of a story in order.</p><p>He <mark>opened</mark> the door, <mark>lit</mark> a lamp and <mark>walked</mark> in.</p></div><svg viewBox="0 0 320 78" role="img" aria-label="Time line" style="font:14px var(--body),sans-serif;fill:var(--ink)"><path d="M8 40H312" stroke="var(--ink)" stroke-width="2.5"/><path d="M306 33l10 7l-10 7" fill="none" stroke="var(--ink)" stroke-width="2.5"/><path d="M160 26v28" stroke="var(--ink)" stroke-width="2.5"/><text x="160" y="70" text-anchor="middle">now</text><circle cx="52" cy="40" r="8" fill="var(--accentLine)"/><circle cx="88" cy="40" r="8" fill="var(--accentLine)"/><circle cx="124" cy="40" r="8" fill="var(--accentLine)"/><path d="M52 22Q88 4 124 22m-9-7l9 7l-11 3" fill="none" stroke="var(--accentLine)" stroke-width="3"/></svg></li>
+<li><div><h3>Past habits</h3><p>We use it for actions that were repeated in the past.</p><p>My teacher <mark>took</mark> us to the museum every spring.</p></div><svg viewBox="0 0 320 78" role="img" aria-label="Time line" style="font:14px var(--body),sans-serif;fill:var(--ink)"><path d="M8 40H312" stroke="var(--ink)" stroke-width="2.5"/><path d="M306 33l10 7l-10 7" fill="none" stroke="var(--ink)" stroke-width="2.5"/><path d="M160 26v28" stroke="var(--ink)" stroke-width="2.5"/><text x="160" y="70" text-anchor="middle">now</text><circle cx="34" cy="40" r="6.5" fill="var(--accentLine)"/><circle cx="48" cy="40" r="6.5" fill="var(--accentLine)"/><circle cx="62.00000000000001" cy="40" r="6.5" fill="var(--accentLine)"/><circle cx="76.00000000000001" cy="40" r="6.5" fill="var(--accentLine)"/><circle cx="90.00000000000001" cy="40" r="6.5" fill="var(--accentLine)"/><circle cx="104.00000000000001" cy="40" r="6.5" fill="var(--accentLine)"/><circle cx="118.00000000000003" cy="40" r="6.5" fill="var(--accentLine)"/></svg></li>
+<li><div><h3>Past states and situations</h3><p>We use it for something that was true for a time in the past and is finished now.</p><p>The ancient city <mark>had</mark> a wide main street.</p></div><svg viewBox="0 0 320 78" role="img" aria-label="Time line" style="font:14px var(--body),sans-serif;fill:var(--ink)"><path d="M8 40H312" stroke="var(--ink)" stroke-width="2.5"/><path d="M306 33l10 7l-10 7" fill="none" stroke="var(--ink)" stroke-width="2.5"/><path d="M160 26v28" stroke="var(--ink)" stroke-width="2.5"/><text x="160" y="70" text-anchor="middle">now</text><path d="M40 40H118" stroke="var(--accentLine)" stroke-width="12" stroke-linecap="round"/></svg></li></ul></div></div>
+<div class="band soft"><div class="in two"><div><h2>Words that often help</h2><p style="margin-top:12px">yesterday, last week, last year, two days ago, in 1969, in the past, when I was a child, then, after that</p></div><div><h2>Do not mix it up</h2><p style="margin-top:12px">The past simple is for a finished time: "The museum opened in 1902." If the time is not finished, or not given, English often uses the present perfect: "The museum has opened a new room."</p></div></div></div>
+</section>
+
+<style>
+.frame{background:var(--card);border-radius:var(--r);padding:clamp(18px,3vw,32px);display:flex;flex-wrap:wrap;gap:10px;align-items:center;font-size:clamp(19px,2.6vw,25px)}
+.slot{min-width:84px;min-height:48px;border:2px dashed var(--ink);background:none;text-align:center;font-weight:700}
+.slot.full{border-style:solid;background:var(--mark);color:var(--markInk)}
+.say{border-radius:var(--r);padding:14px 18px;background:var(--soft);color:var(--softInk);display:grid;gap:6px}
+.say.ok{background:var(--good);color:var(--goodInk)}.say.no{background:var(--bad);color:var(--badInk)}
+.lab{font-weight:700;flex:0 0 84px}
+</style>
+<section data-v="build" hidden><div class="band"><div class="in">
+<h2>Build your own sentence from the rule</h2>
+<p>You choose the ideas. The rule tells you which words you need. Pick a subject, an action and a sentence type, then fill the empty spaces.</p>
+<div class="row" id="bs"></div><div class="row" id="bv"></div><div class="row" id="bm"></div>
+<div class="frame" id="frame"></div>
+<div class="row" id="pal" aria-label="Word bank"></div>
+<div class="row"><button class="go" id="bcheck">Check my sentence</button><button id="bclear">Clear</button><span id="bcount"></span></div>
+<div class="say" id="bsay" aria-live="polite"></div>
+</div></div></section>
+
+<style>
+.stages{display:grid;grid-template-columns:repeat(5,1fr);gap:8px}.stages button{display:grid;gap:2px;padding:10px 12px;align-content:start}.stages small{font-size:14px}
+.stages [aria-current=step]{background:var(--main);color:var(--mainInk);border-color:var(--main)}
+@media(max-width:680px){.stages{display:flex;overflow-x:auto}.stages button{flex:0 0 132px}}
+.pips{display:flex;flex-wrap:wrap;gap:6px}.pips button{width:44px;padding:0;text-align:center;border-width:1.5px;font-size:15px}
+.pips .r2{background:var(--good);color:var(--goodInk)}.pips .r1{background:var(--mark);color:var(--markInk)}.pips .r0{background:var(--bad);color:var(--badInk)}
+.pips [aria-current=true]{outline:3px solid var(--accent);outline-offset:1px}
+.card{background:var(--card);border-radius:calc(var(--r)*1.4);padding:clamp(18px,3.4vw,40px);display:grid;grid-template-columns:minmax(0,1fr);gap:18px;border-top:6px solid var(--main);}
+.s{font-size:clamp(20px,2.7vw,27px);line-height:1.5;max-width:46ch}
+.s input{width:min(100%,11em);font-size:inherit;margin:2px 4px}
+.opts{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr))}
+.opts .right{background:var(--good);color:var(--goodInk);opacity:1}.opts .wrong{background:var(--bad);color:var(--badInk);opacity:1}
+.tray{min-height:62px;border-bottom:3px solid var(--ink);padding-bottom:8px}
+.fix button{padding:4px 9px;border-color:var(--line);font-size:clamp(19px,2.5vw,24px)}.fix button:disabled{opacity:1}.fix .bad{background:var(--bad);color:var(--badInk);text-decoration:line-through}
+.meter{display:grid;grid-template-columns:minmax(0,15em) 1fr 3.4em;gap:6px 14px;align-items:center}
+.meter i{display:block;height:16px;background:var(--line);border-radius:9px;overflow:hidden}.meter i::before{content:"";display:block;height:100%;width:var(--w);background:var(--accent)}
+@media(max-width:560px){.meter{grid-template-columns:1fr 3.4em}.meter{grid-auto-flow:dense}.meter i{grid-column:1/-1}}
+</style>
+<section data-v="practise" hidden><div class="band"><div class="in">
+<div class="row" style="justify-content:space-between"><h2>50 questions</h2><strong id="score"></strong></div>
+<div class="stages" id="stages"></div>
+<div class="card" id="card"></div>
+<div class="row"><button id="prev">Back</button><button class="go" id="next">Next question</button></div>
+<div class="pips" id="pips" aria-label="Questions in this stage"></div>
+</div></div>
+<div class="band soft"><div class="in"><h2>What your answers show about each rule</h2><div class="meter" id="meter"></div><p id="advice"></p><div class="row"><button id="redo">Try again the ones I missed</button><button id="reset">Start all 50 again</button></div></div></div>
+</section>
+
+<style>
+.write{display:grid;gap:22px}.write label{font-weight:700;display:grid;gap:8px}.write textarea{font-weight:400}
+.back li{padding:14px 0;border-top:1px solid var(--line);display:grid;gap:4px}
+</style>
+<section data-v="create" hidden><div class="band"><div class="in">
+<h2>Now make the rule yours</h2><p>Use the rule to say something new and true about your own life. The checker looks only at the form. Ask a partner or your teacher about the meaning.</p>
+<div class="write" id="write"></div>
+</div></div>
+<div class="band soft"><div class="in"><h2>What did you think at the start?</h2><ul class="back plain" id="back"></ul></div></div>
+<div class="band"><div class="in"><h2>Share your work</h2><div class="row"><label for="who">Your name</label><input id="who" autocomplete="off"><button class="go" id="copy">Copy my work and score</button><span id="copied" role="status"></span></div><p>Paste it into a message or a document for your teacher.</p></div></div>
+</section>
+
+<style>
+details{border-top:2px solid var(--line);padding:14px 0}summary{cursor:pointer;font-weight:700;font-size:18px;min-height:32px}details>*+*{margin-top:12px}
+.key{display:grid;gap:8px;padding-inline-start:2em;list-style:decimal}
+.refs{padding-inline-start:1.2em;display:grid;gap:8px}
+</style>
+<section data-v="teacher" hidden><div class="band"><div class="in">
+<h2>Teacher guide</h2>
+<p>This tool is deductive because the rule comes first. It is constructivist because learners then do the work: they state what they believe, build sentences from the rule, justify their choices, repair errors and return to their first ideas.</p>
+<details open><summary>Lesson plan, about 100 minutes in two sessions</summary><ol>
+<li><strong>Before you read (5 minutes).</strong> Learners answer alone, then compare with a partner. Do not correct them yet.</li>
+<li><strong>Rule (15 minutes).</strong> Project the forms and time lines. Ask learners to explain each time line to each other.</li>
+<li><strong>Build (15 minutes).</strong> Pairs build at least six sentences: two positive, two negative and two questions.</li>
+<li><strong>Practise (45 minutes).</strong> Five stages of ten questions. A wrong first answer brings the rule back, so learners reason again before they see the answer.</li>
+<li><strong>Create (20 minutes).</strong> Learners write about their own lives, put the rule into their own words and revisit their first answers.</li></ol></details>
+<details><summary>What the five stages train</summary><ol>
+<li><strong>Match.</strong> Decide which use of the rule explains a sentence.</li><li><strong>Form.</strong> Produce the verb form.</li><li><strong>Order.</strong> Construct the word order.</li><li><strong>Repair.</strong> Find a mistake and correct it.</li><li><strong>Decide.</strong> Choose between this tense and similar ones in context.</li></ol></details>
+<details><summary>Colours and marking</summary><p>A full mark is a right answer on the first try. A half mark is a right answer after seeing the rule again. Contractions such as "don't" and "do not" are both accepted. Progress stays only in the browser on that device.</p></details>
+<details><summary>Answer key for all 50 questions</summary><ol class="key" id="key"></ol></details>
+<details><summary>References</summary><ul class="refs">
+<li>Bruner, J. S. (1961). The act of discovery. <em>Harvard Educational Review, 31</em>, 21–32.</li>
+<li>Ellis, R. (2006). Current issues in the teaching of grammar: An SLA perspective. <em>TESOL Quarterly, 40</em>(1), 83–107.</li>
+<li>Murphy, R. (2019). <em>English grammar in use</em> (5th ed.). Cambridge University Press.</li>
+<li>Swan, M. (2016). <em>Practical English usage</em> (4th ed.). Oxford University Press.</li>
+<li>Thornbury, S. (1999). <em>How to teach grammar</em>. Longman.</li>
+<li>Vygotsky, L. S. (1978). <em>Mind in society: The development of higher psychological processes</em>. Harvard University Press.</li></ul>
+<p>The examples and questions were written for this tool and are not taken from these books.</p></details>
+</div></div></section>
+</main>
+<footer class="band" style="background:var(--main);color:var(--mainInk);padding-block:22px"><div class="in"><p>Created by Dr. Kholoud Ismail Srour AlZaanin, Al Asem</p></div></footer>
+<script>
+{
+// D holds this tool's rules and questions. The code below is the same in all 12 tools.
+const D={"id":"pas","n":"Past simple","time":"long ago","subs":[["I","I"],
+["The explorer","s"],
+["The builders","p"],
+["Huda","s"],
+["They","p"]],"verbs":[["discover","discovers","discovered","discovered","discovering","a tomb"],
+["find","finds","found","found","finding","gold coins"],
+["draw","draws","drew","drawn","drawing","a map"],
+["study","studies","studied","studied","studying","old letters"]],"uses":["1","2","3","4"],"rules":{"1":{"t":"A finished action at a finished time","d":"We use it when an action is complete and we know, say or understand when it happened."},"2":{"t":"Events one after another in a story","d":"We use it to tell the steps of a story in order."},"3":{"t":"Past habits","d":"We use it for actions that were repeated in the past."},"4":{"t":"Past states and situations","d":"We use it for something that was true for a time in the past and is finished now."},"a":{"t":"Positive form","f":"subject + past form of the verb, the same for every person"},"n":{"t":"Negative form","f":"subject + did not + base verb (with be: was not / were not)"},"q":{"t":"Question form","f":"Did + subject + base verb (with be: Was / Were + subject)"},"s":{"t":"Regular -ed and irregular verbs","f":"regular verbs take -ed; many common verbs have their own past form"}},"think":[["After \"did\", the main verb stays in its base form.",true,"Did already shows the past: \"Did they find it?\""],
+["All past verbs end in -ed.",false,"Many common verbs are irregular, such as found, wrote, built and brought."],
+["The past simple changes with he, she and it.",false,"The form is the same for every person. Only be changes: was and were."]],"make":["Tell the story of a day you remember well. Use at least four past verbs.","Write what you did last weekend and one thing you did not do.","Write a habit from your childhood that is finished now.","Write three questions for an explorer from the past."],"q":[["Alexander Graham Bell got a patent for the telephone in 1876.","1"],
+["She picked up the brush, cleaned the bone and wrote a number on it.","2"],
+["Every winter, the traders crossed the desert with their camels.","3"],
+["The king owned forty horses.","4"],
+["The museum closed for repairs last March.","1"],
+["The thief climbed the wall, broke a window and jumped inside.","2"],
+["As a child, I visited the dinosaur room every weekend.","3"],
+["The old library belonged to a rich family.","4"],
+["A farmer found this vase two years ago.","1"],
+["The people of the island believed in many sea spirits.","4"],
+["Marie Curie ___ (win) the Nobel Prize in Physics in 1903.","won","s"],
+["The guide ___ (stop) in front of the mummy.","stopped","s"],
+["The workers ___ (not / use) machines in those days.","did not use","n"],
+["I ___ (not / be) at the museum last Monday.","was not","n"],
+["___ (you / see) the gold mask yesterday?","did you see","q"],
+["Where ___ (the Romans / build) this bridge?","did the Romans build","q"],
+["Ibn Battuta ___ (travel) for almost thirty years.","travelled/traveled","a"],
+["The students ___ (be) very quiet during the tour.","were","4"],
+["Someone ___ (write) this letter in 1850.","wrote","s"],
+["The scientist ___ (carry) the bones to her tent.","carried","s"],
+["The explorers reached the island in_1642.","1"],
+["We didn't buy anything in_the_shop.","n"],
+["Did the Vikings write books?","q"],
+["The queen lived in_a_stone_palace.","4"],
+["Why did the city disappear?","q"],
+["The old map wasn't very accurate.","n"],
+["Who painted this picture?","q"],
+["My class visited the museum last_week.","1"],
+["When did they open the tomb?","q"],
+["The first cars were slow_and_noisy.","4"],
+["They {finded>found} a sword under the floor.","s"],
+["Did you {went>go} to the exhibition last week?","q"],
+["She didn't {saw>see} the crown.","n"],
+["The museum {opens>opened} its doors in 1888.","1"],
+["We {was>were} the first visitors yesterday.","a"],
+["The divers {bringed>brought} up an old anchor.","s"],
+["{Did>Was} the statue heavy?","q"],
+["He {studyed>studied} the stars from his roof.","s"],
+["{When the city fell>When did the city fall}?","q"],
+["The sailors {no had>didn't have/did not have} a good map.","n"],
+["The first modern Olympic Games ___ in Athens in 1896.","took place","have taken place","take place","\"In 1896\" is a finished time.","1"],
+["\"I ___ to the space exhibition twice, and I want to go again.\"","have been","went ago","was go","No finished time is given and the experience connects with now, so the present perfect fits.","1"],
+["He opened the old book, ___ the first page and smiled.","read","reads","has read","These are steps in a story, so all the verbs are in the past simple. Read has the same spelling in the past.","2"],
+["When my grandfather was young, he ___ to school on a donkey every day.","rode","rides","has ridden","This was a habit in a finished period.","3"],
+["\"___ you enjoy the tour yesterday?\" \"Yes, it was great.\"","Did","Have","Do","\"Yesterday\" needs did in a question.","q"],
+["In those days, most people ___ how to read.","didn't know","don't know","haven't known","\"In those days\" shows a finished period, and know is a past state here.","4"],
+["The museum shop is open now. It ___ at nine this morning.","opened","has opened","opens","\"At nine\" says exactly when it happened, so we use the past simple.","1"],
+["Visitors ___ allowed to take photos here ten years ago.","weren't","didn't","aren't","Allowed goes with be, and \"ten years ago\" is finished.","n"],
+["Who ___ paper? Many historians say it was invented in China.","invented","did invent","has invent","Who is the subject here, so we do not use did.","q"],
+["Long ago, a small temple ___ on this hill.","stood","stands","has stood","\"Long ago\" shows a past situation that is finished.","4"]]};
+const $=i=>document.getElementById(i),KEY='tense-'+D.id;
+const STAGES=[['Match','Which use of the rule explains this sentence?'],['Form','Write the missing words. Use the verb in brackets.'],['Order','Tap the words in the correct order.'],['Repair','One part breaks the rule. Tap it, then write the correction.'],['Decide','Read the situation and choose the best answer.']];
+let S={v:'rule',i:0,a:{},b:{},w:{},n:0,who:''};
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}window.claude?.hot?.snapshot(()=>S)};
+const mix=(arr,seed)=>{const a=arr.slice();let x=seed*7919+13;for(let i=a.length-1;i>0;i--){x=(x*1103515245+12345)%2147483648;const j=Math.floor(x/2147483648*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+const el=(tag,props={},...kids)=>{const e=Object.assign(document.createElement(tag),props);e.append(...kids);return e};
+
+// Comparing answers: capitals, punctuation and contractions do not matter
+const forms=s=>{let t=s.toLowerCase().replace(/[’‘`]/g,"'").replace(/[.,?!;:"]/g,' ').replace(/won't/g,'will not').replace(/can't|cannot/g,'can not').replace(/n't/g,' not').replace(/'ll/g,' will').replace(/'ve/g,' have').replace(/'re/g,' are').replace(/\bi'm/g,'i am').replace(/'d\b/g,' had').replace(/\s+/g,' ').trim();return [t.replace(/'s\b/g,' is'),t.replace(/'s\b/g,' has')]};
+const same=(a,b)=>{const x=forms(a),y=forms(b);return x.some(v=>y.includes(v))};
+
+// Views
+const show=v=>{if(!document.querySelector(`[data-v="${v}"]`))v='rule';S.v=v;document.querySelectorAll('[data-v]').forEach(s=>s.hidden=s.dataset.v!==v);document.querySelectorAll('nav [data-go]').forEach(b=>b.dataset.go===v?b.setAttribute('aria-current','page'):b.removeAttribute('aria-current'));if(v==='create')drawBack();save()};
+document.querySelectorAll('[data-go]').forEach(b=>b.onclick=()=>{show(b.dataset.go);try{history.replaceState(null,'','#'+b.dataset.go)}catch(e){}scrollTo(0,0)});
+addEventListener('hashchange',()=>show(location.hash.slice(1)));
+
+// First ideas
+function drawThink(){$('think').replaceChildren(...D.think.map(([t],k)=>el('li',{},el('span',{textContent:t}),el('div',{className:'row'},...['Agree','Disagree'].map(w=>{const b=el('button',{textContent:w,onclick(){S.b[k]=w;save();drawThink()}});b.setAttribute('aria-pressed',S.b[k]===w);return b})))))}
+function drawBack(){$('back').replaceChildren(...D.think.map(([t,ok,why],k)=>el('li',{},el('strong',{textContent:t}),el('span',{textContent:S.b[k]?`At the start you said: ${S.b[k]}. ${(S.b[k]==='Agree')===ok?'The rule supports you.':'The rule says something different.'}`:'You did not answer this at the start. Decide now, then read on.'}),el('span',{textContent:why}))))}
+
+// Sentence builder
+const B={s:0,v:0,m:0,put:[]};let need=[],bank=[];
+const who=D.subs,acts=D.verbs,TYPES=['Positive','Negative','Question'];
+function words(){const [,p]=who[B.s],[base,s,past,pp,ing]=acts[B.v],is=p==='I'?'am':p==='s'?'is':'are',was=p==='p'?'were':'was',has=p==='s'?'has':'have',n=B.m>0;
+ const t={ps:n?[p==='s'?'does':'do',base]:[p==='s'?s:base],pc:[is,ing],pp:[has,pp],ppc:[has,'been',ing],pas:n?['did',base]:[past],pac:[was,ing],pap:['had',pp],papc:['had','been',ing],fs:['will',base],fc:['will','be',ing],fp:['will','have',pp],fpc:['will','have','been',ing]}[D.id].slice();
+ if(B.m===1)t.splice(1,0,'not');return t}
+function newBuild(){B.put=[];need=words();const v=acts[B.v].slice(0,5),h=['do','does','did','am','is','are','was','were','has','have','had','been','be','will'];
+ const seed=B.s*31+B.v*7+B.m+3,extra=[...mix(h.filter(w=>!need.includes(w)),seed).slice(0,3),...mix([...new Set(v)].filter(w=>!need.includes(w)),seed).slice(0,2)];bank=mix([...need,...extra],seed+5);
+ $('bsay').className='say';$('bsay').textContent='Rule: '+D.rules['anq'[B.m]].f;drawBuild()}
+function chips(id,label,list,k){$(id).replaceChildren(el('span',{className:'lab',textContent:label}),...list.map((t,j)=>{const b=el('button',{textContent:t,onclick(){B[k]=j;newBuild()}});b.setAttribute('aria-pressed',B[k]===j);return b}))}
+function drawBuild(){chips('bs','Subject',who.map(x=>x[0]),'s');chips('bv','Action',acts.map(x=>x[0]+' '+x[5]),'v');chips('bm','Type',TYPES,'m');
+ const slot=j=>el('button',{className:'slot'+(B.put[j]!=null?' full':''),textContent:B.put[j]!=null?bank[B.put[j]]:'',ariaLabel:B.put[j]!=null?'Remove '+bank[B.put[j]]:'Empty space '+(j+1),onclick(){B.put[j]=null;drawBuild()}});
+ const sub=who[B.s][0],low=/^(I|[A-Z]\w+ and I|Omar|Salma|Huda|Yusuf|Dr|Mr|Captain|Captain .*)$/.test(sub)||/^(Dr|Captain|Inspector) /.test(sub)?sub:sub[0].toLowerCase()+sub.slice(1),q=B.m===2,sl=need.map((_,j)=>slot(j));
+ $('frame').replaceChildren(...(q?[sl[0],el('span',{textContent:low}),...sl.slice(1)]:[el('span',{textContent:sub}),...sl]),el('span',{textContent:acts[B.v][5]+' '+D.time+(q?'?':'.')}));
+ $('pal').replaceChildren(...bank.map((w,j)=>el('button',{textContent:w,disabled:B.put.includes(j),onclick(){let k=need.findIndex((_,x)=>B.put[x]==null);if(k<0)return;B.put[k]=j;drawBuild()}})));
+ $('bcount').textContent=S.n?`Sentences built: ${S.n}`:''}
+$('bclear').onclick=()=>newBuild();
+$('bcheck').onclick=()=>{const say=$('bsay'),got=need.map((_,j)=>B.put[j]!=null?bank[B.put[j]]:null);
+ if(got.includes(null)){say.className='say';say.textContent='Fill every space first. Read the rule: '+D.rules['anq'[B.m]].f;return}
+ const bad=got.findIndex((w,j)=>w!==need[j]);
+ if(bad<0){S.n++;save();drawBuild();say.className='say ok';say.textContent='Your sentence follows the rule: '+D.rules['anq'[B.m]].f+'. Now change the subject or the type. Which words must change?'}
+ else{say.className='say no';say.textContent=`Look again at space ${bad+1}: "${got[bad]}". Compare it with the rule: ${D.rules['anq'[B.m]].f}.`}};
+
+// Practice
+const Q=D.q;let T={};
+const kind=i=>Math.floor(i/10);
+const fixParts=t=>{const m=t.match(/^(.*?)\{(.+?)>(.+?)\}(.*)$/);return{pre:m[1].trim(),bad:m[2],good:m[3].split('/'),post:m[4].trim()}};
+const answer=i=>{const x=Q[i];switch(kind(i)){case 0:return D.rules[x[1]].t;case 1:return x[0].replace(/___/,x[1].split('/')[0]).replace(/ \([^)]*\)/,'');case 2:return x[0].replace(/_/g,' ');case 3:{const p=fixParts(x[0]);return `${p.pre} ${p.good[0]} ${p.post}`.trim().replace(/ ([.,?!])/g,'$1')}default:return x[0].replace(/___/,x[1])}};
+const ruleOf=i=>kind(i)===0?Q[i][1]:kind(i)===4?Q[i][5]:Q[i][2]??Q[i][1];
+function orderOK(s,got){const raw=s.replace(/[.,?!]/g,'').split(' '),j=a=>a.join(' ').replace(/_/g,' ').toLowerCase(),ok=[j(raw)];
+ if(!s.endsWith('?')){const l=raw[raw.length-1];if(l.includes('_')||/^(yesterday|now|today|tomorrow|tonight|soon)$/.test(l))ok.push(j([l,...raw.slice(0,-1)]));
+  const c=raw.findIndex((w,k)=>k>1&&/^(when|while|because|before|after|until|by_the_time|as_soon_as|if)(_|$)/.test(w));if(c>0)ok.push(j([...raw.slice(c),...raw.slice(0,c)]))}
+ return ok.includes(got.toLowerCase())}
+function finish(r,val){const i=S.i;S.a[i]={r,val};T={};save();drawQ()}
+function miss(msg,val){const t=(T.n||0)+1;if(t>=2)return finish(0,val);T.n=t;T.msg=msg;drawQ()}
+const hit=val=>finish(T.n?1:2,val);
+function drawQ(){const i=S.i,x=Q[i],k=kind(i),done=S.a[i],card=$('card');if(T.i!==i)T={i};
+ const kids=[el('strong',{textContent:`Question ${i+1}. ${STAGES[k][1]}`})];
+ if(k===0||k===4){kids.push(el('p',{className:'s',textContent:x[0].replace('___','______')}));
+  const list=k===0?D.uses.map(u=>[D.rules[u].t,u]):mix([1,2,3].map(n=>[x[n],x[n]]),i+D.id.length*3),right=k===0?x[1]:x[1];
+  kids.push(el('div',{className:'opts'},...list.map(([t,v])=>el('button',{textContent:t,disabled:!!done||(T.no||[]).includes(v),className:done&&v===right?'right':(done?done.val===v:(T.no||[]).includes(v))?'wrong':'',onclick(){if(v===right)hit(v);else{T.no=[...(T.no||[]),v];miss('Not this one. Read the rule again and compare the time.',v)}}}))))}
+ if(k===1){const [a,b]=x[0].split('___'),inp=el('input',{id:'gap',value:done?done.val:T.val||'',disabled:!!done,autocomplete:'off',autocapitalize:'off',spellcheck:false,ariaLabel:'Missing words',oninput(){T.val=this.value}});
+  const f=el('form',{className:'write',onsubmit(e){e.preventDefault();const v=inp.value.trim();if(!v)return inp.focus();x[1].split('/').some(o=>same(o,v))?hit(v):miss('Not yet. Check the helper verb and the ending against the rule.',v)}},el('p',{className:'s'},a,inp,b));
+  if(!done)f.append(el('div',{},el('button',{className:'go',textContent:'Check'})));kids.push(f)}
+ if(k===2){const end=x[0].slice(-1),tiles=mix(x[0].slice(0,-1).replace(/,/g,'').split(' ').map((w,n)=>{w=w.replace(/_/g,' ');return n===0&&!/^(I|I'm|I've|I'd|I'll|Dr|Captain|Inspector|Huda|Omar|Salma|Yusuf|Grandfather|Muscat)\b/.test(w)?w[0].toLowerCase()+w.slice(1):w}),i+5);T.o=T.o||[];
+  if(done)kids.push(el('p',{className:'s',textContent:answer(i)}));else kids.push(
+   el('div',{className:'row tray s',ariaLabel:'Your sentence'},...T.o.map((n,p)=>el('button',{textContent:tiles[n],onclick(){T.o.splice(p,1);drawQ()}})),end),
+   el('div',{className:'row'},...tiles.map((w,n)=>el('button',{textContent:w,disabled:T.o.includes(n),onclick(){T.o.push(n);drawQ()}}))),
+   el('div',{},el('button',{className:'go',textContent:'Check',disabled:T.o.length<tiles.length,onclick(){const g=T.o.map(n=>tiles[n]).join(' ');orderOK(x[0],g)?hit(g):miss('Not yet. Where does the rule put the subject and the helper verb?',g)}})))}
+ if(k===3){const p=fixParts(x[0]),toks=[...p.pre.split(' ').filter(Boolean).map(w=>[w,0]),...p.bad.split(' ').map(w=>[w,1])],post=p.post.match(/^[.,?!]/)?(toks[toks.length-1][0]+=p.post[0],p.post.slice(1)):p.post;toks.push(...post.split(' ').filter(Boolean).map(w=>[w,0]));
+  kids.push(el('div',{className:'row fix'},...toks.map(([w,b])=>el('button',{textContent:w,className:b&&(T.found||done)?'bad':'',disabled:!!done||!!T.found,onclick(){if(b){T.found=1;drawQ();$('fixin')?.focus()}else miss(`"${w}" is correct here. Look for the part that breaks the rule.`,w)}}))));
+  if(T.found&&!done){const inp=el('input',{id:'fixin',value:T.val||'',autocomplete:'off',autocapitalize:'off',spellcheck:false,ariaLabel:'Correction',oninput(){T.val=this.value}});
+   kids.push(el('form',{className:'row',onsubmit(e){e.preventDefault();const v=inp.value.trim();if(!v)return;p.good.some(g=>same(g,v))?hit(v):miss('You found the place. Now check the form against the rule.',v)}},el('label',{htmlFor:'fixin',textContent:`Write it correctly instead of "${p.bad}"`}),inp,el('button',{className:'go',textContent:'Check'})))}}
+ const R=D.rules[ruleOf(i)],why=k===4&&done?x[4]:R.d||R.f;
+ if(done){const h={2:'Right on the first try.',1:'Right. You used the rule to correct yourself.',0:'Not this time. Study the answer, then try it again later.'}[done.r];
+  kids.push(el('div',{className:'say '+(done.r?'ok':'no'),role:'status'},el('strong',{textContent:h}),...(k!==2||!done.r?[el('span',{textContent:'Answer: '+answer(i)})]:[]),el('span',{textContent:`Why: ${why}`})))}
+ else if(T.msg)kids.push(el('div',{className:'say no',role:'status'},el('strong',{textContent:T.msg}),el('span',{textContent:`Rule: ${R.t}. ${k===0?'Ask yourself when it happens and whether it is finished.':R.d||R.f}`})));
+ card.replaceChildren(...kids);drawMap()}
+function drawMap(){const k=kind(S.i),A=S.a,n=Object.keys(A).length,pts=Object.values(A).reduce((t,a)=>t+a.r/2,0);
+ $('score').textContent=`${n} of 50 answered, ${pts} marks`;
+ $('stages').replaceChildren(...STAGES.map(([t],s)=>{const c=Q.slice(0,10).filter((_,j)=>A[s*10+j]).length,b=el('button',{onclick(){S.i=s*10;save();drawQ()}},el('strong',{textContent:t}),el('small',{textContent:c+' of 10'}));if(s===k)b.setAttribute('aria-current','step');return b}));
+ $('pips').replaceChildren(...Array.from({length:10},(_,j)=>{const i=k*10+j,b=el('button',{textContent:i+1,className:A[i]?'r'+A[i].r:'',onclick(){S.i=i;save();drawQ()}});if(i===S.i)b.setAttribute('aria-current','true');return b}));
+ $('prev').disabled=S.i===0;$('next').textContent=S.i===49?'See my results':'Next question';
+ const by={};Q.forEach((_,i)=>{const r=ruleOf(i);(by[r]??=[0,0]);if(A[i]){by[r][0]+=A[i].r/2;by[r][1]++}});
+ $('meter').innerHTML=Object.keys(D.rules).filter(r=>by[r]).map(r=>`<span>${D.rules[r].t}</span><i style="--w:${by[r][1]?by[r][0]/by[r][1]*100:0}%"></i><span>${by[r][1]?Math.round(by[r][0]/by[r][1]*100)+'%':'new'}</span>`).join('');
+ const low=Object.keys(by).filter(r=>by[r][1]>1&&by[r][0]/by[r][1]<.7).map(r=>D.rules[r].t);
+ $('advice').textContent=n<5?'Answer a few questions and this chart will show which rules you control.':low.length?'Go back to the Rule page and read again: '+low.join('; ')+'.':'You are controlling the rules you have met so far.';
+ $('redo').disabled=!Object.values(A).some(a=>a.r<2)}
+const go=d=>{if(d>0&&S.i===49)return $('meter').scrollIntoView({block:'center'});S.i=Math.min(49,Math.max(0,S.i+d));save();drawQ()};
+$('next').onclick=()=>go(1);$('prev').onclick=()=>go(-1);
+$('redo').onclick=()=>{const m=Object.keys(S.a).filter(i=>S.a[i].r<2);m.forEach(i=>delete S.a[i]);S.i=Math.min(...m.map(Number));T={};save();drawQ();$('stages').scrollIntoView()};
+let sure=0;$('reset').onclick=()=>{if(!sure){sure=1;$('reset').textContent='Tap again to clear all answers';setTimeout(()=>{sure=0;$('reset').textContent='Start all 50 again'},4000);return}sure=0;$('reset').textContent='Start all 50 again';S.a={};S.i=0;T={};save();drawQ()};
+
+// Free writing: a form checker only
+const PP='(?:\\w+(?:ed|en)|gone|done|been|seen|made|had|met|left|built|bought|brought|caught|taught|thought|found|kept|slept|felt|lost|sent|spent|told|said|sold|heard|held|read|put|cut|won|run|come|become|begun|drunk|sung|swum|known|grown|flown|shown|worn|understood|paid|laid|set|hit|let|learnt|stood|sat|ate|led|fed|hung|shut|cost|hurt)',M='(?: \\w+){0,4} ',ING='\\w+ing\\b';
+const PAT={pc:`(am|is|are)${M}${ING}`,pp:`(have|has)${M}${PP}\\b`,ppc:`(have|has)${M}been ${ING}`,pas:`(did\\b|was\\b|were\\b|\\w+ed\\b|went|had|made|saw|came|took|got|ate|drank|bought|brought|wrote|read|met|left|found|gave|told|said|knew|thought|taught|slept|spent|sent|won|lost|built|began|ran|swam|flew|drove|spoke|felt|heard|kept|put|cut|sat|stood|wore|sold|paid|broke|chose|fell|grew|sang|understood|forgot)`,pac:`(was|were)${M}${ING}`,pap:`had${M}${PP}\\b`,papc:`had${M}been ${ING}`,fs:`will (?!be \\w+ing|have )(?:\\w+ ){0,3}\\w+`,fc:`will${M}be ${ING}`,fp:`will${M}have (?!been \\w+ing)(?:\\w+ ){0,2}${PP}\\b`,fpc:`will${M}have been ${ING}`};
+function check(t){const s=forms(t)[0]+' | '+forms(t)[1];if(D.id==='ps')return !/\b(am|is|are|was|were) \w+ing\b|\b(did|will|had)\b|\b(has|have) \w+(ed|en)\b/.test(s);if(/^(pp|pap|fp)$/.test(D.id)&&/\bbeen \w+ing\b/.test(s))return false;return new RegExp('\\b'+PAT[D.id]).test(s)}
+function drawWrite(){$('write').replaceChildren(...D.make.map((p,k)=>{const say=el('div',{className:'say',hidden:true,role:'status'}),ta=el('textarea',{id:'make'+k,value:S.w[k]||'',oninput(){S.w[k]=this.value;save()}});
+  return el('div',{className:'write',style:'gap:10px'},el('label',{},p,ta),el('div',{},el('button',{textContent:'Check the form',onclick(){say.hidden=false;const v=ta.value.trim();if(v.split(/\s+/).length<3){say.className='say';say.textContent='Write a full sentence first.';return}const ok=check(v);say.className='say '+(ok?'ok':'no');say.textContent=ok?(D.id==='ps'?'No other tense found. Now check two things yourself: the -s after he, she and it, and do or does in negatives and questions.':'I can see the pattern of this tense. Now check yourself: which use of the rule does your sentence show?'):`I cannot see the pattern yet. The rule is: ${D.rules.a.f}.`}})),say)}),
+ el('label',{},`Explain the ${D.n.toLowerCase()} to a friend in your own words`,el('textarea',{id:'mine',value:S.w.mine||'',oninput(){S.w.mine=this.value;save()}})))}
+$('who').oninput=function(){S.who=this.value;save()};
+$('copy').onclick=async()=>{const pts=Object.values(S.a).reduce((t,a)=>t+a.r/2,0),txt=[D.n,`Name: ${S.who||''}`,`Marks: ${pts} out of 50 (${Object.keys(S.a).length} answered)`,`Sentences built: ${S.n}`,'',...D.make.map((p,k)=>p+'\n'+(S.w[k]||'(empty)')+'\n'),'The rule in my own words:',S.w.mine||'(empty)'].join('\n');
+ try{await navigator.clipboard.writeText(txt);$('copied').textContent='Copied.'}catch(e){$('copied').textContent='Copying was blocked. Select your text and copy it by hand.'}};
+$('key').replaceChildren(...Q.map((x,i)=>el('li',{textContent:kind(i)===0?`${x[0]} (${answer(i)})`:answer(i)})));
+
+function start(d){let old=null;try{old=JSON.parse(localStorage.getItem(KEY))}catch(e){}S={...S,...(old||{}),...(d&&d.a?d:{})};$('who').value=S.who||'';drawThink();newBuild();drawQ();drawWrite();show(location.hash.slice(1)||S.v)}
+window.claude?.hot?.ready?window.claude.hot.ready(start):start(window.claude?.hot?.data??{});
+
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Past perfect tense</title>
+<meta name="claude:search" content="An interactive English grammar lesson on the past perfect tense, set in a detective’s case file. Learners read the rule with time lines, build sentences, answer 50 questions in five stages with feedback, and write their own examples. Includes a teacher guide and answer key. Also called a grammar practice tool or tense quiz.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Special+Elite&amp;family=Public+Sans:wght@400;700;800&display=swap">
+<style>
+:root{color-scheme:light;--bg:#e9e9e6;--ink:#161616;--card:#ffffff;--line:#bdbdb8;--main:#161616;--mainInk:#ffffff;--accent:#b81420;--accentInk:#ffffff;--soft:#d8d8d3;--softInk:#161616;--mark:#f7c9cc;--markInk:#4a060b;--accentLine:#b81420;--good:#c9f0d3;--goodInk:#07351a;--bad:#ffd6d3;--badInk:#57090a;--r:2px;--head:"Special Elite";--body:"Public Sans";--hw:400}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.55 var(--body),system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:var(--head),var(--body),sans-serif;line-height:1.1;margin:0;text-wrap:balance;font-weight:var(--hw,700)}
+h1{font-size:clamp(34px,6vw,54px);line-height:1.04}h2{font-size:clamp(25px,3.6vw,34px)}h3{font-size:19px}
+p{margin:0;max-width:68ch}
+.band{padding:clamp(28px,4vw,56px) max(5vw,16px)}.in{max-width:1160px;margin:auto;display:grid;grid-template-columns:minmax(0,1fr);gap:20px}
+button,input,textarea{font:inherit;color:inherit}
+button{color:var(--ink);min-height:44px;padding:8px 16px;border:2px solid var(--ink);border-radius:var(--r);background:var(--card);cursor:pointer;text-align:start}
+button.go{background:var(--accent);color:var(--accentInk);border-color:var(--accent);font-weight:700}
+button:disabled{opacity:.55;cursor:default}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+input,textarea{background:var(--card);border:2px solid var(--ink);border-radius:var(--r);padding:8px 12px;min-height:44px;font-size:17px}
+textarea{width:100%;min-height:84px;resize:vertical;display:block}
+mark{background:var(--mark);color:var(--markInk);padding:1px 5px;border-radius:4px;font-weight:700}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body data-l="a">
+<style>
+.bar{position:sticky;top:0;z-index:5;background:var(--main);color:var(--mainInk);padding:8px max(5vw,16px);display:flex;gap:6px 20px;align-items:center;flex-wrap:wrap}
+.bar b{font-family:var(--head),sans-serif;font-size:18px;margin-inline-end:auto}
+.bar nav{display:flex;gap:4px;overflow-x:auto;max-width:100%}
+.bar button{flex:none;border:0;background:none;color:inherit;padding:8px 12px}
+.bar button[aria-current=page]{background:var(--mainInk);color:var(--main);font-weight:700}
+.hero{background:var(--main);color:var(--mainInk);display:grid;grid-template-columns:1fr 1.15fr;align-items:stretch}
+.hero svg{width:100%;height:100%;min-height:300px;max-height:460px;display:block}
+.hero div{padding:clamp(24px,4vw,56px) max(5vw,16px);display:grid;gap:16px;align-content:center;justify-items:start}
+.hero .go{margin-top:6px}
+.hero p{font-size:18px}
+[data-l=b] .hero{grid-template-columns:1fr}[data-l=b] .hero svg{height:300px;order:-1}
+[data-l=c] .hero svg{order:-1}
+@media(max-width:680px){.hero,[data-l=b] .hero{grid-template-columns:1fr}.hero svg,[data-l] .hero svg{order:-1;height:220px;min-height:0}.bar button{padding:8px 9px;font-size:15px}.bar nav{gap:0}}
+.think li{display:grid;grid-template-columns:1fr auto;gap:12px;align-items:center;padding:12px 0;border-top:1px solid var(--line)}
+.think,.uses,.forms,.key,.plain{list-style:none;margin:0;padding:0}
+@media(max-width:560px){.think li{grid-template-columns:1fr}}
+button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.forms{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr))}
+.forms li{color:var(--ink);background:var(--card);border-radius:var(--r);padding:18px;display:grid;gap:8px;align-content:start}
+.forms .f{font-weight:700;font-size:18px}.forms .e{font-size:18px}
+.soft{background:var(--soft);color:var(--softInk)}
+.uses li{display:grid;grid-template-columns:1fr 1fr;gap:8px 32px;align-items:center;padding:18px 0;border-top:2px solid var(--line)}
+.uses div{display:grid;gap:6px}.uses svg{width:100%;height:auto;max-width:460px}
+@media(max-width:640px){.uses li{grid-template-columns:1fr}}
+.in.two{display:grid;gap:24px 40px;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}
+</style>
+<header class="bar"><b>Past perfect</b><nav aria-label="Steps"><button data-go="rule">Rule</button><button data-go="build">Build</button><button data-go="practise">Practise</button><button data-go="create">Create</button><button data-go="teacher">Teacher</button></nav></header>
+<main>
+<section data-v="rule">
+<div class="hero"><div><h1>Past perfect</h1><p>A detective must put events in the right order. Learn the rule for the earlier past, then use it to solve the case of the missing necklace.</p><button class="go" data-go="build">Build with the rule</button></div><svg viewBox="0 0 600 400" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Picture of a detective’s case file"><rect x="0" y="0" width="600" height="400" fill="#3a3a3a" /><path d="M0 0H600V60L180 400H0Z" fill="#4a4a4a" /><g transform="rotate(-5 250 210)"><rect x="80" y="80" width="300" height="260" fill="#d9d2c0" /><path d="M80 80h110l16-24h90l16 24z" fill="#c7bfa9" /><rect x="104" y="110" width="130" height="150" fill="#fff" /><circle cx="169" cy="165" r="34" fill="#8a8a8a" /><path d="M118 250q6-46 51-46t51 46z" fill="#555" /><rect x="252" y="118" width="104" height="9" fill="#8f8874" /><rect x="252" y="146" width="88" height="9" fill="#8f8874" /><rect x="252" y="174" width="100" height="9" fill="#8f8874" /><rect x="252" y="202" width="70" height="9" fill="#8f8874" /><rect x="252" y="230" width="94" height="9" fill="#8f8874" /><rect x="108" y="280" width="240" height="34" fill="none" stroke="#b81420" stroke-width="5"/><text x="228" y="306" font-size="24" font-weight="700" text-anchor="middle" fill="#b81420" font-family="monospace">CASE OPEN</text></g><path d="M478 306L556 384" fill="none" stroke="#111" stroke-width="30" stroke-linecap="round" /><circle cx="420" cy="240" r="92" fill="#111" /><circle cx="420" cy="240" r="76" fill="#cfe3e6" /><path d="M356 214a68 68 0 0 1 60-42" fill="none" stroke="#fff" stroke-width="9" stroke-linecap="round"/><path d="M420 190l34 24l-34 74l-34-74z" fill="#b81420" /><path d="M420 190l34 24h-68z" fill="#e2525c" /></svg></div>
+<div class="band"><div class="in"><h2>Before you read: what do you think now?</h2><p>Answer from what you already know. There are no marks here. You will come back to these answers at the end and see what changed.</p><ul class="think" id="think"></ul></div></div>
+<div class="band soft"><div class="in"><h2>The rule: how to form it</h2><ul class="forms"><li><h3>Positive form</h3><p class="f">subject + had + past participle</p><p class="e">The thief <mark>had left</mark>.</p></li>
+<li><h3>Negative form</h3><p class="f">subject + had not + past participle</p><p class="e">The guard <mark>had not seen</mark> anything.</p></li>
+<li><h3>Question form</h3><p class="f">Had + subject + past participle</p><p class="e"><mark>Had</mark> anyone <mark>touched</mark> the safe?</p></li>
+<li><h3>One form for everyone</h3><p class="f">had never changes; the participle can be irregular</p><p class="e">I <mark>had seen</mark>, she <mark>had seen</mark>, they <mark>had seen</mark></p></li></ul></div></div>
+<div class="band"><div class="in"><h2>The rule: when to use it</h2><ul class="uses"><li><div><h3>The earlier of two past events</h3><p>We use it for the event that happened first. The later event is in the past simple.</p><p>When the police arrived, the thief <mark>had escaped</mark>.</p></div><svg viewBox="0 0 320 78" role="img" aria-label="Time line" style="font:14px var(--body),sans-serif;fill:var(--ink)"><path d="M8 40H312" stroke="var(--ink)" stroke-width="2.5"/><path d="M306 33l10 7l-10 7" fill="none" stroke="var(--ink)" stroke-width="2.5"/><path d="M160 26v28" stroke="var(--ink)" stroke-width="2.5"/><text x="160" y="70" text-anchor="middle">now</text><circle cx="52" cy="40" r="8" fill="var(--accentLine)"/><text x="52" y="70" text-anchor="middle">first</text><circle cx="112" cy="40" r="8" fill="var(--accentLine)"/><text x="112" y="70" text-anchor="middle">later</text></svg></li>
+<li><div><h3>The reason for a past situation</h3><p>We use it to explain why something was true in the past.</p><p>The floor was wet because someone <mark>had opened</mark> the window.</p></div><svg viewBox="0 0 320 78" role="img" aria-label="Time line" style="font:14px var(--body),sans-serif;fill:var(--ink)"><path d="M8 40H312" stroke="var(--ink)" stroke-width="2.5"/><path d="M306 33l10 7l-10 7" fill="none" stroke="var(--ink)" stroke-width="2.5"/><path d="M160 26v28" stroke="var(--ink)" stroke-width="2.5"/><text x="160" y="70" text-anchor="middle">now</text><circle cx="52" cy="40" r="8" fill="var(--accentLine)"/><path d="M52 22Q82 4 112 22m-9-7l9 7l-11 3" fill="none" stroke="var(--accentLine)" stroke-width="3"/><circle cx="112" cy="40" r="8" fill="var(--accentLine)"/><text x="112" y="70" text-anchor="middle">result</text></svg></li>
+<li><div><h3>Experience up to a past moment</h3><p>We use it with never, ever and the first time to look back from a past moment.</p><p>She <mark>had never seen</mark> such a big diamond before.</p></div><svg viewBox="0 0 320 78" role="img" aria-label="Time line" style="font:14px var(--body),sans-serif;fill:var(--ink)"><path d="M8 40H312" stroke="var(--ink)" stroke-width="2.5"/><path d="M306 33l10 7l-10 7" fill="none" stroke="var(--ink)" stroke-width="2.5"/><path d="M160 26v28" stroke="var(--ink)" stroke-width="2.5"/><text x="160" y="70" text-anchor="middle">now</text><circle cx="34" cy="40" r="8" fill="var(--accentLine)"/><circle cx="58" cy="40" r="8" fill="var(--accentLine)"/><circle cx="82" cy="40" r="8" fill="var(--accentLine)"/><path d="M112 26v28" stroke="var(--accentLine)" stroke-width="4"/><text x="112" y="70" text-anchor="middle">then</text></svg></li>
+<li><div><h3>Reporting what someone said or knew</h3><p>We use it after said, told, realised or knew for something that happened earlier.</p><p>The cook said that she <mark>had heard</mark> a noise.</p></div><svg viewBox="0 0 320 78" role="img" aria-label="Time line" style="font:14px var(--body),sans-serif;fill:var(--ink)"><path d="M8 40H312" stroke="var(--ink)" stroke-width="2.5"/><path d="M306 33l10 7l-10 7" fill="none" stroke="var(--ink)" stroke-width="2.5"/><path d="M160 26v28" stroke="var(--ink)" stroke-width="2.5"/><text x="160" y="70" text-anchor="middle">now</text><circle cx="52" cy="40" r="8" fill="var(--accentLine)"/><path d="M112 26v28" stroke="var(--accentLine)" stroke-width="4"/><text x="112" y="70" text-anchor="middle">said</text></svg></li></ul></div></div>
+<div class="band soft"><div class="in two"><div><h2>Words that often help</h2><p style="margin-top:12px">before, after, by the time, already, never … before, because, when, by ten o’clock, just</p></div><div><h2>Do not mix it up</h2><p style="margin-top:12px">If two past events are told in order, the past simple is enough: "He locked the door and left." Use the past perfect when you go back to the earlier event: "He left the room. He had locked the safe."</p></div></div></div>
+</section>
+
+<style>
+.frame{background:var(--card);border-radius:var(--r);padding:clamp(18px,3vw,32px);display:flex;flex-wrap:wrap;gap:10px;align-items:center;font-size:clamp(19px,2.6vw,25px)}
+.slot{min-width:84px;min-height:48px;border:2px dashed var(--ink);background:none;text-align:center;font-weight:700}
+.slot.full{border-style:solid;background:var(--mark);color:var(--markInk)}
+.say{border-radius:var(--r);padding:14px 18px;background:var(--soft);color:var(--softInk);display:grid;gap:6px}
+.say.ok{background:var(--good);color:var(--goodInk)}.say.no{background:var(--bad);color:var(--badInk)}
+.lab{font-weight:700;flex:0 0 84px}
+</style>
+<section data-v="build" hidden><div class="band"><div class="in">
+<h2>Build your own sentence from the rule</h2>
+<p>You choose the ideas. The rule tells you which words you need. Pick a subject, an action and a sentence type, then fill the empty spaces.</p>
+<div class="row" id="bs"></div><div class="row" id="bv"></div><div class="row" id="bm"></div>
+<div class="frame" id="frame"></div>
+<div class="row" id="pal" aria-label="Word bank"></div>
+<div class="row"><button class="go" id="bcheck">Check my sentence</button><button id="bclear">Clear</button><span id="bcount"></span></div>
+<div class="say" id="bsay" aria-live="polite"></div>
+</div></div></section>
+
+<style>
+.stages{display:grid;grid-template-columns:repeat(5,1fr);gap:8px}.stages button{display:grid;gap:2px;padding:10px 12px;align-content:start}.stages small{font-size:14px}
+.stages [aria-current=step]{background:var(--main);color:var(--mainInk);border-color:var(--main)}
+@media(max-width:680px){.stages{display:flex;overflow-x:auto}.stages button{flex:0 0 132px}}
+.pips{display:flex;flex-wrap:wrap;gap:6px}.pips button{width:44px;padding:0;text-align:center;border-width:1.5px;font-size:15px}
+.pips .r2{background:var(--good);color:var(--goodInk)}.pips .r1{background:var(--mark);color:var(--markInk)}.pips .r0{background:var(--bad);color:var(--badInk)}
+.pips [aria-current=true]{outline:3px solid var(--accent);outline-offset:1px}
+.card{background:var(--card);border-radius:calc(var(--r)*1.4);padding:clamp(18px,3.4vw,40px);display:grid;grid-template-columns:minmax(0,1fr);gap:18px;border:1.5px solid var(--ink);}
+.s{font-size:clamp(20px,2.7vw,27px);line-height:1.5;max-width:46ch}
+.s input{width:min(100%,11em);font-size:inherit;margin:2px 4px}
+.opts{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr))}
+.opts .right{background:var(--good);color:var(--goodInk);opacity:1}.opts .wrong{background:var(--bad);color:var(--badInk);opacity:1}
+.tray{min-height:62px;border-bottom:3px solid var(--ink);padding-bottom:8px}
+.fix button{padding:4px 9px;border-color:var(--line);font-size:clamp(19px,2.5vw,24px)}.fix button:disabled{opacity:1}.fix .bad{background:var(--bad);color:var(--badInk);text-decoration:line-through}
+.meter{display:grid;grid-template-columns:minmax(0,15em) 1fr 3.4em;gap:6px 14px;align-items:center}
+.meter i{display:block;height:16px;background:var(--line);border-radius:9px;overflow:hidden}.meter i::before{content:"";display:block;height:100%;width:var(--w);background:var(--accent)}
+@media(max-width:560px){.meter{grid-template-columns:1fr 3.4em}.meter{grid-auto-flow:dense}.meter i{grid-column:1/-1}}
+</style>
+<section data-v="practise" hidden><div class="band"><div class="in">
+<div class="row" style="justify-content:space-between"><h2>50 questions</h2><strong id="score"></strong></div>
+<div class="stages" id="stages"></div>
+<div class="card" id="card"></div>
+<div class="row"><button id="prev">Back</button><button class="go" id="next">Next question</button></div>
+<div class="pips" id="pips" aria-label="Questions in this stage"></div>
+</div></div>
+<div class="band soft"><div class="in"><h2>What your answers show about each rule</h2><div class="meter" id="meter"></div><p id="advice"></p><div class="row"><button id="redo">Try again the ones I missed</button><button id="reset">Start all 50 again</button></div></div></div>
+</section>
+
+<style>
+.write{display:grid;gap:22px}.write label{font-weight:700;display:grid;gap:8px}.write textarea{font-weight:400}
+.back li{padding:14px 0;border-top:1px solid var(--line);display:grid;gap:4px}
+</style>
+<section data-v="create" hidden><div class="band"><div class="in">
+<h2>Now make the rule yours</h2><p>Use the rule to say something new and true about your own life. The checker looks only at the form. Ask a partner or your teacher about the meaning.</p>
+<div class="write" id="write"></div>
+</div></div>
+<div class="band soft"><div class="in"><h2>What did you think at the start?</h2><ul class="back plain" id="back"></ul></div></div>
+<div class="band"><div class="in"><h2>Share your work</h2><div class="row"><label for="who">Your name</label><input id="who" autocomplete="off"><button class="go" id="copy">Copy my work and score</button><span id="copied" role="status"></span></div><p>Paste it into a message or a document for your teacher.</p></div></div>
+</section>
+
+<style>
+details{border-top:2px solid var(--line);padding:14px 0}summary{cursor:pointer;font-weight:700;font-size:18px;min-height:32px}details>*+*{margin-top:12px}
+.key{display:grid;gap:8px;padding-inline-start:2em;list-style:decimal}
+.refs{padding-inline-start:1.2em;display:grid;gap:8px}
+</style>
+<section data-v="teacher" hidden><div class="band"><div class="in">
+<h2>Teacher guide</h2>
+<p>This tool is deductive because the rule comes first. It is constructivist because learners then do the work: they state what they believe, build sentences from the rule, justify their choices, repair errors and return to their first ideas.</p>
+<details open><summary>Lesson plan, about 100 minutes in two sessions</summary><ol>
+<li><strong>Before you read (5 minutes).</strong> Learners answer alone, then compare with a partner. Do not correct them yet.</li>
+<li><strong>Rule (15 minutes).</strong> Project the forms and time lines. Ask learners to explain each time line to each other.</li>
+<li><strong>Build (15 minutes).</strong> Pairs build at least six sentences: two positive, two negative and two questions.</li>
+<li><strong>Practise (45 minutes).</strong> Five stages of ten questions. A wrong first answer brings the rule back, so learners reason again before they see the answer.</li>
+<li><strong>Create (20 minutes).</strong> Learners write about their own lives, put the rule into their own words and revisit their first answers.</li></ol></details>
+<details><summary>What the five stages train</summary><ol>
+<li><strong>Match.</strong> Decide which use of the rule explains a sentence.</li><li><strong>Form.</strong> Produce the verb form.</li><li><strong>Order.</strong> Construct the word order.</li><li><strong>Repair.</strong> Find a mistake and correct it.</li><li><strong>Decide.</strong> Choose between this tense and similar ones in context.</li></ol></details>
+<details><summary>Colours and marking</summary><p>A full mark is a right answer on the first try. A half mark is a right answer after seeing the rule again. Contractions such as "don't" and "do not" are both accepted. Progress stays only in the browser on that device.</p></details>
+<details><summary>Answer key for all 50 questions</summary><ol class="key" id="key"></ol></details>
+<details><summary>References</summary><ul class="refs">
+<li>Bruner, J. S. (1961). The act of discovery. <em>Harvard Educational Review, 31</em>, 21–32.</li>
+<li>Ellis, R. (2006). Current issues in the teaching of grammar: An SLA perspective. <em>TESOL Quarterly, 40</em>(1), 83–107.</li>
+<li>Murphy, R. (2019). <em>English grammar in use</em> (5th ed.). Cambridge University Press.</li>
+<li>Swan, M. (2016). <em>Practical English usage</em> (4th ed.). Oxford University Press.</li>
+<li>Thornbury, S. (1999). <em>How to teach grammar</em>. Longman.</li>
+<li>Vygotsky, L. S. (1978). <em>Mind in society: The development of higher psychological processes</em>. Harvard University Press.</li></ul>
+<p>The examples and questions were written for this tool and are not taken from these books.</p></details>
+</div></div></section>
+</main>
+<footer class="band" style="background:var(--main);color:var(--mainInk);padding-block:22px"><div class="in"><p>Created by Dr. Kholoud Ismail Srour AlZaanin, Al Asem</p></div></footer>
+<script>
+{
+// D holds this tool's rules and questions. The code below is the same in all 12 tools.
+const D={"id":"pap","n":"Past perfect","time":"before midnight","subs":[["I","I"],
+["The thief","s"],
+["The guards","p"],
+["The inspector","s"],
+["We","p"]],"verbs":[["lock","locks","locked","locked","locking","the safe"],
+["steal","steals","stole","stolen","stealing","the necklace"],
+["hide","hides","hid","hidden","hiding","the key"],
+["write","writes","wrote","written","writing","a note"]],"uses":["1","2","3","4"],"rules":{"1":{"t":"The earlier of two past events","d":"We use it for the event that happened first. The later event is in the past simple."},"2":{"t":"The reason for a past situation","d":"We use it to explain why something was true in the past."},"3":{"t":"Experience up to a past moment","d":"We use it with never, ever and the first time to look back from a past moment."},"4":{"t":"Reporting what someone said or knew","d":"We use it after said, told, realised or knew for something that happened earlier."},"a":{"t":"Positive form","f":"subject + had + past participle"},"n":{"t":"Negative form","f":"subject + had not + past participle"},"q":{"t":"Question form","f":"Had + subject + past participle"},"s":{"t":"One form for everyone","f":"had never changes; the participle can be irregular"}},"think":[["The past perfect shows which past event happened first.",true,"It marks the earlier event when we look back from another past moment."],
+["Every story in the past needs the past perfect.",false,"If you tell events in order, the past simple is enough."],
+["\"Had\" changes to \"has\" after he and she.",false,"Had is the same for everyone: I had, she had, they had."]],"make":["Write about a day when you arrived too late. What had already happened?","Write a sentence with because that explains why you were happy or tired last week.","Write something you had never done before you were ten.","You are the detective. Write what the thief had done before the police came."],"q":[["By the time the guard woke up, the necklace had disappeared.","1"],
+["The dog did not bark because someone had given it a bone.","2"],
+["The young officer had never worked on a robbery before that night.","3"],
+["The driver told us that he had parked near the gate.","4"],
+["The guests had already left when the owner found the empty box.","1"],
+["The window was open because the maid had forgotten to close it.","2"],
+["It was the first time the family had called the police.","3"],
+["The butler said he had gone to bed at ten.","4"],
+["The painting had fallen before anyone entered the room.","1"],
+["Her shoes were dirty because she had walked across the garden.","2"],
+["When we got there, the thief ___ (leave) the building.","had left","1"],
+["The inspector noticed that someone ___ (move) the clock.","had moved","4"],
+["The guard ___ (not / lock) the back door, so it was easy to get in.","had not locked","n"],
+["We ___ (not / hear) the alarm before the call came.","had not heard","n"],
+["___ (the cook / finish) work before the lights went out?","had the cook finished","q"],
+["What ___ (they / eat) before they felt ill?","had they eaten","q"],
+["The room was cold because the fire ___ (go) out.","had gone","2"],
+["I ___ (never / meet) a real detective before that day.","had never met","3"],
+["She realised that she ___ (break) an important rule.","had broken","s"],
+["By midnight, the police ___ (speak) to every guest.","had spoken","s"],
+["The thief had worn gloves.","a"],
+["Nobody had seen the stranger before.","3"],
+["The guests hadn't noticed anything unusual.","n"],
+["Had the owner sold the necklace?","q"],
+["The police arrived after the_thief_had_escaped.","1"],
+["Why had she changed her story?","q"],
+["He_said he had lost his ticket.","4"],
+["The rain had washed_away the footprints.","a"],
+["Who had taken the spare key?","q"],
+["She was nervous because she_had_lied.","2"],
+["The thief {has escaped>had escaped} before the police arrived.","1"],
+["The witness had {forgot>forgotten} the colour of the car.","s"],
+["They {hadn't went>hadn't gone/had not gone} upstairs before the alarm rang.","n"],
+["{Did he had met>Had he met} the owner before that evening?","q"],
+["By ten o'clock, all the guests {had leave>had left}.","a"],
+["The inspector was tired because he {has not slept>had not slept/hadn't slept}.","2"],
+["She {haded hidden>had hidden} the letter in a book.","s"],
+["I had never {saw>seen} so many police cars before.","s"],
+["The guard said that he {has fallen>had fallen} asleep at eleven.","4"],
+["When the lights came on, the box {was already vanished>had already vanished}.","1"],
+["The inspector opened the safe. It was empty. Someone ___ the necklace.","had stolen","steals","has stolen","The theft happened before he opened the safe.","1"],
+["He took off his hat, ___ down and asked the first question.","sat","had sat","has sat","The events are told in order, so the past simple is enough.","1"],
+["The maid was crying because she ___ her job that morning.","had lost","loses","has lost","The earlier event explains her past situation.","2"],
+["We are still looking for the thief. We ___ him yet.","haven't found","hadn't found","didn't found","\"Are still looking\" and \"yet\" connect with now, so we use the present perfect.","1"],
+["\"Why didn't you recognise him?\" \"Because I ___ him before.\"","had never seen","never see","have never see","The speaker looks back from a past moment at earlier experience.","3"],
+["The cook told the police that she ___ the kitchen at nine.","had left","has left","leaves","The leaving came before the telling.","4"],
+["By the time the reporters came, the detective ___ the case.","had solved","has solved","solves","\"By the time\" and a past verb show that solving came first.","1"],
+["The key was on the table at eight. At nine, a guest ___ it.","took","had taken","has taken","The time order is clear and nothing goes back, so the past simple is right.","1"],
+["The carpet looked new because somebody ___ it.","had cleaned","cleans","has cleaned","The cleaning came first and explains the past result.","2"],
+["It was the third time that week that the alarm ___.","had rung","has rung","rings","After \"it was the third time\" we look back from the past.","3"]]};
+const $=i=>document.getElementById(i),KEY='tense-'+D.id;
+const STAGES=[['Match','Which use of the rule explains this sentence?'],['Form','Write the missing words. Use the verb in brackets.'],['Order','Tap the words in the correct order.'],['Repair','One part breaks the rule. Tap it, then write the correction.'],['Decide','Read the situation and choose the best answer.']];
+let S={v:'rule',i:0,a:{},b:{},w:{},n:0,who:''};
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}window.claude?.hot?.snapshot(()=>S)};
+const mix=(arr,seed)=>{const a=arr.slice();let x=seed*7919+13;for(let i=a.length-1;i>0;i--){x=(x*1103515245+12345)%2147483648;const j=Math.floor(x/2147483648*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+const el=(tag,props={},...kids)=>{const e=Object.assign(document.createElement(tag),props);e.append(...kids);return e};
+
+// Comparing answers: capitals, punctuation and contractions do not matter
+const forms=s=>{let t=s.toLowerCase().replace(/[’‘`]/g,"'").replace(/[.,?!;:"]/g,' ').replace(/won't/g,'will not').replace(/can't|cannot/g,'can not').replace(/n't/g,' not').replace(/'ll/g,' will').replace(/'ve/g,' have').replace(/'re/g,' are').replace(/\bi'm/g,'i am').replace(/'d\b/g,' had').replace(/\s+/g,' ').trim();return [t.replace(/'s\b/g,' is'),t.replace(/'s\b/g,' has')]};
+const same=(a,b)=>{const x=forms(a),y=forms(b);return x.some(v=>y.includes(v))};
+
+// Views
+const show=v=>{if(!document.querySelector(`[data-v="${v}"]`))v='rule';S.v=v;document.querySelectorAll('[data-v]').forEach(s=>s.hidden=s.dataset.v!==v);document.querySelectorAll('nav [data-go]').forEach(b=>b.dataset.go===v?b.setAttribute('aria-current','page'):b.removeAttribute('aria-current'));if(v==='create')drawBack();save()};
+document.querySelectorAll('[data-go]').forEach(b=>b.onclick=()=>{show(b.dataset.go);try{history.replaceState(null,'','#'+b.dataset.go)}catch(e){}scrollTo(0,0)});
+addEventListener('hashchange',()=>show(location.hash.slice(1)));
+
+// First ideas
+function drawThink(){$('think').replaceChildren(...D.think.map(([t],k)=>el('li',{},el('span',{textContent:t}),el('div',{className:'row'},...['Agree','Disagree'].map(w=>{const b=el('button',{textContent:w,onclick(){S.b[k]=w;save();drawThink()}});b.setAttribute('aria-pressed',S.b[k]===w);return b})))))}
+function drawBack(){$('back').replaceChildren(...D.think.map(([t,ok,why],k)=>el('li',{},el('strong',{textContent:t}),el('span',{textContent:S.b[k]?`At the start you said: ${S.b[k]}. ${(S.b[k]==='Agree')===ok?'The rule supports you.':'The rule says something different.'}`:'You did not answer this at the start. Decide now, then read on.'}),el('span',{textContent:why}))))}
+
+// Sentence builder
+const B={s:0,v:0,m:0,put:[]};let need=[],bank=[];
+const who=D.subs,acts=D.verbs,TYPES=['Positive','Negative','Question'];
+function words(){const [,p]=who[B.s],[base,s,past,pp,ing]=acts[B.v],is=p==='I'?'am':p==='s'?'is':'are',was=p==='p'?'were':'was',has=p==='s'?'has':'have',n=B.m>0;
+ const t={ps:n?[p==='s'?'does':'do',base]:[p==='s'?s:base],pc:[is,ing],pp:[has,pp],ppc:[has,'been',ing],pas:n?['did',base]:[past],pac:[was,ing],pap:['had',pp],papc:['had','been',ing],fs:['will',base],fc:['will','be',ing],fp:['will','have',pp],fpc:['will','have','been',ing]}[D.id].slice();
+ if(B.m===1)t.splice(1,0,'not');return t}
+function newBuild(){B.put=[];need=words();const v=acts[B.v].slice(0,5),h=['do','does','did','am','is','are','was','were','has','have','had','been','be','will'];
+ const seed=B.s*31+B.v*7+B.m+3,extra=[...mix(h.filter(w=>!need.includes(w)),seed).slice(0,3),...mix([...new Set(v)].filter(w=>!need.includes(w)),seed).slice(0,2)];bank=mix([...need,...extra],seed+5);
+ $('bsay').className='say';$('bsay').textContent='Rule: '+D.rules['anq'[B.m]].f;drawBuild()}
+function chips(id,label,list,k){$(id).replaceChildren(el('span',{className:'lab',textContent:label}),...list.map((t,j)=>{const b=el('button',{textContent:t,onclick(){B[k]=j;newBuild()}});b.setAttribute('aria-pressed',B[k]===j);return b}))}
+function drawBuild(){chips('bs','Subject',who.map(x=>x[0]),'s');chips('bv','Action',acts.map(x=>x[0]+' '+x[5]),'v');chips('bm','Type',TYPES,'m');
+ const slot=j=>el('button',{className:'slot'+(B.put[j]!=null?' full':''),textContent:B.put[j]!=null?bank[B.put[j]]:'',ariaLabel:B.put[j]!=null?'Remove '+bank[B.put[j]]:'Empty space '+(j+1),onclick(){B.put[j]=null;drawBuild()}});
+ const sub=who[B.s][0],low=/^(I|[A-Z]\w+ and I|Omar|Salma|Huda|Yusuf|Dr|Mr|Captain|Captain .*)$/.test(sub)||/^(Dr|Captain|Inspector) /.test(sub)?sub:sub[0].toLowerCase()+sub.slice(1),q=B.m===2,sl=need.map((_,j)=>slot(j));
+ $('frame').replaceChildren(...(q?[sl[0],el('span',{textContent:low}),...sl.slice(1)]:[el('span',{textContent:sub}),...sl]),el('span',{textContent:acts[B.v][5]+' '+D.time+(q?'?':'.')}));
+ $('pal').replaceChildren(...bank.map((w,j)=>el('button',{textContent:w,disabled:B.put.includes(j),onclick(){let k=need.findIndex((_,x)=>B.put[x]==null);if(k<0)return;B.put[k]=j;drawBuild()}})));
+ $('bcount').textContent=S.n?`Sentences built: ${S.n}`:''}
+$('bclear').onclick=()=>newBuild();
+$('bcheck').onclick=()=>{const say=$('bsay'),got=need.map((_,j)=>B.put[j]!=null?bank[B.put[j]]:null);
+ if(got.includes(null)){say.className='say';say.textContent='Fill every space first. Read the rule: '+D.rules['anq'[B.m]].f;return}
+ const bad=got.findIndex((w,j)=>w!==need[j]);
+ if(bad<0){S.n++;save();drawBuild();say.className='say ok';say.textContent='Your sentence follows the rule: '+D.rules['anq'[B.m]].f+'. Now change the subject or the type. Which words must change?'}
+ else{say.className='say no';say.textContent=`Look again at space ${bad+1}: "${got[bad]}". Compare it with the rule: ${D.rules['anq'[B.m]].f}.`}};
+
+// Practice
+const Q=D.q;let T={};
+const kind=i=>Math.floor(i/10);
+const fixParts=t=>{const m=t.match(/^(.*?)\{(.+?)>(.+?)\}(.*)$/);return{pre:m[1].trim(),bad:m[2],good:m[3].split('/'),post:m[4].trim()}};
+const answer=i=>{const x=Q[i];switch(kind(i)){case 0:return D.rules[x[1]].t;case 1:return x[0].replace(/___/,x[1].split('/')[0]).replace(/ \([^)]*\)/,'');case 2:return x[0].replace(/_/g,' ');case 3:{const p=fixParts(x[0]);return `${p.pre} ${p.good[0]} ${p.post}`.trim().replace(/ ([.,?!])/g,'$1')}default:return x[0].replace(/___/,x[1])}};
+const ruleOf=i=>kind(i)===0?Q[i][1]:kind(i)===4?Q[i][5]:Q[i][2]??Q[i][1];
+function orderOK(s,got){const raw=s.replace(/[.,?!]/g,'').split(' '),j=a=>a.join(' ').replace(/_/g,' ').toLowerCase(),ok=[j(raw)];
+ if(!s.endsWith('?')){const l=raw[raw.length-1];if(l.includes('_')||/^(yesterday|now|today|tomorrow|tonight|soon)$/.test(l))ok.push(j([l,...raw.slice(0,-1)]));
+  const c=raw.findIndex((w,k)=>k>1&&/^(when|while|because|before|after|until|by_the_time|as_soon_as|if)(_|$)/.test(w));if(c>0)ok.push(j([...raw.slice(c),...raw.slice(0,c)]))}
+ return ok.includes(got.toLowerCase())}
+function finish(r,val){const i=S.i;S.a[i]={r,val};T={};save();drawQ()}
+function miss(msg,val){const t=(T.n||0)+1;if(t>=2)return finish(0,val);T.n=t;T.msg=msg;drawQ()}
+const hit=val=>finish(T.n?1:2,val);
+function drawQ(){const i=S.i,x=Q[i],k=kind(i),done=S.a[i],card=$('card');if(T.i!==i)T={i};
+ const kids=[el('strong',{textContent:`Question ${i+1}. ${STAGES[k][1]}`})];
+ if(k===0||k===4){kids.push(el('p',{className:'s',textContent:x[0].replace('___','______')}));
+  const list=k===0?D.uses.map(u=>[D.rules[u].t,u]):mix([1,2,3].map(n=>[x[n],x[n]]),i+D.id.length*3),right=k===0?x[1]:x[1];
+  kids.push(el('div',{className:'opts'},...list.map(([t,v])=>el('button',{textContent:t,disabled:!!done||(T.no||[]).includes(v),className:done&&v===right?'right':(done?done.val===v:(T.no||[]).includes(v))?'wrong':'',onclick(){if(v===right)hit(v);else{T.no=[...(T.no||[]),v];miss('Not this one. Read the rule again and compare the time.',v)}}}))))}
+ if(k===1){const [a,b]=x[0].split('___'),inp=el('input',{id:'gap',value:done?done.val:T.val||'',disabled:!!done,autocomplete:'off',autocapitalize:'off',spellcheck:false,ariaLabel:'Missing words',oninput(){T.val=this.value}});
+  const f=el('form',{className:'write',onsubmit(e){e.preventDefault();const v=inp.value.trim();if(!v)return inp.focus();x[1].split('/').some(o=>same(o,v))?hit(v):miss('Not yet. Check the helper verb and the ending against the rule.',v)}},el('p',{className:'s'},a,inp,b));
+  if(!done)f.append(el('div',{},el('button',{className:'go',textContent:'Check'})));kids.push(f)}
+ if(k===2){const end=x[0].slice(-1),tiles=mix(x[0].slice(0,-1).replace(/,/g,'').split(' ').map((w,n)=>{w=w.replace(/_/g,' ');return n===0&&!/^(I|I'm|I've|I'd|I'll|Dr|Captain|Inspector|Huda|Omar|Salma|Yusuf|Grandfather|Muscat)\b/.test(w)?w[0].toLowerCase()+w.slice(1):w}),i+5);T.o=T.o||[];
+  if(done)kids.push(el('p',{className:'s',textContent:answer(i)}));else kids.push(
+   el('div',{className:'row tray s',ariaLabel:'Your sentence'},...T.o.map((n,p)=>el('button',{textContent:tiles[n],onclick(){T.o.splice(p,1);drawQ()}})),end),
+   el('div',{className:'row'},...tiles.map((w,n)=>el('button',{textContent:w,disabled:T.o.includes(n),onclick(){T.o.push(n);drawQ()}}))),
+   el('div',{},el('button',{className:'go',textContent:'Check',disabled:T.o.length<tiles.length,onclick(){const g=T.o.map(n=>tiles[n]).join(' ');orderOK(x[0],g)?hit(g):miss('Not yet. Where does the rule put the subject and the helper verb?',g)}})))}
+ if(k===3){const p=fixParts(x[0]),toks=[...p.pre.split(' ').filter(Boolean).map(w=>[w,0]),...p.bad.split(' ').map(w=>[w,1])],post=p.post.match(/^[.,?!]/)?(toks[toks.length-1][0]+=p.post[0],p.post.slice(1)):p.post;toks.push(...post.split(' ').filter(Boolean).map(w=>[w,0]));
+  kids.push(el('div',{className:'row fix'},...toks.map(([w,b])=>el('button',{textContent:w,className:b&&(T.found||done)?'bad':'',disabled:!!done||!!T.found,onclick(){if(b){T.found=1;drawQ();$('fixin')?.focus()}else miss(`"${w}" is correct here. Look for the part that breaks the rule.`,w)}}))));
+  if(T.found&&!done){const inp=el('input',{id:'fixin',value:T.val||'',autocomplete:'off',autocapitalize:'off',spellcheck:false,ariaLabel:'Correction',oninput(){T.val=this.value}});
+   kids.push(el('form',{className:'row',onsubmit(e){e.preventDefault();const v=inp.value.trim();if(!v)return;p.good.some(g=>same(g,v))?hit(v):miss('You found the place. Now check the form against the rule.',v)}},el('label',{htmlFor:'fixin',textContent:`Write it correctly instead of "${p.bad}"`}),inp,el('button',{className:'go',textContent:'Check'})))}}
+ const R=D.rules[ruleOf(i)],why=k===4&&done?x[4]:R.d||R.f;
+ if(done){const h={2:'Right on the first try.',1:'Right. You used the rule to correct yourself.',0:'Not this time. Study the answer, then try it again later.'}[done.r];
+  kids.push(el('div',{className:'say '+(done.r?'ok':'no'),role:'status'},el('strong',{textContent:h}),...(k!==2||!done.r?[el('span',{textContent:'Answer: '+answer(i)})]:[]),el('span',{textContent:`Why: ${why}`})))}
+ else if(T.msg)kids.push(el('div',{className:'say no',role:'status'},el('strong',{textContent:T.msg}),el('span',{textContent:`Rule: ${R.t}. ${k===0?'Ask yourself when it happens and whether it is finished.':R.d||R.f}`})));
+ card.replaceChildren(...kids);drawMap()}
+function drawMap(){const k=kind(S.i),A=S.a,n=Object.keys(A).length,pts=Object.values(A).reduce((t,a)=>t+a.r/2,0);
+ $('score').textContent=`${n} of 50 answered, ${pts} marks`;
+ $('stages').replaceChildren(...STAGES.map(([t],s)=>{const c=Q.slice(0,10).filter((_,j)=>A[s*10+j]).length,b=el('button',{onclick(){S.i=s*10;save();drawQ()}},el('strong',{textContent:t}),el('small',{textContent:c+' of 10'}));if(s===k)b.setAttribute('aria-current','step');return b}));
+ $('pips').replaceChildren(...Array.from({length:10},(_,j)=>{const i=k*10+j,b=el('button',{textContent:i+1,className:A[i]?'r'+A[i].r:'',onclick(){S.i=i;save();drawQ()}});if(i===S.i)b.setAttribute('aria-current','true');return b}));
+ $('prev').disabled=S.i===0;$('next').textContent=S.i===49?'See my results':'Next question';
+ const by={};Q.forEach((_,i)=>{const r=ruleOf(i);(by[r]??=[0,0]);if(A[i]){by[r][0]+=A[i].r/2;by[r][1]++}});
+ $('meter').innerHTML=Object.keys(D.rules).filter(r=>by[r]).map(r=>`<span>${D.rules[r].t}</span><i style="--w:${by[r][1]?by[r][0]/by[r][1]*100:0}%"></i><span>${by[r][1]?Math.round(by[r][0]/by[r][1]*100)+'%':'new'}</span>`).join('');
+ const low=Object.keys(by).filter(r=>by[r][1]>1&&by[r][0]/by[r][1]<.7).map(r=>D.rules[r].t);
+ $('advice').textContent=n<5?'Answer a few questions and this chart will show which rules you control.':low.length?'Go back to the Rule page and read again: '+low.join('; ')+'.':'You are controlling the rules you have met so far.';
+ $('redo').disabled=!Object.values(A).some(a=>a.r<2)}
+const go=d=>{if(d>0&&S.i===49)return $('meter').scrollIntoView({block:'center'});S.i=Math.min(49,Math.max(0,S.i+d));save();drawQ()};
+$('next').onclick=()=>go(1);$('prev').onclick=()=>go(-1);
+$('redo').onclick=()=>{const m=Object.keys(S.a).filter(i=>S.a[i].r<2);m.forEach(i=>delete S.a[i]);S.i=Math.min(...m.map(Number));T={};save();drawQ();$('stages').scrollIntoView()};
+let sure=0;$('reset').onclick=()=>{if(!sure){sure=1;$('reset').textContent='Tap again to clear all answers';setTimeout(()=>{sure=0;$('reset').textContent='Start all 50 again'},4000);return}sure=0;$('reset').textContent='Start all 50 again';S.a={};S.i=0;T={};save();drawQ()};
+
+// Free writing: a form checker only
+const PP='(?:\\w+(?:ed|en)|gone|done|been|seen|made|had|met|left|built|bought|brought|caught|taught|thought|found|kept|slept|felt|lost|sent|spent|told|said|sold|heard|held|read|put|cut|won|run|come|become|begun|drunk|sung|swum|known|grown|flown|shown|worn|understood|paid|laid|set|hit|let|learnt|stood|sat|ate|led|fed|hung|shut|cost|hurt)',M='(?: \\w+){0,4} ',ING='\\w+ing\\b';
+const PAT={pc:`(am|is|are)${M}${ING}`,pp:`(have|has)${M}${PP}\\b`,ppc:`(have|has)${M}been ${ING}`,pas:`(did\\b|was\\b|were\\b|\\w+ed\\b|went|had|made|saw|came|took|got|ate|drank|bought|brought|wrote|read|met|left|found|gave|told|said|knew|thought|taught|slept|spent|sent|won|lost|built|began|ran|swam|flew|drove|spoke|felt|heard|kept|put|cut|sat|stood|wore|sold|paid|broke|chose|fell|grew|sang|understood|forgot)`,pac:`(was|were)${M}${ING}`,pap:`had${M}${PP}\\b`,papc:`had${M}been ${ING}`,fs:`will (?!be \\w+ing|have )(?:\\w+ ){0,3}\\w+`,fc:`will${M}be ${ING}`,fp:`will${M}have (?!been \\w+ing)(?:\\w+ ){0,2}${PP}\\b`,fpc:`will${M}have been ${ING}`};
+function check(t){const s=forms(t)[0]+' | '+forms(t)[1];if(D.id==='ps')return !/\b(am|is|are|was|were) \w+ing\b|\b(did|will|had)\b|\b(has|have) \w+(ed|en)\b/.test(s);if(/^(pp|pap|fp)$/.test(D.id)&&/\bbeen \w+ing\b/.test(s))return false;return new RegExp('\\b'+PAT[D.id]).test(s)}
+function drawWrite(){$('write').replaceChildren(...D.make.map((p,k)=>{const say=el('div',{className:'say',hidden:true,role:'status'}),ta=el('textarea',{id:'make'+k,value:S.w[k]||'',oninput(){S.w[k]=this.value;save()}});
+  return el('div',{className:'write',style:'gap:10px'},el('label',{},p,ta),el('div',{},el('button',{textContent:'Check the form',onclick(){say.hidden=false;const v=ta.value.trim();if(v.split(/\s+/).length<3){say.className='say';say.textContent='Write a full sentence first.';return}const ok=check(v);say.className='say '+(ok?'ok':'no');say.textContent=ok?(D.id==='ps'?'No other tense found. Now check two things yourself: the -s after he, she and it, and do or does in negatives and questions.':'I can see the pattern of this tense. Now check yourself: which use of the rule does your sentence show?'):`I cannot see the pattern yet. The rule is: ${D.rules.a.f}.`}})),say)}),
+ el('label',{},`Explain the ${D.n.toLowerCase()} to a friend in your own words`,el('textarea',{id:'mine',value:S.w.mine||'',oninput(){S.w.mine=this.value;save()}})))}
+$('who').oninput=function(){S.who=this.value;save()};
+$('copy').onclick=async()=>{const pts=Object.values(S.a).reduce((t,a)=>t+a.r/2,0),txt=[D.n,`Name: ${S.who||''}`,`Marks: ${pts} out of 50 (${Object.keys(S.a).length} answered)`,`Sentences built: ${S.n}`,'',...D.make.map((p,k)=>p+'\n'+(S.w[k]||'(empty)')+'\n'),'The rule in my own words:',S.w.mine||'(empty)'].join('\n');
+ try{await navigator.clipboard.writeText(txt);$('copied').textContent='Copied.'}catch(e){$('copied').textContent='Copying was blocked. Select your text and copy it by hand.'}};
+$('key').replaceChildren(...Q.map((x,i)=>el('li',{textContent:kind(i)===0?`${x[0]} (${answer(i)})`:answer(i)})));
+
+function start(d){let old=null;try{old=JSON.parse(localStorage.getItem(KEY))}catch(e){}S={...S,...(old||{}),...(d&&d.a?d:{})};$('who').value=S.who||'';drawThink();newBuild();drawQ();drawWrite();show(location.hash.slice(1)||S.v)}
+window.claude?.hot?.ready?window.claude.hot.ready(start):start(window.claude?.hot?.data??{});
+
+}
+</script>
+</body>
+</html>
