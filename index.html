@@ -151,8 +151,8 @@ dialog{max-height:calc(100vh - 32px);overflow:auto}
 <dialog id="req" aria-labelledby="rq-h"><div class="dlg">
   <h2 id="rq-h">Request Access</h2>
   <p id="rq-t"></p>
-  <form class="rqf" id="rqf" novalidate>
-    <input type="hidden" name="Tool" id="rq-tool">
+  <form class="rqf" id="rqf" novalidate method="POST" action="https://formsubmit.co/Kholoud@alasemai.com">
+    <input type="hidden" name="Tool" id="rq-tool"><input type="hidden" name="_subject" id="rq-subj"><input type="hidden" name="_next" id="rq-next"><input type="hidden" name="_template" value="table"><input type="hidden" name="_captcha" value="false">
     <div class="two">
       <label>Full name<input name="Name" id="rq-name" autocomplete="name" required></label>
       <label>Email<input name="email" id="rq-mail" type="email" autocomplete="email" required></label>
@@ -302,15 +302,13 @@ const open=id=>{const d=$(id);try{d.showModal()}catch(_){d.setAttribute('open','
 $('who').addEventListener('click',()=>open('about'));$('who3').addEventListener('click',()=>open('about'));$('who2').addEventListener('click',()=>open('about'));
 $('cat').addEventListener('click',e=>{const b=e.target.closest('[data-req]');if(!b)return;$('rq-t').className='';$('rq-t').textContent=b.dataset.req+' is shared with teachers and researchers on request. Fill in the form and I will reply by email.';$('rq-tool').value=b.dataset.req;$('ml').href='mailto:Kholoud@alasemai.com?subject='+encodeURIComponent('Eternity access request: '+b.dataset.req);$('rqf').hidden=false;$('rq-msg').textContent='';$('rq-send').disabled=false;open('req')});
 document.addEventListener('click',e=>{if(e.target.closest('[data-close]'))e.target.closest('dialog').close()});
-$('rqf').addEventListener('submit',async e=>{e.preventDefault();const f=$('rqf'),m=$('rq-msg');
- for(const [id,lab] of [['rq-name','your name'],['rq-mail','your email'],['rq-inst','your institution'],['rq-why','how you will use the tool']]){const x=$(id);if(!x.value.trim()||(id=='rq-mail'&&!x.checkValidity())){m.textContent='Please add '+lab+'.';x.focus();return}}
- const d=Object.fromEntries(new FormData(f));if(d._honey)return;
- d._subject='Eternity access request: '+d.Tool;d._template='table';d._replyto=d.email;
- $('rq-send').disabled=true;m.textContent='Sending...';
- try{const r=await fetch('https://formsubmit.co/ajax/Kholoud@alasemai.com',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(d)});const j=await r.json().catch(()=>({}));
-  if(!r.ok||String(j.success)!=='true')throw 0;
-  f.reset();f.hidden=true;$('rq-t').textContent='Thank you. Your request for '+d.Tool+' has been sent. I will reply to '+d.email+'.';$('rq-t').className='rq-ok'}
- catch(_){$('rq-send').disabled=false;m.textContent='The form could not be sent just now. Please email Kholoud@alasemai.com instead.'}});
+$('rqf').addEventListener('submit',e=>{const m=$('rq-msg');
+ for(const [id,lab] of [['rq-name','your name'],['rq-mail','your email'],['rq-inst','your institution'],['rq-why','how you will use the tool']]){const x=$(id);if(!x.value.trim()||(id=='rq-mail'&&!x.checkValidity())){e.preventDefault();m.textContent='Please add '+lab+'.';x.focus();return}}
+ if($('rqf').elements._honey.value){e.preventDefault();return}
+ $('rq-subj').value='Eternity access request: '+$('rq-tool').value;
+ $('rq-next').value=location.origin+location.pathname+'?sent='+encodeURIComponent($('rq-tool').value);
+ $('rq-send').disabled=true;m.textContent='Sending...'});
+{const q=new URLSearchParams(location.search).get('sent');if(q){$('rqf').hidden=true;$('rq-t').className='rq-ok';$('rq-t').textContent='Thank you. Your request for '+q+' has been sent. I will reply by email soon.';open('req');history.replaceState(null,'',location.pathname)}}
 addEventListener('claude:export',e=>e.detail.setRows('#cat',T.map(t=>({Tool:t.n,Classification:groups.find(g=>g.id===t.g).name,For:t.who,Access:t.lock?'On request':'Free',Link:t.u||'',Description:t.d,'Teacher guide':t.tg.join(' '),References:t.rf.map(k=>R[k][0]).join('; ')}))));
 chips();draw();
 }
