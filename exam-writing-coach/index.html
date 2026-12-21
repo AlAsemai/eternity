@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Exam writing coach</title>
+<meta name="claude:search" content="A step-by-step writing coach for a school English exam. The student picks a story or an advice email, answers one small question at a time with sentence starters and Arabic hints, then checks the full text and practises on paper with a timer. Looks like a blue exercise book with ruled paper. Also: essay guide, writing planner, exam practice tool.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#2348c7,#101a3f);--paper:light-dark(#fff,#1b2650);--ink:light-dark(#14204d,#edf1ff);--soft:light-dark(#4c587f,#b6c1ea);--rule:light-dark(#c3d2fb,#36457f);--tint:light-dark(#e8eeff,#28366b);--red:light-dark(#cf2222,#ff8b80);--btn:light-dark(#cf2222,#c92f2a);--ok:light-dark(#11703a,#7fe0a3)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Lexend,system-ui,sans-serif;overflow-x:clip}
+main{max-width:760px;margin:auto;padding:22px 16px 40px}
+button,select,textarea{font:inherit;color:inherit}
+button{min-height:44px;border:0;border-radius:10px;padding:8px 14px;cursor:pointer;background:var(--tint)}
+:focus-visible{outline:3px solid #ffd23f;outline-offset:2px}
+h1{font-size:32px;line-height:1.05;font-weight:600;margin:0 0 16px}h2{font-size:22px;line-height:1.2;font-weight:600;margin:0}
+p{margin:0}[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body><main>
+<style>
+header{color:#fff}
+.tabs{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.tabs button{background:#ffffff26;color:#fff;font-weight:500}
+.tabs [aria-pressed=true]{background:#fff;color:#14204d}
+label.q{display:block;margin-top:16px;font-size:14px}
+header select{width:100%;min-height:44px;border:0;border-radius:10px;padding:8px 10px;margin-top:4px;background:#ffffff26;color:#fff;font-size:16px}
+header option{color:#14204d;background:#fff}
+#prompt{margin:12px 0 18px;font-weight:500;font-size:17px}
+</style>
+<header>
+<h1>Exam writing coach</h1>
+<div class="tabs"><button id="t-story">Story</button><button id="t-email">Email</button></div>
+<label class="q" for="pick">Question</label><select id="pick"></select>
+<p id="prompt"></p>
+</header>
+<style>
+#steps{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:4px}
+#steps button{padding:4px 0;border-radius:10px 10px 0 0;font-size:13px;background:#ffffff26;color:#fff}
+#steps [aria-current=step]{background:var(--paper);color:var(--ink);font-weight:600}
+.sheet{background:var(--paper);padding:20px 16px 6px}
+.ar{color:var(--soft);font-size:17px;margin-top:4px}
+.lab{font-size:14px;color:var(--soft);margin:16px 0 6px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}.chips button{text-align:left;font-size:15px}
+#text{display:block;width:100%;min-height:200px;margin-top:16px;border:0;border-left:2px solid var(--red);border-radius:0;padding:0 4px 0 12px;line-height:32px;resize:vertical;background:repeating-linear-gradient(transparent 0 31px,var(--rule) 31px 32px) local}
+#text::placeholder{color:var(--soft);opacity:1}
+.meter{height:10px;border-radius:5px;background:var(--tint);margin:16px 0 4px;overflow:hidden}.meter i{display:block;height:100%;background:var(--red)}
+#count{font-size:14px;color:var(--soft)}
+details{margin-top:14px}summary{min-height:44px;padding:10px 0;cursor:pointer;font-weight:500}
+details p{white-space:pre-line;background:var(--tint);border-radius:10px;padding:12px}
+.nav{display:flex;gap:8px;margin-top:16px}.nav button{flex:1}.go{background:var(--btn);color:#fff;font-weight:600}
+</style>
+<nav id="steps" aria-label="Steps"></nav>
+<section class="sheet" id="write">
+<h2 id="ask"></h2><p class="ar" id="ar" lang="ar" dir="rtl"></p>
+<div id="ideas"></div>
+<p class="lab">Tap a starter, then finish the sentence</p><div class="chips" id="starters"></div>
+<textarea id="text" aria-labelledby="ask" placeholder="Write 2 or 3 sentences here" spellcheck="false"></textarea>
+<details><summary>See an example (different topic)</summary><p id="example"></p></details>
+</section>
+<style>
+#full{white-space:pre-wrap;overflow-wrap:anywhere;margin-top:12px;line-height:32px;background:repeating-linear-gradient(transparent 0 31px,var(--rule) 31px 32px);border-left:2px solid var(--red);padding:0 4px 0 12px;min-height:64px}
+ul{list-style:none;padding:0;margin:8px 0 0}#checks li{display:grid;grid-template-columns:78px 1fr;gap:8px;padding:8px 0;border-top:1px solid var(--rule)}
+#checks b{font-weight:600;color:var(--red)}#checks .y b{color:var(--ok)}
+h3{font-size:18px;font-weight:600;margin:26px 0 0}
+#plan{display:flex;flex-wrap:wrap;gap:6px;padding:0;margin:10px 0;list-style:none}#plan li{background:var(--tint);border-radius:8px;padding:6px 10px;font-weight:500}
+#clock{font-size:44px;font-weight:600;line-height:1.2;font-variant-numeric:tabular-nums}
+.row{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+</style>
+<section class="sheet" id="review" hidden>
+<h2>Read it, fix it, then write it on paper</h2>
+<div id="full"></div>
+<div class="row"><button id="copy">Copy my writing</button><button id="reset">Start again</button></div>
+<h3>Quick check</h3><ul id="checks"></ul>
+<p class="lab" id="self"></p>
+<details><summary>Read a full example (different topic)</summary><p id="model"></p></details>
+<h3>Now try it on paper</h3>
+<p>Do not look at your text. Remember only this plan. It works for a new question too.</p>
+<ol id="plan"></ol>
+<p id="clock" role="timer">20:00</p>
+<div class="row"><button class="go" id="start">Start timer</button><button id="again">Reset timer</button></div>
+</section>
+<style>#foot{background:var(--paper);margin-top:-1px;padding:1px 16px 20px;border-radius:0 0 14px 14px;position:relative}</style>
+<div id="foot"><div class="meter"><i id="bar"></i></div><p id="count"></p>
+<div class="nav"><button id="back">Back</button><button id="next" class="go">Next</button></div></div>
+</main>
+<script>{
+const $=i=>document.getElementById(i);
+const D={
+story:{qs:[
+["Helping a friend","Write a story about a time when you helped a friend solve a problem. Describe what happened, what you did and how you felt.",["He lost his phone at school","He did not understand maths","His bike broke on the way home","He forgot his project at home"]],
+["A day you felt proud","Write a story about a day when you felt proud of yourself. Describe what happened, what you did and how you felt.",["I won a match","I passed a difficult test","I cooked for my family"]],
+["A trip with a surprise","Write a story about a trip when something surprising happened. Describe what happened, what you did and how you felt.",["We got lost","The car stopped","It rained suddenly"]]],
+self:"Read it once more. Are your verbs in the past? go → went, see → saw, help → helped, feel → felt, can → could.",
+steps:[
+["When","When and where did it happen? Who was with you?","متى وأين حدثت القصة؟ ومن كان معك؟",["Last year, ","One day, ","It was a sunny morning and ","I was with my friend "],"Last summer, I went to the beach with my cousin Ahmed and my uncle. It was a hot, sunny morning and the sea was calm."],
+["Problem","What went wrong or what happened?","ما المشكلة؟ أو ماذا حدث؟",["Suddenly, ","The problem was that ","He looked worried because ","I did not know what to do, but "],"There was only one problem. All my cousins could swim, but I could not. I sat on the sand and watched them because I was afraid of the water."],
+["Action","What did you do? Tell the steps in order.","ماذا فعلت؟ اكتب الخطوات بالترتيب.",["First, I ","Then, we ","After that, ","I told him that "],"First, Ahmed sat next to me and told me to relax. Then, we walked slowly into the shallow water while my uncle watched us. After that, Ahmed showed me how to move my arms and legs. I tried many times!"],
+["End","How did it end?","كيف انتهت القصة؟",["Finally, ","In the end, ","Everyone was happy when "],"Finally, after two hours, I swam five metres alone. Everyone clapped and shouted my name."],
+["Feeling","How did you feel, and why? What did you learn?","كيف شعرت؟ ولماذا؟ وماذا تعلمت؟",["I felt proud because ","I was very happy because ","That day, I learned that "],"I felt proud and excited because I did not give up. That day, I learned that good friends can make you brave."]]},
+email:{qs:[
+["Less time on the phone","Your friend wants to spend less time using a mobile phone. Write an email giving advice and suggesting useful activities. Explain why your suggestions will help.",["Turn off notifications","Keep the phone outside the bedroom","Play football","Read a book","Help your family"]],
+["Getting healthier","Your friend wants to be healthier. Write an email giving advice and suggesting useful activities. Explain why your suggestions will help.",["Eat more fruit","Drink more water","Walk every evening","Join a sports team"]],
+["Worried about exams","Your friend is worried about exams. Write an email giving advice and suggesting useful activities. Explain why your suggestions will help.",["Make a study plan","Study with a friend","Take short breaks","Sleep early"]]],
+self:"Read it once more. After should, write the verb alone: you should go (not to go, not going). After try, write to: try to go.",
+steps:[
+["Hello","Say hello. Why are you writing?","ابدأ بالتحية، ثم اذكر سبب الكتابة.",["Hi Ali,\n\n","How are you? ","Thanks for your email. ","I have some ideas to help you. "],"Hi Omar,\n\nThanks for your email. I'm sorry to hear that you feel tired every day. Don't worry, I have some ideas to help you sleep better."],
+["Tip 1","Give your first advice. Why will it help?","أعطِ النصيحة الأولى، ولماذا ستساعده؟",["First, you should ","The best thing to do is to ","This will help because "],"First, you should go to bed at the same time every night. This will help because your body will learn when it is time to sleep."],
+["Tip 2","Give another piece of advice. Why will it help?","أعطِ نصيحة ثانية، ولماذا ستساعده؟",["Also, try to ","If I were you, I would ","If you do this, you will "],"Also, try to stop drinking tea and cola in the evening. If you do this, you will not stay awake for hours."],
+["Activity","Suggest one or two useful activities. Why are they good?","اقترح نشاطًا أو نشاطين مفيدين، ولماذا؟",["Why don't you ","You could also ","It is a good idea because "],"Why don't you read a book or take a short walk after dinner? These activities are relaxing, so you will fall asleep faster."],
+["Bye","End in a friendly way. Sign your name.","اختم الرسالة بلطف، ثم اكتب اسمك.",["I hope my advice helps you. ","Write back soon and tell me what you think.","\n\nBest wishes,\n"],"I hope my advice helps you. Write back soon and tell me how you feel!\n\nBest wishes,\nSalim"]]}};
+const KEY='exam-writing-coach-1';
+let S={kind:'story',q:{story:0,email:0},step:0,a:{}};
+const load=o=>{if(o&&D[o.kind]&&o.a&&o.q)S=o};
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}window.claude?.hot?.snapshot(()=>S)};
+const id=()=>S.kind+S.q[S.kind],ans=()=>S.a[id()]??=['','','','',''];
+const words=t=>(t.match(/[A-Za-z0-9]+(?:['’\-][A-Za-z0-9]+)*/g)||[]).length;
+const full=()=>ans().map(x=>x.trim()).filter(Boolean).join('\n\n');
+const el=(t,x,f)=>{const e=document.createElement(t);e.textContent=x;if(f)e.onclick=f;return e};
+function check(t,k){
+ const n=words(t),r=[],add=(ok,y,no)=>r.push([ok,ok?y:no]);
+ add(n>=100,`You have ${n} words.`,`You have ${n} words. Write ${100-n} more: add a reason or a detail.`);
+ const empty=ans().map((x,i)=>x.trim()?'':D[k].steps[i][0]).filter(Boolean);
+ add(!empty.length,'All five parts are there.','Still empty: '+empty.join(', ')+'.');
+ add(!/(^|\s)i(?=[\s'’,.!?]|$)/.test(t),'“I” is always a capital letter.','Write “I” with a capital letter, never “i”.');
+ const low=t.match(/(?:^|[.!?]\s+|\n\n)([a-z]\w*)/);
+ add(!low,'Sentences start with a capital letter.',low?`Start this with a capital letter: “${low[1]}”.`:'');
+ const parts=ans().map(x=>x.trim()),bad=parts.findIndex((p,i)=>p&&!(k=='email'&&i==4)&&!/[.!?]["”’']?$/.test(p));
+ add(bad<0,'Parts end with a full stop.',bad<0?'':`Put a full stop at the end of “${D[k].steps[bad][0]}”.`);
+ const sm=t.match(/\b(u|ur|pls|plz|gonna|wanna|cuz)\b/i);
+ add(!sm,'No chat words.',sm?`Do not use the chat word “${sm[0]}”.`:'');
+ const L=(t.toLowerCase().match(/\b(first|then|after that|finally|suddenly|in the end|because|so|also|but|when|however|if)\b/g)||[]),u=new Set(L).size;
+ add(u>=4,`You used ${u} different linking words.`,`You used ${u} different linking words. Try for 4: first, then, because, also, but, so.`);
+ if(k=='email'){add(/^\s*(hi|hello|dear|hey)\b/i.test(t),'It starts with a greeting.','Start with a greeting: Hi Ali,');
+  add(/(best wishes|take care|see you soon|your friend|all the best|regards|yours|love),?\s*\n\s*\S+/i.test(t),'It ends like an email, with a name.','End with “Best wishes,” and a name on the next line.');}
+ else add(/\b(felt|proud|happy|sad|excited|worried|afraid|relieved|surprised|nervous)\b/i.test(t),'You said how you felt.','Say how you felt: I felt proud because …');
+ return r}
+function meter(){const n=words(full());$('bar').style.width=Math.min(100,n)+'%';$('bar').style.background=n>=100?'var(--ok)':'';
+ $('count').textContent=n>=100?`${n} words. You reached 100.`:`${n} of 100 words`}
+function review(){const t=full();$('full').textContent=t||'Your writing will appear here. Go back to step 1 and begin.';
+ $('checks').replaceChildren(...(t?check(t,S.kind):[]).map(([ok,x])=>{const li=el('li','');li.className=ok?'y':'';li.append(el('b',ok?'Good':'Fix this'),el('span',x));return li}));
+ $('self').textContent=D[S.kind].self;
+ $('model').textContent=D[S.kind].steps.map(s=>s[4]).join('\n\n');
+ $('plan').replaceChildren(...D[S.kind].steps.map(s=>el('li',s[0])))}
+function draw(){
+ const T=D[S.kind],q=T.qs[S.q[S.kind]],last=S.step==5;
+ for(const k of['story','email'])$('t-'+k).setAttribute('aria-pressed',k==S.kind);
+ $('pick').replaceChildren(...T.qs.map((x,i)=>{const o=el('option',(i?'Practice: ':'Exam question: ')+x[0]);o.value=i;return o}));$('pick').value=S.q[S.kind];
+ $('prompt').textContent=q[1];
+ $('steps').replaceChildren(...[...T.steps.map(s=>s[0]),'Check'].map((n,i)=>{const b=el('button',n,()=>go(i));if(i==S.step)b.setAttribute('aria-current','step');return b}));
+ $('write').hidden=last;$('review').hidden=!last;$('back').hidden=!S.step;$('next').hidden=last;
+ $('next').textContent=S.step==4?'Check my writing':'Next';
+ if(last)review();else{const s=T.steps[S.step];$('ask').textContent=s[1];$('ar').textContent=s[2];$('text').value=ans()[S.step];$('example').textContent=s[4];
+  const show=S.kind=='story'?S.step==1:S.step>0&&S.step<4;
+  $('ideas').replaceChildren(...(show?[Object.assign(el('p','No idea? Think about: '+q[2].join(' · ')),{className:'lab'})]:[]));
+  $('starters').replaceChildren(...s[3].map(x=>el('button',x.trim().replace(/\n+/g,' ')+(/[.]\s*$/.test(x)?'':' …'),()=>{
+   const a=$('text');let v=a.value;if(v&&!/\s$/.test(v)&&!/^\s/.test(x))v+=' ';a.value=v+x;typed();a.focus();a.setSelectionRange(a.value.length,a.value.length)})))}
+ meter()}
+function go(i){S.step=i;save();draw();document.querySelector('.sheet:not([hidden]) h2').scrollIntoView({block:'center'})}
+function typed(){ans()[S.step]=$('text').value;save();meter()}
+$('text').oninput=typed;$('next').onclick=()=>go(S.step+1);$('back').onclick=()=>go(S.step-1);
+for(const k of['story','email'])$('t-'+k).onclick=()=>{S.kind=k;S.step=0;save();draw()};
+$('pick').onchange=e=>{S.q[S.kind]=+e.target.value;S.step=0;save();draw()};
+$('copy').onclick=async()=>{try{await navigator.clipboard.writeText(full());$('copy').textContent='Copied'}catch(e){$('copy').textContent='Select the text to copy it'}setTimeout(()=>$('copy').textContent='Copy my writing',2000)};
+let sure=0;$('reset').onclick=()=>{if(!sure){sure=1;$('reset').textContent='Delete my text? Tap again';setTimeout(()=>{sure=0;$('reset').textContent='Start again'},3000);return}
+ sure=0;$('reset').textContent='Start again';delete S.a[id()];go(0)};
+let left=1200,end=0,tm=0;const show=()=>$('clock').textContent=left?`${Math.floor(left/60)}:${String(left%60).padStart(2,'0')}`:'Time is up';
+const stop=()=>{clearInterval(tm);tm=0;$('start').textContent='Start timer'};
+$('start').onclick=()=>{if(tm)return stop();if(!left)left=1200;end=Date.now()+left*1000;$('start').textContent='Pause';show();tm=setInterval(()=>{left=Math.max(0,Math.round((end-Date.now())/1000));show();if(!left)stop()},500)};
+$('again').onclick=()=>{stop();left=1200;show()};
+const boot=d=>{try{load(JSON.parse(localStorage.getItem(KEY)))}catch(e){}load(d);draw()};
+window.claude?.hot?.ready?window.claude.hot.ready(boot):boot(window.claude?.hot?.data);
+}</script></body></html>
