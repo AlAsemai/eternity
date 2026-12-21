@@ -1,0 +1,2589 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Process writing coach</title>
+<meta name="claude:search" content="An interactive lesson that guides students through describing a process diagram in English. They order the stages, practise passive verbs, write sentence by sentence with instant feedback, then check a full report. Two tasks: sugar production and apple juice production. Golden pages with illustrated stage diagrams and a QR code for opening it on a phone. Also known as an IELTS Task 1 process writing worksheet.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700&family=Gabarito:wght@600;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#1d1410);--ink:light-dark(#2a1a12,#f8ecdc);--gold:light-dark(#f7bd38,#5a3a08);--pale:light-dark(#fff3d3,#2c1f17);--card:light-dark(#fff,#2c1f17);--red:light-dark(#b3231f,#ff9d8c);--btn:#b3231f;--line:light-dark(#dcc89d,#5b4535);--soft:light-dark(#6b5445,#ccb8a4);--ok:light-dark(#1c6b38,#8fdba6);--okbg:light-dark(#e5f5e6,#183121);--fixbg:light-dark(#fdeae5,#43201a);--tipbg:light-dark(#fff3d3,#3b2a12)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Gabarito,Figtree,sans-serif;line-height:1.1;margin:0;text-wrap:balance}h2{font-size:28px}h3{font-size:20px}p{margin:8px 0}
+.band{padding:24px max(5vw,16px)}.in{max-width:1080px;margin:auto}
+button,input,textarea{font:inherit;color:inherit}button{min-height:44px;padding:8px 16px;border:2px solid var(--line);border-radius:12px;background:var(--card);cursor:pointer;font-weight:600}
+button.go{background:var(--btn);border-color:var(--btn);color:#fff}button:disabled{opacity:.45;cursor:default}
+:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+input,textarea{width:100%;font-size:17px;padding:10px 12px;border:2px solid var(--line);border-radius:10px;background:var(--bg);display:block}textarea{resize:vertical}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}.soft{color:var(--soft);font-size:15px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+
+<style>
+header{background:var(--gold)}header .row{justify-content:space-between}h1{font-size:clamp(26px,5vw,46px);flex:1}header .row{flex-wrap:nowrap}
+#tasks{margin-top:18px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}#tasks button{text-align:left;padding:12px 16px;border-color:transparent;line-height:1.3}#tasks small{display:block;font-weight:400;font-size:14px}
+#tasks button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+#dia{display:flex;gap:6px;overflow-x:auto;padding:14px 4px 10px;margin-top:8px;scroll-snap-type:x proximity}
+.st{flex:1 0 112px;text-align:center;font-size:14px;line-height:1.25;border-radius:14px;padding:8px 4px;scroll-snap-align:center;border:3px solid transparent}
+@media(min-width:900px){.st{flex:1 1 0;scroll-snap-align:none}}
+.st svg{width:82px;height:82px;display:block;margin:0 auto 6px}.st.on{border-color:var(--btn);background:var(--card)}.st b{display:block}.st span{color:inherit;opacity:.85}
+</style>
+<header class="band"><div class="in">
+<div class="row"><h1>Process writing coach</h1><button id="qrbtn">QR code</button></div>
+<div id="tasks"></div>
+<p id="ask" style="max-width:70ch;margin-top:18px"></p>
+<div id="dia" tabindex="0" role="group" aria-label="Process diagram"></div>
+</div></header>
+
+<style>
+nav{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;margin-bottom:24px}nav button{padding:8px 4px;line-height:1.2}nav button[aria-current=step]{background:var(--ink);color:var(--bg);border-color:var(--ink)}nav small{display:block;font-weight:400;font-size:13px}
+.card{border:2px solid var(--line);border-radius:16px;padding:16px;margin:14px 0;background:var(--card)}
+.card.good{border-color:var(--ok)}.frame{font-size:18px;line-height:1.5;margin:8px 0}.frame input,.frame textarea{margin:6px 0}
+.fb{border-radius:10px;padding:9px 12px;margin:8px 0;font-size:16px;line-height:1.45}.fb b{margin-right:4px}.fb.ok{background:var(--okbg)}.fb.ok b{color:var(--ok)}.fb.fix{background:var(--fixbg)}.fb.fix b{color:var(--red)}.fb.tip{background:var(--tipbg)}
+.bank{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}.bank button{font-weight:400;padding:4px 12px;font-size:15px;background:var(--pale);border-width:1px}
+.pick{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px;margin:12px 0}
+.verb{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr) auto;gap:10px;align-items:center;padding:10px 0;border-top:1px solid var(--line)}.verb .out{grid-column:1/-1}.verb .fb{margin:0}
+.end{margin-top:24px;justify-content:space-between}details{margin:10px 0}summary{cursor:pointer;font-weight:600;min-height:44px;padding:9px 0}.model{white-space:pre-line}
+@media(max-width:520px){.verb{grid-template-columns:minmax(0,1fr) auto}.verb label{grid-column:1/-1}}
+</style>
+<main class="band"><div class="in" style="max-width:820px"><nav id="nav" aria-label="Lesson steps"></nav><div id="view"></div></div></main>
+
+<style>footer{background:var(--pale)}footer a{color:var(--red);overflow-wrap:anywhere}
+dialog{border:0;border-radius:20px;padding:22px;width:min(560px,94vw);max-height:94dvh;overflow:auto;background:var(--bg);color:var(--ink)}dialog::backdrop{background:#1d1410cc}
+#qr{background:#fff;padding:10px;border-radius:12px;margin:14px auto;max-width:min(400px,52dvh)}#qr svg{display:block;width:100%;height:auto}</style>
+<footer class="band"><div class="in">
+<details><summary>Teacher's guide</summary><ul>
+<li>Start with sugar. Students complete the worksheet paragraphs with support. Then they write the apple juice report themselves.</li>
+<li>Each task has four steps: read the diagram, practise the verbs, write, and check the report. Students can move freely between steps.</li>
+<li>An example answer appears only after two checks of the same sentence. The model report appears after the report has been checked.</li>
+<li>The feedback looks for the right stage, passive verbs, is or are, word order, linking words, key spelling, capitals and full stops. It is not a grade, and it can miss errors or question an unusual correct sentence.</li>
+<li>Writing is saved only in the student's own browser. To collect work, ask students to press “Copy my report” and paste it where you want it.</li>
+<li>Show the QR code on the projector. You can choose the whole tool, or open one task directly.</li></ul></details>
+<details><summary>References</summary>
+<p>Sugar stages: IELTS Deal. (n.d.). <i>Process diagram on sugar production</i> [Image]. <a href="https://ieltsdeal.com/ielts-academic-writing-task-1-process-diagram-on-sugar-production-with-candidates-answer-review-and-a-model-answer/">ieltsdeal.com</a>. The diagram here is redrawn.</p>
+<p>Apple juice stages: Al Ani (2025). <i>Apple Juice Production</i> [Worksheet]. CPS, Dhofar University. The diagram here is redrawn.</p></details>
+<p class="soft">Created by the Al Asem team</p></div></footer>
+
+<dialog id="dlg" aria-labelledby="qh"><div class="row" style="justify-content:space-between"><h2 id="qh">Scan to open</h2><button id="qx">Close</button></div>
+<div id="qr"></div><div class="row" id="qt" style="justify-content:center"></div>
+<label for="url" style="display:block;margin-top:14px">Link in the code</label><input id="url" type="url" autocomplete="off"><p class="soft" id="qm">If you move the tool to another website, paste its new link here.</p></dialog>
+
+<script>//---------------------------------------------------------------------
+//
+// QR Code Generator for JavaScript
+//
+// Copyright (c) 2009 Kazuhiko Arase
+//
+// URL: http://www.d-project.com/
+//
+// Licensed under the MIT license:
+//  http://www.opensource.org/licenses/mit-license.php
+//
+// The word 'QR Code' is registered trademark of
+// DENSO WAVE INCORPORATED
+//  http://www.denso-wave.com/qrcode/faqpatent-e.html
+//
+//---------------------------------------------------------------------
+
+var qrcode = function() {
+
+  //---------------------------------------------------------------------
+  // qrcode
+  //---------------------------------------------------------------------
+
+  /**
+   * qrcode
+   * @param typeNumber 1 to 40
+   * @param errorCorrectionLevel 'L','M','Q','H'
+   */
+  var qrcode = function(typeNumber, errorCorrectionLevel) {
+
+    var PAD0 = 0xEC;
+    var PAD1 = 0x11;
+
+    var _typeNumber = typeNumber;
+    var _errorCorrectionLevel = QRErrorCorrectionLevel[errorCorrectionLevel];
+    var _modules = null;
+    var _moduleCount = 0;
+    var _dataCache = null;
+    var _dataList = [];
+
+    var _this = {};
+
+    var makeImpl = function(test, maskPattern) {
+
+      _moduleCount = _typeNumber * 4 + 17;
+      _modules = function(moduleCount) {
+        var modules = new Array(moduleCount);
+        for (var row = 0; row < moduleCount; row += 1) {
+          modules[row] = new Array(moduleCount);
+          for (var col = 0; col < moduleCount; col += 1) {
+            modules[row][col] = null;
+          }
+        }
+        return modules;
+      }(_moduleCount);
+
+      setupPositionProbePattern(0, 0);
+      setupPositionProbePattern(_moduleCount - 7, 0);
+      setupPositionProbePattern(0, _moduleCount - 7);
+      setupPositionAdjustPattern();
+      setupTimingPattern();
+      setupTypeInfo(test, maskPattern);
+
+      if (_typeNumber >= 7) {
+        setupTypeNumber(test);
+      }
+
+      if (_dataCache == null) {
+        _dataCache = createData(_typeNumber, _errorCorrectionLevel, _dataList);
+      }
+
+      mapData(_dataCache, maskPattern);
+    };
+
+    var setupPositionProbePattern = function(row, col) {
+
+      for (var r = -1; r <= 7; r += 1) {
+
+        if (row + r <= -1 || _moduleCount <= row + r) continue;
+
+        for (var c = -1; c <= 7; c += 1) {
+
+          if (col + c <= -1 || _moduleCount <= col + c) continue;
+
+          if ( (0 <= r && r <= 6 && (c == 0 || c == 6) )
+              || (0 <= c && c <= 6 && (r == 0 || r == 6) )
+              || (2 <= r && r <= 4 && 2 <= c && c <= 4) ) {
+            _modules[row + r][col + c] = true;
+          } else {
+            _modules[row + r][col + c] = false;
+          }
+        }
+      }
+    };
+
+    var getBestMaskPattern = function() {
+
+      var minLostPoint = 0;
+      var pattern = 0;
+
+      for (var i = 0; i < 8; i += 1) {
+
+        makeImpl(true, i);
+
+        var lostPoint = QRUtil.getLostPoint(_this);
+
+        if (i == 0 || minLostPoint > lostPoint) {
+          minLostPoint = lostPoint;
+          pattern = i;
+        }
+      }
+
+      return pattern;
+    };
+
+    var setupTimingPattern = function() {
+
+      for (var r = 8; r < _moduleCount - 8; r += 1) {
+        if (_modules[r][6] != null) {
+          continue;
+        }
+        _modules[r][6] = (r % 2 == 0);
+      }
+
+      for (var c = 8; c < _moduleCount - 8; c += 1) {
+        if (_modules[6][c] != null) {
+          continue;
+        }
+        _modules[6][c] = (c % 2 == 0);
+      }
+    };
+
+    var setupPositionAdjustPattern = function() {
+
+      var pos = QRUtil.getPatternPosition(_typeNumber);
+
+      for (var i = 0; i < pos.length; i += 1) {
+
+        for (var j = 0; j < pos.length; j += 1) {
+
+          var row = pos[i];
+          var col = pos[j];
+
+          if (_modules[row][col] != null) {
+            continue;
+          }
+
+          for (var r = -2; r <= 2; r += 1) {
+
+            for (var c = -2; c <= 2; c += 1) {
+
+              if (r == -2 || r == 2 || c == -2 || c == 2
+                  || (r == 0 && c == 0) ) {
+                _modules[row + r][col + c] = true;
+              } else {
+                _modules[row + r][col + c] = false;
+              }
+            }
+          }
+        }
+      }
+    };
+
+    var setupTypeNumber = function(test) {
+
+      var bits = QRUtil.getBCHTypeNumber(_typeNumber);
+
+      for (var i = 0; i < 18; i += 1) {
+        var mod = (!test && ( (bits >> i) & 1) == 1);
+        _modules[Math.floor(i / 3)][i % 3 + _moduleCount - 8 - 3] = mod;
+      }
+
+      for (var i = 0; i < 18; i += 1) {
+        var mod = (!test && ( (bits >> i) & 1) == 1);
+        _modules[i % 3 + _moduleCount - 8 - 3][Math.floor(i / 3)] = mod;
+      }
+    };
+
+    var setupTypeInfo = function(test, maskPattern) {
+
+      var data = (_errorCorrectionLevel << 3) | maskPattern;
+      var bits = QRUtil.getBCHTypeInfo(data);
+
+      // vertical
+      for (var i = 0; i < 15; i += 1) {
+
+        var mod = (!test && ( (bits >> i) & 1) == 1);
+
+        if (i < 6) {
+          _modules[i][8] = mod;
+        } else if (i < 8) {
+          _modules[i + 1][8] = mod;
+        } else {
+          _modules[_moduleCount - 15 + i][8] = mod;
+        }
+      }
+
+      // horizontal
+      for (var i = 0; i < 15; i += 1) {
+
+        var mod = (!test && ( (bits >> i) & 1) == 1);
+
+        if (i < 8) {
+          _modules[8][_moduleCount - i - 1] = mod;
+        } else if (i < 9) {
+          _modules[8][15 - i - 1 + 1] = mod;
+        } else {
+          _modules[8][15 - i - 1] = mod;
+        }
+      }
+
+      // fixed module
+      _modules[_moduleCount - 8][8] = (!test);
+    };
+
+    var mapData = function(data, maskPattern) {
+
+      var inc = -1;
+      var row = _moduleCount - 1;
+      var bitIndex = 7;
+      var byteIndex = 0;
+      var maskFunc = QRUtil.getMaskFunction(maskPattern);
+
+      for (var col = _moduleCount - 1; col > 0; col -= 2) {
+
+        if (col == 6) col -= 1;
+
+        while (true) {
+
+          for (var c = 0; c < 2; c += 1) {
+
+            if (_modules[row][col - c] == null) {
+
+              var dark = false;
+
+              if (byteIndex < data.length) {
+                dark = ( ( (data[byteIndex] >>> bitIndex) & 1) == 1);
+              }
+
+              var mask = maskFunc(row, col - c);
+
+              if (mask) {
+                dark = !dark;
+              }
+
+              _modules[row][col - c] = dark;
+              bitIndex -= 1;
+
+              if (bitIndex == -1) {
+                byteIndex += 1;
+                bitIndex = 7;
+              }
+            }
+          }
+
+          row += inc;
+
+          if (row < 0 || _moduleCount <= row) {
+            row -= inc;
+            inc = -inc;
+            break;
+          }
+        }
+      }
+    };
+
+    var createBytes = function(buffer, rsBlocks) {
+
+      var offset = 0;
+
+      var maxDcCount = 0;
+      var maxEcCount = 0;
+
+      var dcdata = new Array(rsBlocks.length);
+      var ecdata = new Array(rsBlocks.length);
+
+      for (var r = 0; r < rsBlocks.length; r += 1) {
+
+        var dcCount = rsBlocks[r].dataCount;
+        var ecCount = rsBlocks[r].totalCount - dcCount;
+
+        maxDcCount = Math.max(maxDcCount, dcCount);
+        maxEcCount = Math.max(maxEcCount, ecCount);
+
+        dcdata[r] = new Array(dcCount);
+
+        for (var i = 0; i < dcdata[r].length; i += 1) {
+          dcdata[r][i] = 0xff & buffer.getBuffer()[i + offset];
+        }
+        offset += dcCount;
+
+        var rsPoly = QRUtil.getErrorCorrectPolynomial(ecCount);
+        var rawPoly = qrPolynomial(dcdata[r], rsPoly.getLength() - 1);
+
+        var modPoly = rawPoly.mod(rsPoly);
+        ecdata[r] = new Array(rsPoly.getLength() - 1);
+        for (var i = 0; i < ecdata[r].length; i += 1) {
+          var modIndex = i + modPoly.getLength() - ecdata[r].length;
+          ecdata[r][i] = (modIndex >= 0)? modPoly.getAt(modIndex) : 0;
+        }
+      }
+
+      var totalCodeCount = 0;
+      for (var i = 0; i < rsBlocks.length; i += 1) {
+        totalCodeCount += rsBlocks[i].totalCount;
+      }
+
+      var data = new Array(totalCodeCount);
+      var index = 0;
+
+      for (var i = 0; i < maxDcCount; i += 1) {
+        for (var r = 0; r < rsBlocks.length; r += 1) {
+          if (i < dcdata[r].length) {
+            data[index] = dcdata[r][i];
+            index += 1;
+          }
+        }
+      }
+
+      for (var i = 0; i < maxEcCount; i += 1) {
+        for (var r = 0; r < rsBlocks.length; r += 1) {
+          if (i < ecdata[r].length) {
+            data[index] = ecdata[r][i];
+            index += 1;
+          }
+        }
+      }
+
+      return data;
+    };
+
+    var createData = function(typeNumber, errorCorrectionLevel, dataList) {
+
+      var rsBlocks = QRRSBlock.getRSBlocks(typeNumber, errorCorrectionLevel);
+
+      var buffer = qrBitBuffer();
+
+      for (var i = 0; i < dataList.length; i += 1) {
+        var data = dataList[i];
+        buffer.put(data.getMode(), 4);
+        buffer.put(data.getLength(), QRUtil.getLengthInBits(data.getMode(), typeNumber) );
+        data.write(buffer);
+      }
+
+      // calc num max data.
+      var totalDataCount = 0;
+      for (var i = 0; i < rsBlocks.length; i += 1) {
+        totalDataCount += rsBlocks[i].dataCount;
+      }
+
+      if (buffer.getLengthInBits() > totalDataCount * 8) {
+        throw 'code length overflow. ('
+          + buffer.getLengthInBits()
+          + '>'
+          + totalDataCount * 8
+          + ')';
+      }
+
+      // end code
+      if (buffer.getLengthInBits() + 4 <= totalDataCount * 8) {
+        buffer.put(0, 4);
+      }
+
+      // padding
+      while (buffer.getLengthInBits() % 8 != 0) {
+        buffer.putBit(false);
+      }
+
+      // padding
+      while (true) {
+
+        if (buffer.getLengthInBits() >= totalDataCount * 8) {
+          break;
+        }
+        buffer.put(PAD0, 8);
+
+        if (buffer.getLengthInBits() >= totalDataCount * 8) {
+          break;
+        }
+        buffer.put(PAD1, 8);
+      }
+
+      return createBytes(buffer, rsBlocks);
+    };
+
+    _this.addData = function(data, mode) {
+
+      mode = mode || 'Byte';
+
+      var newData = null;
+
+      switch(mode) {
+      case 'Numeric' :
+        newData = qrNumber(data);
+        break;
+      case 'Alphanumeric' :
+        newData = qrAlphaNum(data);
+        break;
+      case 'Byte' :
+        newData = qr8BitByte(data);
+        break;
+      case 'Kanji' :
+        newData = qrKanji(data);
+        break;
+      default :
+        throw 'mode:' + mode;
+      }
+
+      _dataList.push(newData);
+      _dataCache = null;
+    };
+
+    _this.isDark = function(row, col) {
+      if (row < 0 || _moduleCount <= row || col < 0 || _moduleCount <= col) {
+        throw row + ',' + col;
+      }
+      return _modules[row][col];
+    };
+
+    _this.getModuleCount = function() {
+      return _moduleCount;
+    };
+
+    _this.make = function() {
+      if (_typeNumber < 1) {
+        var typeNumber = 1;
+
+        for (; typeNumber < 40; typeNumber++) {
+          var rsBlocks = QRRSBlock.getRSBlocks(typeNumber, _errorCorrectionLevel);
+          var buffer = qrBitBuffer();
+
+          for (var i = 0; i < _dataList.length; i++) {
+            var data = _dataList[i];
+            buffer.put(data.getMode(), 4);
+            buffer.put(data.getLength(), QRUtil.getLengthInBits(data.getMode(), typeNumber) );
+            data.write(buffer);
+          }
+
+          var totalDataCount = 0;
+          for (var i = 0; i < rsBlocks.length; i++) {
+            totalDataCount += rsBlocks[i].dataCount;
+          }
+
+          if (buffer.getLengthInBits() <= totalDataCount * 8) {
+            break;
+          }
+        }
+
+        _typeNumber = typeNumber;
+      }
+
+      makeImpl(false, getBestMaskPattern() );
+    };
+
+    _this.createTableTag = function(cellSize, margin) {
+
+      cellSize = cellSize || 2;
+      margin = (typeof margin == 'undefined')? cellSize * 4 : margin;
+
+      var qrHtml = '';
+
+      qrHtml += '<table style="';
+      qrHtml += ' border-width: 0px; border-style: none;';
+      qrHtml += ' border-collapse: collapse;';
+      qrHtml += ' padding: 0px; margin: ' + margin + 'px;';
+      qrHtml += '">';
+      qrHtml += '<tbody>';
+
+      for (var r = 0; r < _this.getModuleCount(); r += 1) {
+
+        qrHtml += '<tr>';
+
+        for (var c = 0; c < _this.getModuleCount(); c += 1) {
+          qrHtml += '<td style="';
+          qrHtml += ' border-width: 0px; border-style: none;';
+          qrHtml += ' border-collapse: collapse;';
+          qrHtml += ' padding: 0px; margin: 0px;';
+          qrHtml += ' width: ' + cellSize + 'px;';
+          qrHtml += ' height: ' + cellSize + 'px;';
+          qrHtml += ' background-color: ';
+          qrHtml += _this.isDark(r, c)? '#000000' : '#ffffff';
+          qrHtml += ';';
+          qrHtml += '"/>';
+        }
+
+        qrHtml += '</tr>';
+      }
+
+      qrHtml += '</tbody>';
+      qrHtml += '</table>';
+
+      return qrHtml;
+    };
+
+    _this.createSvgTag = function(cellSize, margin, alt, title) {
+
+      var opts = {};
+      if (typeof arguments[0] == 'object') {
+        // Called by options.
+        opts = arguments[0];
+        // overwrite cellSize and margin.
+        cellSize = opts.cellSize;
+        margin = opts.margin;
+        alt = opts.alt;
+        title = opts.title;
+      }
+
+      cellSize = cellSize || 2;
+      margin = (typeof margin == 'undefined')? cellSize * 4 : margin;
+
+      // Compose alt property surrogate
+      alt = (typeof alt === 'string') ? {text: alt} : alt || {};
+      alt.text = alt.text || null;
+      alt.id = (alt.text) ? alt.id || 'qrcode-description' : null;
+
+      // Compose title property surrogate
+      title = (typeof title === 'string') ? {text: title} : title || {};
+      title.text = title.text || null;
+      title.id = (title.text) ? title.id || 'qrcode-title' : null;
+
+      var size = _this.getModuleCount() * cellSize + margin * 2;
+      var c, mc, r, mr, qrSvg='', rect;
+
+      rect = 'l' + cellSize + ',0 0,' + cellSize +
+        ' -' + cellSize + ',0 0,-' + cellSize + 'z ';
+
+      qrSvg += '<svg version="1.1" xmlns="http://www.w3.org/2000/svg"';
+      qrSvg += !opts.scalable ? ' width="' + size + 'px" height="' + size + 'px"' : '';
+      qrSvg += ' viewBox="0 0 ' + size + ' ' + size + '" ';
+      qrSvg += ' preserveAspectRatio="xMinYMin meet"';
+      qrSvg += (title.text || alt.text) ? ' role="img" aria-labelledby="' +
+          escapeXml([title.id, alt.id].join(' ').trim() ) + '"' : '';
+      qrSvg += '>';
+      qrSvg += (title.text) ? '<title id="' + escapeXml(title.id) + '">' +
+          escapeXml(title.text) + '</title>' : '';
+      qrSvg += (alt.text) ? '<description id="' + escapeXml(alt.id) + '">' +
+          escapeXml(alt.text) + '</description>' : '';
+      qrSvg += '<rect width="100%" height="100%" fill="white" cx="0" cy="0"/>';
+      qrSvg += '<path d="';
+
+      for (r = 0; r < _this.getModuleCount(); r += 1) {
+        mr = r * cellSize + margin;
+        for (c = 0; c < _this.getModuleCount(); c += 1) {
+          if (_this.isDark(r, c) ) {
+            mc = c*cellSize+margin;
+            qrSvg += 'M' + mc + ',' + mr + rect;
+          }
+        }
+      }
+
+      qrSvg += '" stroke="transparent" fill="black"/>';
+      qrSvg += '</svg>';
+
+      return qrSvg;
+    };
+
+    _this.createDataURL = function(cellSize, margin) {
+
+      cellSize = cellSize || 2;
+      margin = (typeof margin == 'undefined')? cellSize * 4 : margin;
+
+      var size = _this.getModuleCount() * cellSize + margin * 2;
+      var min = margin;
+      var max = size - margin;
+
+      return createDataURL(size, size, function(x, y) {
+        if (min <= x && x < max && min <= y && y < max) {
+          var c = Math.floor( (x - min) / cellSize);
+          var r = Math.floor( (y - min) / cellSize);
+          return _this.isDark(r, c)? 0 : 1;
+        } else {
+          return 1;
+        }
+      } );
+    };
+
+    _this.createImgTag = function(cellSize, margin, alt) {
+
+      cellSize = cellSize || 2;
+      margin = (typeof margin == 'undefined')? cellSize * 4 : margin;
+
+      var size = _this.getModuleCount() * cellSize + margin * 2;
+
+      var img = '';
+      img += '<img';
+      img += '\u0020src="';
+      img += _this.createDataURL(cellSize, margin);
+      img += '"';
+      img += '\u0020width="';
+      img += size;
+      img += '"';
+      img += '\u0020height="';
+      img += size;
+      img += '"';
+      if (alt) {
+        img += '\u0020alt="';
+        img += escapeXml(alt);
+        img += '"';
+      }
+      img += '/>';
+
+      return img;
+    };
+
+    var escapeXml = function(s) {
+      var escaped = '';
+      for (var i = 0; i < s.length; i += 1) {
+        var c = s.charAt(i);
+        switch(c) {
+        case '<': escaped += '&lt;'; break;
+        case '>': escaped += '&gt;'; break;
+        case '&': escaped += '&amp;'; break;
+        case '"': escaped += '&quot;'; break;
+        default : escaped += c; break;
+        }
+      }
+      return escaped;
+    };
+
+    var _createHalfASCII = function(margin) {
+      var cellSize = 1;
+      margin = (typeof margin == 'undefined')? cellSize * 2 : margin;
+
+      var size = _this.getModuleCount() * cellSize + margin * 2;
+      var min = margin;
+      var max = size - margin;
+
+      var y, x, r1, r2, p;
+
+      var blocks = {
+        '██': '█',
+        '█ ': '▀',
+        ' █': '▄',
+        '  ': ' '
+      };
+
+      var blocksLastLineNoMargin = {
+        '██': '▀',
+        '█ ': '▀',
+        ' █': ' ',
+        '  ': ' '
+      };
+
+      var ascii = '';
+      for (y = 0; y < size; y += 2) {
+        r1 = Math.floor((y - min) / cellSize);
+        r2 = Math.floor((y + 1 - min) / cellSize);
+        for (x = 0; x < size; x += 1) {
+          p = '█';
+
+          if (min <= x && x < max && min <= y && y < max && _this.isDark(r1, Math.floor((x - min) / cellSize))) {
+            p = ' ';
+          }
+
+          if (min <= x && x < max && min <= y+1 && y+1 < max && _this.isDark(r2, Math.floor((x - min) / cellSize))) {
+            p += ' ';
+          }
+          else {
+            p += '█';
+          }
+
+          // Output 2 characters per pixel, to create full square. 1 character per pixels gives only half width of square.
+          ascii += (margin < 1 && y+1 >= max) ? blocksLastLineNoMargin[p] : blocks[p];
+        }
+
+        ascii += '\n';
+      }
+
+      if (size % 2 && margin > 0) {
+        return ascii.substring(0, ascii.length - size - 1) + Array(size+1).join('▀');
+      }
+
+      return ascii.substring(0, ascii.length-1);
+    };
+
+    _this.createASCII = function(cellSize, margin) {
+      cellSize = cellSize || 1;
+
+      if (cellSize < 2) {
+        return _createHalfASCII(margin);
+      }
+
+      cellSize -= 1;
+      margin = (typeof margin == 'undefined')? cellSize * 2 : margin;
+
+      var size = _this.getModuleCount() * cellSize + margin * 2;
+      var min = margin;
+      var max = size - margin;
+
+      var y, x, r, p;
+
+      var white = Array(cellSize+1).join('██');
+      var black = Array(cellSize+1).join('  ');
+
+      var ascii = '';
+      var line = '';
+      for (y = 0; y < size; y += 1) {
+        r = Math.floor( (y - min) / cellSize);
+        line = '';
+        for (x = 0; x < size; x += 1) {
+          p = 1;
+
+          if (min <= x && x < max && min <= y && y < max && _this.isDark(r, Math.floor((x - min) / cellSize))) {
+            p = 0;
+          }
+
+          // Output 2 characters per pixel, to create full square. 1 character per pixels gives only half width of square.
+          line += p ? white : black;
+        }
+
+        for (r = 0; r < cellSize; r += 1) {
+          ascii += line + '\n';
+        }
+      }
+
+      return ascii.substring(0, ascii.length-1);
+    };
+
+    _this.renderTo2dContext = function(context, cellSize) {
+      cellSize = cellSize || 2;
+      var length = _this.getModuleCount();
+      for (var row = 0; row < length; row++) {
+        for (var col = 0; col < length; col++) {
+          context.fillStyle = _this.isDark(row, col) ? 'black' : 'white';
+          context.fillRect(col * cellSize, row * cellSize, cellSize, cellSize);
+        }
+      }
+    }
+
+    return _this;
+  };
+
+  //---------------------------------------------------------------------
+  // qrcode.stringToBytes
+  //---------------------------------------------------------------------
+
+  qrcode.stringToBytesFuncs = {
+    'default' : function(s) {
+      var bytes = [];
+      for (var i = 0; i < s.length; i += 1) {
+        var c = s.charCodeAt(i);
+        bytes.push(c & 0xff);
+      }
+      return bytes;
+    }
+  };
+
+  qrcode.stringToBytes = qrcode.stringToBytesFuncs['default'];
+
+  //---------------------------------------------------------------------
+  // qrcode.createStringToBytes
+  //---------------------------------------------------------------------
+
+  /**
+   * @param unicodeData base64 string of byte array.
+   * [16bit Unicode],[16bit Bytes], ...
+   * @param numChars
+   */
+  qrcode.createStringToBytes = function(unicodeData, numChars) {
+
+    // create conversion map.
+
+    var unicodeMap = function() {
+
+      var bin = base64DecodeInputStream(unicodeData);
+      var read = function() {
+        var b = bin.read();
+        if (b == -1) throw 'eof';
+        return b;
+      };
+
+      var count = 0;
+      var unicodeMap = {};
+      while (true) {
+        var b0 = bin.read();
+        if (b0 == -1) break;
+        var b1 = read();
+        var b2 = read();
+        var b3 = read();
+        var k = String.fromCharCode( (b0 << 8) | b1);
+        var v = (b2 << 8) | b3;
+        unicodeMap[k] = v;
+        count += 1;
+      }
+      if (count != numChars) {
+        throw count + ' != ' + numChars;
+      }
+
+      return unicodeMap;
+    }();
+
+    var unknownChar = '?'.charCodeAt(0);
+
+    return function(s) {
+      var bytes = [];
+      for (var i = 0; i < s.length; i += 1) {
+        var c = s.charCodeAt(i);
+        if (c < 128) {
+          bytes.push(c);
+        } else {
+          var b = unicodeMap[s.charAt(i)];
+          if (typeof b == 'number') {
+            if ( (b & 0xff) == b) {
+              // 1byte
+              bytes.push(b);
+            } else {
+              // 2bytes
+              bytes.push(b >>> 8);
+              bytes.push(b & 0xff);
+            }
+          } else {
+            bytes.push(unknownChar);
+          }
+        }
+      }
+      return bytes;
+    };
+  };
+
+  //---------------------------------------------------------------------
+  // QRMode
+  //---------------------------------------------------------------------
+
+  var QRMode = {
+    MODE_NUMBER :    1 << 0,
+    MODE_ALPHA_NUM : 1 << 1,
+    MODE_8BIT_BYTE : 1 << 2,
+    MODE_KANJI :     1 << 3
+  };
+
+  //---------------------------------------------------------------------
+  // QRErrorCorrectionLevel
+  //---------------------------------------------------------------------
+
+  var QRErrorCorrectionLevel = {
+    L : 1,
+    M : 0,
+    Q : 3,
+    H : 2
+  };
+
+  //---------------------------------------------------------------------
+  // QRMaskPattern
+  //---------------------------------------------------------------------
+
+  var QRMaskPattern = {
+    PATTERN000 : 0,
+    PATTERN001 : 1,
+    PATTERN010 : 2,
+    PATTERN011 : 3,
+    PATTERN100 : 4,
+    PATTERN101 : 5,
+    PATTERN110 : 6,
+    PATTERN111 : 7
+  };
+
+  //---------------------------------------------------------------------
+  // QRUtil
+  //---------------------------------------------------------------------
+
+  var QRUtil = function() {
+
+    var PATTERN_POSITION_TABLE = [
+      [],
+      [6, 18],
+      [6, 22],
+      [6, 26],
+      [6, 30],
+      [6, 34],
+      [6, 22, 38],
+      [6, 24, 42],
+      [6, 26, 46],
+      [6, 28, 50],
+      [6, 30, 54],
+      [6, 32, 58],
+      [6, 34, 62],
+      [6, 26, 46, 66],
+      [6, 26, 48, 70],
+      [6, 26, 50, 74],
+      [6, 30, 54, 78],
+      [6, 30, 56, 82],
+      [6, 30, 58, 86],
+      [6, 34, 62, 90],
+      [6, 28, 50, 72, 94],
+      [6, 26, 50, 74, 98],
+      [6, 30, 54, 78, 102],
+      [6, 28, 54, 80, 106],
+      [6, 32, 58, 84, 110],
+      [6, 30, 58, 86, 114],
+      [6, 34, 62, 90, 118],
+      [6, 26, 50, 74, 98, 122],
+      [6, 30, 54, 78, 102, 126],
+      [6, 26, 52, 78, 104, 130],
+      [6, 30, 56, 82, 108, 134],
+      [6, 34, 60, 86, 112, 138],
+      [6, 30, 58, 86, 114, 142],
+      [6, 34, 62, 90, 118, 146],
+      [6, 30, 54, 78, 102, 126, 150],
+      [6, 24, 50, 76, 102, 128, 154],
+      [6, 28, 54, 80, 106, 132, 158],
+      [6, 32, 58, 84, 110, 136, 162],
+      [6, 26, 54, 82, 110, 138, 166],
+      [6, 30, 58, 86, 114, 142, 170]
+    ];
+    var G15 = (1 << 10) | (1 << 8) | (1 << 5) | (1 << 4) | (1 << 2) | (1 << 1) | (1 << 0);
+    var G18 = (1 << 12) | (1 << 11) | (1 << 10) | (1 << 9) | (1 << 8) | (1 << 5) | (1 << 2) | (1 << 0);
+    var G15_MASK = (1 << 14) | (1 << 12) | (1 << 10) | (1 << 4) | (1 << 1);
+
+    var _this = {};
+
+    var getBCHDigit = function(data) {
+      var digit = 0;
+      while (data != 0) {
+        digit += 1;
+        data >>>= 1;
+      }
+      return digit;
+    };
+
+    _this.getBCHTypeInfo = function(data) {
+      var d = data << 10;
+      while (getBCHDigit(d) - getBCHDigit(G15) >= 0) {
+        d ^= (G15 << (getBCHDigit(d) - getBCHDigit(G15) ) );
+      }
+      return ( (data << 10) | d) ^ G15_MASK;
+    };
+
+    _this.getBCHTypeNumber = function(data) {
+      var d = data << 12;
+      while (getBCHDigit(d) - getBCHDigit(G18) >= 0) {
+        d ^= (G18 << (getBCHDigit(d) - getBCHDigit(G18) ) );
+      }
+      return (data << 12) | d;
+    };
+
+    _this.getPatternPosition = function(typeNumber) {
+      return PATTERN_POSITION_TABLE[typeNumber - 1];
+    };
+
+    _this.getMaskFunction = function(maskPattern) {
+
+      switch (maskPattern) {
+
+      case QRMaskPattern.PATTERN000 :
+        return function(i, j) { return (i + j) % 2 == 0; };
+      case QRMaskPattern.PATTERN001 :
+        return function(i, j) { return i % 2 == 0; };
+      case QRMaskPattern.PATTERN010 :
+        return function(i, j) { return j % 3 == 0; };
+      case QRMaskPattern.PATTERN011 :
+        return function(i, j) { return (i + j) % 3 == 0; };
+      case QRMaskPattern.PATTERN100 :
+        return function(i, j) { return (Math.floor(i / 2) + Math.floor(j / 3) ) % 2 == 0; };
+      case QRMaskPattern.PATTERN101 :
+        return function(i, j) { return (i * j) % 2 + (i * j) % 3 == 0; };
+      case QRMaskPattern.PATTERN110 :
+        return function(i, j) { return ( (i * j) % 2 + (i * j) % 3) % 2 == 0; };
+      case QRMaskPattern.PATTERN111 :
+        return function(i, j) { return ( (i * j) % 3 + (i + j) % 2) % 2 == 0; };
+
+      default :
+        throw 'bad maskPattern:' + maskPattern;
+      }
+    };
+
+    _this.getErrorCorrectPolynomial = function(errorCorrectLength) {
+      var a = qrPolynomial([1], 0);
+      for (var i = 0; i < errorCorrectLength; i += 1) {
+        a = a.multiply(qrPolynomial([1, QRMath.gexp(i)], 0) );
+      }
+      return a;
+    };
+
+    _this.getLengthInBits = function(mode, type) {
+
+      if (1 <= type && type < 10) {
+
+        // 1 - 9
+
+        switch(mode) {
+        case QRMode.MODE_NUMBER    : return 10;
+        case QRMode.MODE_ALPHA_NUM : return 9;
+        case QRMode.MODE_8BIT_BYTE : return 8;
+        case QRMode.MODE_KANJI     : return 8;
+        default :
+          throw 'mode:' + mode;
+        }
+
+      } else if (type < 27) {
+
+        // 10 - 26
+
+        switch(mode) {
+        case QRMode.MODE_NUMBER    : return 12;
+        case QRMode.MODE_ALPHA_NUM : return 11;
+        case QRMode.MODE_8BIT_BYTE : return 16;
+        case QRMode.MODE_KANJI     : return 10;
+        default :
+          throw 'mode:' + mode;
+        }
+
+      } else if (type < 41) {
+
+        // 27 - 40
+
+        switch(mode) {
+        case QRMode.MODE_NUMBER    : return 14;
+        case QRMode.MODE_ALPHA_NUM : return 13;
+        case QRMode.MODE_8BIT_BYTE : return 16;
+        case QRMode.MODE_KANJI     : return 12;
+        default :
+          throw 'mode:' + mode;
+        }
+
+      } else {
+        throw 'type:' + type;
+      }
+    };
+
+    _this.getLostPoint = function(qrcode) {
+
+      var moduleCount = qrcode.getModuleCount();
+
+      var lostPoint = 0;
+
+      // LEVEL1
+
+      for (var row = 0; row < moduleCount; row += 1) {
+        for (var col = 0; col < moduleCount; col += 1) {
+
+          var sameCount = 0;
+          var dark = qrcode.isDark(row, col);
+
+          for (var r = -1; r <= 1; r += 1) {
+
+            if (row + r < 0 || moduleCount <= row + r) {
+              continue;
+            }
+
+            for (var c = -1; c <= 1; c += 1) {
+
+              if (col + c < 0 || moduleCount <= col + c) {
+                continue;
+              }
+
+              if (r == 0 && c == 0) {
+                continue;
+              }
+
+              if (dark == qrcode.isDark(row + r, col + c) ) {
+                sameCount += 1;
+              }
+            }
+          }
+
+          if (sameCount > 5) {
+            lostPoint += (3 + sameCount - 5);
+          }
+        }
+      };
+
+      // LEVEL2
+
+      for (var row = 0; row < moduleCount - 1; row += 1) {
+        for (var col = 0; col < moduleCount - 1; col += 1) {
+          var count = 0;
+          if (qrcode.isDark(row, col) ) count += 1;
+          if (qrcode.isDark(row + 1, col) ) count += 1;
+          if (qrcode.isDark(row, col + 1) ) count += 1;
+          if (qrcode.isDark(row + 1, col + 1) ) count += 1;
+          if (count == 0 || count == 4) {
+            lostPoint += 3;
+          }
+        }
+      }
+
+      // LEVEL3
+
+      for (var row = 0; row < moduleCount; row += 1) {
+        for (var col = 0; col < moduleCount - 6; col += 1) {
+          if (qrcode.isDark(row, col)
+              && !qrcode.isDark(row, col + 1)
+              &&  qrcode.isDark(row, col + 2)
+              &&  qrcode.isDark(row, col + 3)
+              &&  qrcode.isDark(row, col + 4)
+              && !qrcode.isDark(row, col + 5)
+              &&  qrcode.isDark(row, col + 6) ) {
+            lostPoint += 40;
+          }
+        }
+      }
+
+      for (var col = 0; col < moduleCount; col += 1) {
+        for (var row = 0; row < moduleCount - 6; row += 1) {
+          if (qrcode.isDark(row, col)
+              && !qrcode.isDark(row + 1, col)
+              &&  qrcode.isDark(row + 2, col)
+              &&  qrcode.isDark(row + 3, col)
+              &&  qrcode.isDark(row + 4, col)
+              && !qrcode.isDark(row + 5, col)
+              &&  qrcode.isDark(row + 6, col) ) {
+            lostPoint += 40;
+          }
+        }
+      }
+
+      // LEVEL4
+
+      var darkCount = 0;
+
+      for (var col = 0; col < moduleCount; col += 1) {
+        for (var row = 0; row < moduleCount; row += 1) {
+          if (qrcode.isDark(row, col) ) {
+            darkCount += 1;
+          }
+        }
+      }
+
+      var ratio = Math.abs(100 * darkCount / moduleCount / moduleCount - 50) / 5;
+      lostPoint += ratio * 10;
+
+      return lostPoint;
+    };
+
+    return _this;
+  }();
+
+  //---------------------------------------------------------------------
+  // QRMath
+  //---------------------------------------------------------------------
+
+  var QRMath = function() {
+
+    var EXP_TABLE = new Array(256);
+    var LOG_TABLE = new Array(256);
+
+    // initialize tables
+    for (var i = 0; i < 8; i += 1) {
+      EXP_TABLE[i] = 1 << i;
+    }
+    for (var i = 8; i < 256; i += 1) {
+      EXP_TABLE[i] = EXP_TABLE[i - 4]
+        ^ EXP_TABLE[i - 5]
+        ^ EXP_TABLE[i - 6]
+        ^ EXP_TABLE[i - 8];
+    }
+    for (var i = 0; i < 255; i += 1) {
+      LOG_TABLE[EXP_TABLE[i] ] = i;
+    }
+
+    var _this = {};
+
+    _this.glog = function(n) {
+
+      if (n < 1) {
+        throw 'glog(' + n + ')';
+      }
+
+      return LOG_TABLE[n];
+    };
+
+    _this.gexp = function(n) {
+
+      while (n < 0) {
+        n += 255;
+      }
+
+      while (n >= 256) {
+        n -= 255;
+      }
+
+      return EXP_TABLE[n];
+    };
+
+    return _this;
+  }();
+
+  //---------------------------------------------------------------------
+  // qrPolynomial
+  //---------------------------------------------------------------------
+
+  function qrPolynomial(num, shift) {
+
+    if (typeof num.length == 'undefined') {
+      throw num.length + '/' + shift;
+    }
+
+    var _num = function() {
+      var offset = 0;
+      while (offset < num.length && num[offset] == 0) {
+        offset += 1;
+      }
+      var _num = new Array(num.length - offset + shift);
+      for (var i = 0; i < num.length - offset; i += 1) {
+        _num[i] = num[i + offset];
+      }
+      return _num;
+    }();
+
+    var _this = {};
+
+    _this.getAt = function(index) {
+      return _num[index];
+    };
+
+    _this.getLength = function() {
+      return _num.length;
+    };
+
+    _this.multiply = function(e) {
+
+      var num = new Array(_this.getLength() + e.getLength() - 1);
+
+      for (var i = 0; i < _this.getLength(); i += 1) {
+        for (var j = 0; j < e.getLength(); j += 1) {
+          num[i + j] ^= QRMath.gexp(QRMath.glog(_this.getAt(i) ) + QRMath.glog(e.getAt(j) ) );
+        }
+      }
+
+      return qrPolynomial(num, 0);
+    };
+
+    _this.mod = function(e) {
+
+      if (_this.getLength() - e.getLength() < 0) {
+        return _this;
+      }
+
+      var ratio = QRMath.glog(_this.getAt(0) ) - QRMath.glog(e.getAt(0) );
+
+      var num = new Array(_this.getLength() );
+      for (var i = 0; i < _this.getLength(); i += 1) {
+        num[i] = _this.getAt(i);
+      }
+
+      for (var i = 0; i < e.getLength(); i += 1) {
+        num[i] ^= QRMath.gexp(QRMath.glog(e.getAt(i) ) + ratio);
+      }
+
+      // recursive call
+      return qrPolynomial(num, 0).mod(e);
+    };
+
+    return _this;
+  };
+
+  //---------------------------------------------------------------------
+  // QRRSBlock
+  //---------------------------------------------------------------------
+
+  var QRRSBlock = function() {
+
+    var RS_BLOCK_TABLE = [
+
+      // L
+      // M
+      // Q
+      // H
+
+      // 1
+      [1, 26, 19],
+      [1, 26, 16],
+      [1, 26, 13],
+      [1, 26, 9],
+
+      // 2
+      [1, 44, 34],
+      [1, 44, 28],
+      [1, 44, 22],
+      [1, 44, 16],
+
+      // 3
+      [1, 70, 55],
+      [1, 70, 44],
+      [2, 35, 17],
+      [2, 35, 13],
+
+      // 4
+      [1, 100, 80],
+      [2, 50, 32],
+      [2, 50, 24],
+      [4, 25, 9],
+
+      // 5
+      [1, 134, 108],
+      [2, 67, 43],
+      [2, 33, 15, 2, 34, 16],
+      [2, 33, 11, 2, 34, 12],
+
+      // 6
+      [2, 86, 68],
+      [4, 43, 27],
+      [4, 43, 19],
+      [4, 43, 15],
+
+      // 7
+      [2, 98, 78],
+      [4, 49, 31],
+      [2, 32, 14, 4, 33, 15],
+      [4, 39, 13, 1, 40, 14],
+
+      // 8
+      [2, 121, 97],
+      [2, 60, 38, 2, 61, 39],
+      [4, 40, 18, 2, 41, 19],
+      [4, 40, 14, 2, 41, 15],
+
+      // 9
+      [2, 146, 116],
+      [3, 58, 36, 2, 59, 37],
+      [4, 36, 16, 4, 37, 17],
+      [4, 36, 12, 4, 37, 13],
+
+      // 10
+      [2, 86, 68, 2, 87, 69],
+      [4, 69, 43, 1, 70, 44],
+      [6, 43, 19, 2, 44, 20],
+      [6, 43, 15, 2, 44, 16],
+
+      // 11
+      [4, 101, 81],
+      [1, 80, 50, 4, 81, 51],
+      [4, 50, 22, 4, 51, 23],
+      [3, 36, 12, 8, 37, 13],
+
+      // 12
+      [2, 116, 92, 2, 117, 93],
+      [6, 58, 36, 2, 59, 37],
+      [4, 46, 20, 6, 47, 21],
+      [7, 42, 14, 4, 43, 15],
+
+      // 13
+      [4, 133, 107],
+      [8, 59, 37, 1, 60, 38],
+      [8, 44, 20, 4, 45, 21],
+      [12, 33, 11, 4, 34, 12],
+
+      // 14
+      [3, 145, 115, 1, 146, 116],
+      [4, 64, 40, 5, 65, 41],
+      [11, 36, 16, 5, 37, 17],
+      [11, 36, 12, 5, 37, 13],
+
+      // 15
+      [5, 109, 87, 1, 110, 88],
+      [5, 65, 41, 5, 66, 42],
+      [5, 54, 24, 7, 55, 25],
+      [11, 36, 12, 7, 37, 13],
+
+      // 16
+      [5, 122, 98, 1, 123, 99],
+      [7, 73, 45, 3, 74, 46],
+      [15, 43, 19, 2, 44, 20],
+      [3, 45, 15, 13, 46, 16],
+
+      // 17
+      [1, 135, 107, 5, 136, 108],
+      [10, 74, 46, 1, 75, 47],
+      [1, 50, 22, 15, 51, 23],
+      [2, 42, 14, 17, 43, 15],
+
+      // 18
+      [5, 150, 120, 1, 151, 121],
+      [9, 69, 43, 4, 70, 44],
+      [17, 50, 22, 1, 51, 23],
+      [2, 42, 14, 19, 43, 15],
+
+      // 19
+      [3, 141, 113, 4, 142, 114],
+      [3, 70, 44, 11, 71, 45],
+      [17, 47, 21, 4, 48, 22],
+      [9, 39, 13, 16, 40, 14],
+
+      // 20
+      [3, 135, 107, 5, 136, 108],
+      [3, 67, 41, 13, 68, 42],
+      [15, 54, 24, 5, 55, 25],
+      [15, 43, 15, 10, 44, 16],
+
+      // 21
+      [4, 144, 116, 4, 145, 117],
+      [17, 68, 42],
+      [17, 50, 22, 6, 51, 23],
+      [19, 46, 16, 6, 47, 17],
+
+      // 22
+      [2, 139, 111, 7, 140, 112],
+      [17, 74, 46],
+      [7, 54, 24, 16, 55, 25],
+      [34, 37, 13],
+
+      // 23
+      [4, 151, 121, 5, 152, 122],
+      [4, 75, 47, 14, 76, 48],
+      [11, 54, 24, 14, 55, 25],
+      [16, 45, 15, 14, 46, 16],
+
+      // 24
+      [6, 147, 117, 4, 148, 118],
+      [6, 73, 45, 14, 74, 46],
+      [11, 54, 24, 16, 55, 25],
+      [30, 46, 16, 2, 47, 17],
+
+      // 25
+      [8, 132, 106, 4, 133, 107],
+      [8, 75, 47, 13, 76, 48],
+      [7, 54, 24, 22, 55, 25],
+      [22, 45, 15, 13, 46, 16],
+
+      // 26
+      [10, 142, 114, 2, 143, 115],
+      [19, 74, 46, 4, 75, 47],
+      [28, 50, 22, 6, 51, 23],
+      [33, 46, 16, 4, 47, 17],
+
+      // 27
+      [8, 152, 122, 4, 153, 123],
+      [22, 73, 45, 3, 74, 46],
+      [8, 53, 23, 26, 54, 24],
+      [12, 45, 15, 28, 46, 16],
+
+      // 28
+      [3, 147, 117, 10, 148, 118],
+      [3, 73, 45, 23, 74, 46],
+      [4, 54, 24, 31, 55, 25],
+      [11, 45, 15, 31, 46, 16],
+
+      // 29
+      [7, 146, 116, 7, 147, 117],
+      [21, 73, 45, 7, 74, 46],
+      [1, 53, 23, 37, 54, 24],
+      [19, 45, 15, 26, 46, 16],
+
+      // 30
+      [5, 145, 115, 10, 146, 116],
+      [19, 75, 47, 10, 76, 48],
+      [15, 54, 24, 25, 55, 25],
+      [23, 45, 15, 25, 46, 16],
+
+      // 31
+      [13, 145, 115, 3, 146, 116],
+      [2, 74, 46, 29, 75, 47],
+      [42, 54, 24, 1, 55, 25],
+      [23, 45, 15, 28, 46, 16],
+
+      // 32
+      [17, 145, 115],
+      [10, 74, 46, 23, 75, 47],
+      [10, 54, 24, 35, 55, 25],
+      [19, 45, 15, 35, 46, 16],
+
+      // 33
+      [17, 145, 115, 1, 146, 116],
+      [14, 74, 46, 21, 75, 47],
+      [29, 54, 24, 19, 55, 25],
+      [11, 45, 15, 46, 46, 16],
+
+      // 34
+      [13, 145, 115, 6, 146, 116],
+      [14, 74, 46, 23, 75, 47],
+      [44, 54, 24, 7, 55, 25],
+      [59, 46, 16, 1, 47, 17],
+
+      // 35
+      [12, 151, 121, 7, 152, 122],
+      [12, 75, 47, 26, 76, 48],
+      [39, 54, 24, 14, 55, 25],
+      [22, 45, 15, 41, 46, 16],
+
+      // 36
+      [6, 151, 121, 14, 152, 122],
+      [6, 75, 47, 34, 76, 48],
+      [46, 54, 24, 10, 55, 25],
+      [2, 45, 15, 64, 46, 16],
+
+      // 37
+      [17, 152, 122, 4, 153, 123],
+      [29, 74, 46, 14, 75, 47],
+      [49, 54, 24, 10, 55, 25],
+      [24, 45, 15, 46, 46, 16],
+
+      // 38
+      [4, 152, 122, 18, 153, 123],
+      [13, 74, 46, 32, 75, 47],
+      [48, 54, 24, 14, 55, 25],
+      [42, 45, 15, 32, 46, 16],
+
+      // 39
+      [20, 147, 117, 4, 148, 118],
+      [40, 75, 47, 7, 76, 48],
+      [43, 54, 24, 22, 55, 25],
+      [10, 45, 15, 67, 46, 16],
+
+      // 40
+      [19, 148, 118, 6, 149, 119],
+      [18, 75, 47, 31, 76, 48],
+      [34, 54, 24, 34, 55, 25],
+      [20, 45, 15, 61, 46, 16]
+    ];
+
+    var qrRSBlock = function(totalCount, dataCount) {
+      var _this = {};
+      _this.totalCount = totalCount;
+      _this.dataCount = dataCount;
+      return _this;
+    };
+
+    var _this = {};
+
+    var getRsBlockTable = function(typeNumber, errorCorrectionLevel) {
+
+      switch(errorCorrectionLevel) {
+      case QRErrorCorrectionLevel.L :
+        return RS_BLOCK_TABLE[(typeNumber - 1) * 4 + 0];
+      case QRErrorCorrectionLevel.M :
+        return RS_BLOCK_TABLE[(typeNumber - 1) * 4 + 1];
+      case QRErrorCorrectionLevel.Q :
+        return RS_BLOCK_TABLE[(typeNumber - 1) * 4 + 2];
+      case QRErrorCorrectionLevel.H :
+        return RS_BLOCK_TABLE[(typeNumber - 1) * 4 + 3];
+      default :
+        return undefined;
+      }
+    };
+
+    _this.getRSBlocks = function(typeNumber, errorCorrectionLevel) {
+
+      var rsBlock = getRsBlockTable(typeNumber, errorCorrectionLevel);
+
+      if (typeof rsBlock == 'undefined') {
+        throw 'bad rs block @ typeNumber:' + typeNumber +
+            '/errorCorrectionLevel:' + errorCorrectionLevel;
+      }
+
+      var length = rsBlock.length / 3;
+
+      var list = [];
+
+      for (var i = 0; i < length; i += 1) {
+
+        var count = rsBlock[i * 3 + 0];
+        var totalCount = rsBlock[i * 3 + 1];
+        var dataCount = rsBlock[i * 3 + 2];
+
+        for (var j = 0; j < count; j += 1) {
+          list.push(qrRSBlock(totalCount, dataCount) );
+        }
+      }
+
+      return list;
+    };
+
+    return _this;
+  }();
+
+  //---------------------------------------------------------------------
+  // qrBitBuffer
+  //---------------------------------------------------------------------
+
+  var qrBitBuffer = function() {
+
+    var _buffer = [];
+    var _length = 0;
+
+    var _this = {};
+
+    _this.getBuffer = function() {
+      return _buffer;
+    };
+
+    _this.getAt = function(index) {
+      var bufIndex = Math.floor(index / 8);
+      return ( (_buffer[bufIndex] >>> (7 - index % 8) ) & 1) == 1;
+    };
+
+    _this.put = function(num, length) {
+      for (var i = 0; i < length; i += 1) {
+        _this.putBit( ( (num >>> (length - i - 1) ) & 1) == 1);
+      }
+    };
+
+    _this.getLengthInBits = function() {
+      return _length;
+    };
+
+    _this.putBit = function(bit) {
+
+      var bufIndex = Math.floor(_length / 8);
+      if (_buffer.length <= bufIndex) {
+        _buffer.push(0);
+      }
+
+      if (bit) {
+        _buffer[bufIndex] |= (0x80 >>> (_length % 8) );
+      }
+
+      _length += 1;
+    };
+
+    return _this;
+  };
+
+  //---------------------------------------------------------------------
+  // qrNumber
+  //---------------------------------------------------------------------
+
+  var qrNumber = function(data) {
+
+    var _mode = QRMode.MODE_NUMBER;
+    var _data = data;
+
+    var _this = {};
+
+    _this.getMode = function() {
+      return _mode;
+    };
+
+    _this.getLength = function(buffer) {
+      return _data.length;
+    };
+
+    _this.write = function(buffer) {
+
+      var data = _data;
+
+      var i = 0;
+
+      while (i + 2 < data.length) {
+        buffer.put(strToNum(data.substring(i, i + 3) ), 10);
+        i += 3;
+      }
+
+      if (i < data.length) {
+        if (data.length - i == 1) {
+          buffer.put(strToNum(data.substring(i, i + 1) ), 4);
+        } else if (data.length - i == 2) {
+          buffer.put(strToNum(data.substring(i, i + 2) ), 7);
+        }
+      }
+    };
+
+    var strToNum = function(s) {
+      var num = 0;
+      for (var i = 0; i < s.length; i += 1) {
+        num = num * 10 + chatToNum(s.charAt(i) );
+      }
+      return num;
+    };
+
+    var chatToNum = function(c) {
+      if ('0' <= c && c <= '9') {
+        return c.charCodeAt(0) - '0'.charCodeAt(0);
+      }
+      throw 'illegal char :' + c;
+    };
+
+    return _this;
+  };
+
+  //---------------------------------------------------------------------
+  // qrAlphaNum
+  //---------------------------------------------------------------------
+
+  var qrAlphaNum = function(data) {
+
+    var _mode = QRMode.MODE_ALPHA_NUM;
+    var _data = data;
+
+    var _this = {};
+
+    _this.getMode = function() {
+      return _mode;
+    };
+
+    _this.getLength = function(buffer) {
+      return _data.length;
+    };
+
+    _this.write = function(buffer) {
+
+      var s = _data;
+
+      var i = 0;
+
+      while (i + 1 < s.length) {
+        buffer.put(
+          getCode(s.charAt(i) ) * 45 +
+          getCode(s.charAt(i + 1) ), 11);
+        i += 2;
+      }
+
+      if (i < s.length) {
+        buffer.put(getCode(s.charAt(i) ), 6);
+      }
+    };
+
+    var getCode = function(c) {
+
+      if ('0' <= c && c <= '9') {
+        return c.charCodeAt(0) - '0'.charCodeAt(0);
+      } else if ('A' <= c && c <= 'Z') {
+        return c.charCodeAt(0) - 'A'.charCodeAt(0) + 10;
+      } else {
+        switch (c) {
+        case ' ' : return 36;
+        case '$' : return 37;
+        case '%' : return 38;
+        case '*' : return 39;
+        case '+' : return 40;
+        case '-' : return 41;
+        case '.' : return 42;
+        case '/' : return 43;
+        case ':' : return 44;
+        default :
+          throw 'illegal char :' + c;
+        }
+      }
+    };
+
+    return _this;
+  };
+
+  //---------------------------------------------------------------------
+  // qr8BitByte
+  //---------------------------------------------------------------------
+
+  var qr8BitByte = function(data) {
+
+    var _mode = QRMode.MODE_8BIT_BYTE;
+    var _data = data;
+    var _bytes = qrcode.stringToBytes(data);
+
+    var _this = {};
+
+    _this.getMode = function() {
+      return _mode;
+    };
+
+    _this.getLength = function(buffer) {
+      return _bytes.length;
+    };
+
+    _this.write = function(buffer) {
+      for (var i = 0; i < _bytes.length; i += 1) {
+        buffer.put(_bytes[i], 8);
+      }
+    };
+
+    return _this;
+  };
+
+  //---------------------------------------------------------------------
+  // qrKanji
+  //---------------------------------------------------------------------
+
+  var qrKanji = function(data) {
+
+    var _mode = QRMode.MODE_KANJI;
+    var _data = data;
+
+    var stringToBytes = qrcode.stringToBytesFuncs['SJIS'];
+    if (!stringToBytes) {
+      throw 'sjis not supported.';
+    }
+    !function(c, code) {
+      // self test for sjis support.
+      var test = stringToBytes(c);
+      if (test.length != 2 || ( (test[0] << 8) | test[1]) != code) {
+        throw 'sjis not supported.';
+      }
+    }('\u53cb', 0x9746);
+
+    var _bytes = stringToBytes(data);
+
+    var _this = {};
+
+    _this.getMode = function() {
+      return _mode;
+    };
+
+    _this.getLength = function(buffer) {
+      return ~~(_bytes.length / 2);
+    };
+
+    _this.write = function(buffer) {
+
+      var data = _bytes;
+
+      var i = 0;
+
+      while (i + 1 < data.length) {
+
+        var c = ( (0xff & data[i]) << 8) | (0xff & data[i + 1]);
+
+        if (0x8140 <= c && c <= 0x9FFC) {
+          c -= 0x8140;
+        } else if (0xE040 <= c && c <= 0xEBBF) {
+          c -= 0xC140;
+        } else {
+          throw 'illegal char at ' + (i + 1) + '/' + c;
+        }
+
+        c = ( (c >>> 8) & 0xff) * 0xC0 + (c & 0xff);
+
+        buffer.put(c, 13);
+
+        i += 2;
+      }
+
+      if (i < data.length) {
+        throw 'illegal char at ' + (i + 1);
+      }
+    };
+
+    return _this;
+  };
+
+  //=====================================================================
+  // GIF Support etc.
+  //
+
+  //---------------------------------------------------------------------
+  // byteArrayOutputStream
+  //---------------------------------------------------------------------
+
+  var byteArrayOutputStream = function() {
+
+    var _bytes = [];
+
+    var _this = {};
+
+    _this.writeByte = function(b) {
+      _bytes.push(b & 0xff);
+    };
+
+    _this.writeShort = function(i) {
+      _this.writeByte(i);
+      _this.writeByte(i >>> 8);
+    };
+
+    _this.writeBytes = function(b, off, len) {
+      off = off || 0;
+      len = len || b.length;
+      for (var i = 0; i < len; i += 1) {
+        _this.writeByte(b[i + off]);
+      }
+    };
+
+    _this.writeString = function(s) {
+      for (var i = 0; i < s.length; i += 1) {
+        _this.writeByte(s.charCodeAt(i) );
+      }
+    };
+
+    _this.toByteArray = function() {
+      return _bytes;
+    };
+
+    _this.toString = function() {
+      var s = '';
+      s += '[';
+      for (var i = 0; i < _bytes.length; i += 1) {
+        if (i > 0) {
+          s += ',';
+        }
+        s += _bytes[i];
+      }
+      s += ']';
+      return s;
+    };
+
+    return _this;
+  };
+
+  //---------------------------------------------------------------------
+  // base64EncodeOutputStream
+  //---------------------------------------------------------------------
+
+  var base64EncodeOutputStream = function() {
+
+    var _buffer = 0;
+    var _buflen = 0;
+    var _length = 0;
+    var _base64 = '';
+
+    var _this = {};
+
+    var writeEncoded = function(b) {
+      _base64 += String.fromCharCode(encode(b & 0x3f) );
+    };
+
+    var encode = function(n) {
+      if (n < 0) {
+        // error.
+      } else if (n < 26) {
+        return 0x41 + n;
+      } else if (n < 52) {
+        return 0x61 + (n - 26);
+      } else if (n < 62) {
+        return 0x30 + (n - 52);
+      } else if (n == 62) {
+        return 0x2b;
+      } else if (n == 63) {
+        return 0x2f;
+      }
+      throw 'n:' + n;
+    };
+
+    _this.writeByte = function(n) {
+
+      _buffer = (_buffer << 8) | (n & 0xff);
+      _buflen += 8;
+      _length += 1;
+
+      while (_buflen >= 6) {
+        writeEncoded(_buffer >>> (_buflen - 6) );
+        _buflen -= 6;
+      }
+    };
+
+    _this.flush = function() {
+
+      if (_buflen > 0) {
+        writeEncoded(_buffer << (6 - _buflen) );
+        _buffer = 0;
+        _buflen = 0;
+      }
+
+      if (_length % 3 != 0) {
+        // padding
+        var padlen = 3 - _length % 3;
+        for (var i = 0; i < padlen; i += 1) {
+          _base64 += '=';
+        }
+      }
+    };
+
+    _this.toString = function() {
+      return _base64;
+    };
+
+    return _this;
+  };
+
+  //---------------------------------------------------------------------
+  // base64DecodeInputStream
+  //---------------------------------------------------------------------
+
+  var base64DecodeInputStream = function(str) {
+
+    var _str = str;
+    var _pos = 0;
+    var _buffer = 0;
+    var _buflen = 0;
+
+    var _this = {};
+
+    _this.read = function() {
+
+      while (_buflen < 8) {
+
+        if (_pos >= _str.length) {
+          if (_buflen == 0) {
+            return -1;
+          }
+          throw 'unexpected end of file./' + _buflen;
+        }
+
+        var c = _str.charAt(_pos);
+        _pos += 1;
+
+        if (c == '=') {
+          _buflen = 0;
+          return -1;
+        } else if (c.match(/^\s$/) ) {
+          // ignore if whitespace.
+          continue;
+        }
+
+        _buffer = (_buffer << 6) | decode(c.charCodeAt(0) );
+        _buflen += 6;
+      }
+
+      var n = (_buffer >>> (_buflen - 8) ) & 0xff;
+      _buflen -= 8;
+      return n;
+    };
+
+    var decode = function(c) {
+      if (0x41 <= c && c <= 0x5a) {
+        return c - 0x41;
+      } else if (0x61 <= c && c <= 0x7a) {
+        return c - 0x61 + 26;
+      } else if (0x30 <= c && c <= 0x39) {
+        return c - 0x30 + 52;
+      } else if (c == 0x2b) {
+        return 62;
+      } else if (c == 0x2f) {
+        return 63;
+      } else {
+        throw 'c:' + c;
+      }
+    };
+
+    return _this;
+  };
+
+  //---------------------------------------------------------------------
+  // gifImage (B/W)
+  //---------------------------------------------------------------------
+
+  var gifImage = function(width, height) {
+
+    var _width = width;
+    var _height = height;
+    var _data = new Array(width * height);
+
+    var _this = {};
+
+    _this.setPixel = function(x, y, pixel) {
+      _data[y * _width + x] = pixel;
+    };
+
+    _this.write = function(out) {
+
+      //---------------------------------
+      // GIF Signature
+
+      out.writeString('GIF87a');
+
+      //---------------------------------
+      // Screen Descriptor
+
+      out.writeShort(_width);
+      out.writeShort(_height);
+
+      out.writeByte(0x80); // 2bit
+      out.writeByte(0);
+      out.writeByte(0);
+
+      //---------------------------------
+      // Global Color Map
+
+      // black
+      out.writeByte(0x00);
+      out.writeByte(0x00);
+      out.writeByte(0x00);
+
+      // white
+      out.writeByte(0xff);
+      out.writeByte(0xff);
+      out.writeByte(0xff);
+
+      //---------------------------------
+      // Image Descriptor
+
+      out.writeString(',');
+      out.writeShort(0);
+      out.writeShort(0);
+      out.writeShort(_width);
+      out.writeShort(_height);
+      out.writeByte(0);
+
+      //---------------------------------
+      // Local Color Map
+
+      //---------------------------------
+      // Raster Data
+
+      var lzwMinCodeSize = 2;
+      var raster = getLZWRaster(lzwMinCodeSize);
+
+      out.writeByte(lzwMinCodeSize);
+
+      var offset = 0;
+
+      while (raster.length - offset > 255) {
+        out.writeByte(255);
+        out.writeBytes(raster, offset, 255);
+        offset += 255;
+      }
+
+      out.writeByte(raster.length - offset);
+      out.writeBytes(raster, offset, raster.length - offset);
+      out.writeByte(0x00);
+
+      //---------------------------------
+      // GIF Terminator
+      out.writeString(';');
+    };
+
+    var bitOutputStream = function(out) {
+
+      var _out = out;
+      var _bitLength = 0;
+      var _bitBuffer = 0;
+
+      var _this = {};
+
+      _this.write = function(data, length) {
+
+        if ( (data >>> length) != 0) {
+          throw 'length over';
+        }
+
+        while (_bitLength + length >= 8) {
+          _out.writeByte(0xff & ( (data << _bitLength) | _bitBuffer) );
+          length -= (8 - _bitLength);
+          data >>>= (8 - _bitLength);
+          _bitBuffer = 0;
+          _bitLength = 0;
+        }
+
+        _bitBuffer = (data << _bitLength) | _bitBuffer;
+        _bitLength = _bitLength + length;
+      };
+
+      _this.flush = function() {
+        if (_bitLength > 0) {
+          _out.writeByte(_bitBuffer);
+        }
+      };
+
+      return _this;
+    };
+
+    var getLZWRaster = function(lzwMinCodeSize) {
+
+      var clearCode = 1 << lzwMinCodeSize;
+      var endCode = (1 << lzwMinCodeSize) + 1;
+      var bitLength = lzwMinCodeSize + 1;
+
+      // Setup LZWTable
+      var table = lzwTable();
+
+      for (var i = 0; i < clearCode; i += 1) {
+        table.add(String.fromCharCode(i) );
+      }
+      table.add(String.fromCharCode(clearCode) );
+      table.add(String.fromCharCode(endCode) );
+
+      var byteOut = byteArrayOutputStream();
+      var bitOut = bitOutputStream(byteOut);
+
+      // clear code
+      bitOut.write(clearCode, bitLength);
+
+      var dataIndex = 0;
+
+      var s = String.fromCharCode(_data[dataIndex]);
+      dataIndex += 1;
+
+      while (dataIndex < _data.length) {
+
+        var c = String.fromCharCode(_data[dataIndex]);
+        dataIndex += 1;
+
+        if (table.contains(s + c) ) {
+
+          s = s + c;
+
+        } else {
+
+          bitOut.write(table.indexOf(s), bitLength);
+
+          if (table.size() < 0xfff) {
+
+            if (table.size() == (1 << bitLength) ) {
+              bitLength += 1;
+            }
+
+            table.add(s + c);
+          }
+
+          s = c;
+        }
+      }
+
+      bitOut.write(table.indexOf(s), bitLength);
+
+      // end code
+      bitOut.write(endCode, bitLength);
+
+      bitOut.flush();
+
+      return byteOut.toByteArray();
+    };
+
+    var lzwTable = function() {
+
+      var _map = {};
+      var _size = 0;
+
+      var _this = {};
+
+      _this.add = function(key) {
+        if (_this.contains(key) ) {
+          throw 'dup key:' + key;
+        }
+        _map[key] = _size;
+        _size += 1;
+      };
+
+      _this.size = function() {
+        return _size;
+      };
+
+      _this.indexOf = function(key) {
+        return _map[key];
+      };
+
+      _this.contains = function(key) {
+        return typeof _map[key] != 'undefined';
+      };
+
+      return _this;
+    };
+
+    return _this;
+  };
+
+  var createDataURL = function(width, height, getPixel) {
+    var gif = gifImage(width, height);
+    for (var y = 0; y < height; y += 1) {
+      for (var x = 0; x < width; x += 1) {
+        gif.setPixel(x, y, getPixel(x, y) );
+      }
+    }
+
+    var b = byteArrayOutputStream();
+    gif.write(b);
+
+    var base64 = base64EncodeOutputStream();
+    var bytes = b.toByteArray();
+    for (var i = 0; i < bytes.length; i += 1) {
+      base64.writeByte(bytes[i]);
+    }
+    base64.flush();
+
+    return 'data:image/gif;base64,' + base64;
+  };
+
+  //---------------------------------------------------------------------
+  // returns qrcode function.
+
+  return qrcode;
+}();
+
+// multibyte support
+!function() {
+
+  qrcode.stringToBytesFuncs['UTF-8'] = function(s) {
+    // http://stackoverflow.com/questions/18729405/how-to-convert-utf8-string-to-byte-array
+    function toUTF8Array(str) {
+      var utf8 = [];
+      for (var i=0; i < str.length; i++) {
+        var charcode = str.charCodeAt(i);
+        if (charcode < 0x80) utf8.push(charcode);
+        else if (charcode < 0x800) {
+          utf8.push(0xc0 | (charcode >> 6),
+              0x80 | (charcode & 0x3f));
+        }
+        else if (charcode < 0xd800 || charcode >= 0xe000) {
+          utf8.push(0xe0 | (charcode >> 12),
+              0x80 | ((charcode>>6) & 0x3f),
+              0x80 | (charcode & 0x3f));
+        }
+        // surrogate pair
+        else {
+          i++;
+          // UTF-16 encodes 0x10000-0x10FFFF by
+          // subtracting 0x10000 and splitting the
+          // 20 bits of 0x0-0xFFFFF into two halves
+          charcode = 0x10000 + (((charcode & 0x3ff)<<10)
+            | (str.charCodeAt(i) & 0x3ff));
+          utf8.push(0xf0 | (charcode >>18),
+              0x80 | ((charcode>>12) & 0x3f),
+              0x80 | ((charcode>>6) & 0x3f),
+              0x80 | (charcode & 0x3f));
+        }
+      }
+      return utf8;
+    }
+    return toUTF8Array(s);
+  };
+
+}();
+
+(function (factory) {
+  if (typeof define === 'function' && define.amd) {
+      define([], factory);
+  } else if (typeof exports === 'object') {
+      module.exports = factory();
+  }
+}(function () {
+    return qrcode;
+}));
+</script>
+<script>
+{
+const HOME='https://eternity.alasemai.com/process-writing-coach/',$=i=>document.getElementById(i),esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+// ---------- drawings ----------
+const K='#4a2c17',W='#fffaf0',R='#c9302a',G='#5b9a3c',Y='#ffdf85',J='#e89a1c',M='#a9b2b8',D='#6d777e';
+const drop=(x,y,c=J)=>`<path d="M${x} ${y}q7 10 0 14q-7-4 0-14" fill="${c}"/>`,
+apple=(x,y,s=1)=>`<g transform="translate(${x} ${y}) scale(${s})"><path d="M0-8C-8-15-20-10-19 3c1 12 10 20 19 15c9 5 18-3 19-15C20-10 8-15 0-8" fill="${R}"/><path d="M-12-3q1-6 6-6" stroke="#ff9a8a" stroke-width="3" fill="none" stroke-linecap="round"/><path d="M0-8q0-7 4-11" stroke="${K}" stroke-width="3" fill="none"/><path d="M3-13q7-9 15-5q-6 8-15 5" fill="${G}"/></g>`,
+cube=(x,y,s=1)=>`<g transform="translate(${x} ${y}) scale(${s})"><path d="M0-10 10-5 0 0-10-5" fill="#fff"/><path d="M-10-5 0 0V11L-10 6" fill="#dfe8ee"/><path d="M10-5 0 0V11L10 6" fill="#b9c9d4"/></g>`,
+gear=(x,y,r,c)=>`<circle cx="${x}" cy="${y}" r="${r}" fill="none" stroke="${c}" stroke-width="7" stroke-dasharray="5 4.4"/><circle cx="${x}" cy="${y}" r="${r}" fill="${c}"/><circle cx="${x}" cy="${y}" r="${r/3}" fill="${W}"/>`;
+const I={
+cane:[22,34,46,58].map((x,i)=>`<path d="M${x} 70 ${x+(i-1.5)*3} 20" stroke="${G}" stroke-width="6"/><path d="M${x+(i-1.5)*3} 22q-14-10-15 4M${x+(i-1.5)*3} 20q12-13 17 2" stroke="#3f7a2a" stroke-width="3.5" fill="none"/><path d="M${x-3} 55h6M${x-3} 40h6" stroke="#cfe3a0" stroke-width="2"/>`).join(''),
+crush:gear(30,30,15,D)+gear(54,36,11,M)+`<path d="M8 14 26 24" stroke="${G}" stroke-width="6"/>`+drop(36,52)+drop(48,54)+`<path d="M22 70h40" stroke="${K}" stroke-width="5" stroke-linecap="round"/>`,
+funnel:`<path d="M12 16H68L48 42V56H32V42Z" fill="${M}"/><path d="M17 20H63L57 28H23Z" fill="${J}"/><path d="M48 42 68 16H58L42 42V56h6" fill="${D}"/>`+drop(40,58),
+plane:`<path d="M8 44 70 26q6 0 4 5L20 50Z" fill="${W}"/><path d="M36 38 22 14h8L52 32M40 44 44 68h7L54 39" fill="${M}"/><path d="M12 43 4 30h7l10 10" fill="${R}"/>`,
+purify:`<rect x="20" y="12" width="40" height="24" rx="4" fill="${M}"/><rect x="25" y="17" width="30" height="14" fill="${Y}"/><path d="M24 40H56L46 54H34Z" fill="${D}"/><path d="M28 40v6M36 40v10M44 40v10M52 40v6" stroke="${W}" stroke-width="2"/>`+drop(40,57,'#f6d27a'),
+crystal:`<path d="M12 44H68Q66 70 40 70T12 44" fill="${J}"/><ellipse cx="40" cy="44" rx="28" ry="7" fill="${Y}"/>`+cube(30,32)+cube(50,34,1.1)+cube(41,19,.9),
+fan:`<circle cx="48" cy="30" r="22" fill="${D}"/><circle cx="48" cy="30" r="18" fill="${W}"/>`+[0,90,180,270].map(a=>`<path d="M48 30q-9-6-3-15q10 1 3 15" fill="${R}" transform="rotate(${a} 48 30)"/>`).join('')+`<circle cx="48" cy="30" r="3" fill="${K}"/>`+cube(18,58)+cube(38,61,.9)+cube(58,63,.8),
+bag:`<path d="M20 16H60L64 68H16Z" fill="${W}"/><path d="M52 16H60L64 68H54Z" fill="#e5d6b8"/><path d="M18 12h44v9H18Z" fill="${R}"/><text x="38" y="48" text-anchor="middle" font-size="13" font-weight="700" fill="${K}" font-family="sans-serif">SUGAR</text>`,
+truck:`<rect x="4" y="22" width="44" height="34" rx="3" fill="${W}"/><path d="M50 32H64L75 44V56H50Z" fill="${R}"/><path d="M55 36h8l6 8H55Z" fill="#cfe6ee"/><path d="M4 56H75" stroke="${K}" stroke-width="4"/><circle cx="19" cy="59" r="8" fill="${K}"/><circle cx="61" cy="59" r="8" fill="${K}"/><circle cx="19" cy="59" r="3" fill="${M}"/><circle cx="61" cy="59" r="3" fill="${M}"/>`,
+apple:apple(40,44,1.5),
+wash:`<path d="M8 36H72L66 70H14Z" fill="${M}"/>`+apple(26,34,.6)+apple(44,30,.65)+apple(59,35,.55)+`<path d="M10 40q8-6 15 0t15 0t15 0t15 0L65 66H15Z" fill="#8fcbe0"/><path d="M30 4v9" stroke="${D}" stroke-width="6"/>`+drop(54,4,'#8fcbe0'),
+grind:`<path d="M14 10H66L52 32H28Z" fill="${M}"/>`+apple(33,11,.4)+apple(48,11,.4)+`<rect x="24" y="32" width="32" height="18" fill="${D}"/><path d="M27 50 18 72M53 50 62 72" stroke="${D}" stroke-width="5"/><path d="M34 50h12l5 20H29Z" fill="${J}"/>`,
+press:`<path d="M12 10H68V18H12ZM14 18h7v54h-7ZM59 18h7v54h-7Z" fill="${K}"/><path d="M36 10h8v18h-8Z" fill="${M}"/><path d="M25 28h30v7H25Z" fill="${D}"/><path d="M25 36h30v14H25Z" fill="${J}"/><path d="M21 50h38v5H21Z" fill="${K}"/>`+drop(40,57),
+strain:`<path d="M12 28H62Q60 54 37 54T12 28" fill="${M}"/><ellipse cx="37" cy="28" rx="25" ry="7" fill="${J}"/><path d="M61 28 77 20" stroke="${K}" stroke-width="6" stroke-linecap="round"/>`+[24,31,38,45,51].map(x=>`<circle cx="${x}" cy="42" r="1.8" fill="${K}"/>`).join('')+drop(32,57)+drop(43,57),
+heat:`<path d="M18 14H62V44H18Z" fill="${M}"/><path d="M22 20H58V40H22Z" fill="${J}"/><path d="M12 22h6M62 22h6" stroke="${K}" stroke-width="5"/><path d="M40 46Q58 60 50 71H30Q22 60 32 54q3 4 4 5q4-5 4-13" fill="${R}"/><path d="M40 58q9 7 5 13H35q-3-7 5-13" fill="${Y}"/>`,
+bottle:`<path d="M31 14H49V26Q60 30 60 42V68Q60 74 54 74H26Q20 74 20 68V42Q20 30 31 26Z" fill="#dff0ee"/><path d="M23 42H57V68Q57 71 54 71H26Q23 71 23 68Z" fill="${J}"/><rect x="29" y="7" width="22" height="9" rx="2" fill="${R}"/><rect x="27" y="49" width="26" height="14" fill="${W}"/>`+apple(40,57,.28)};
+const svg=k=>`<svg viewBox="0 0 80 80" aria-hidden="true">${I[k]}</svg>`;
+// ---------- feedback engine ----------
+// verb: [base, -s form, -ing form, past participle]
+const V={};`harvest harvests harvesting harvested|crush crushes crushing crushed|collect collects collecting collected|extract extracts extracting extracted|squeeze squeezes squeezing squeezed|filter filters filtering filtered|purify purifies purifying purified|refine refines refining refined|melt melts melting melted|dry dries drying dried|package packages packaging packaged|pack packs packing packed|put puts putting put|place places placing placed|deliver delivers delivering delivered|transport transports transporting transported|send sends sending sent|ship ships shipping shipped|distribute distributes distributing distributed|take takes taking taken|pick picks picking picked|gather gathers gathering gathered|wash washes washing washed|clean cleans cleaning cleaned|sort sorts sorting sorted|grind grinds grinding ground|press presses pressing pressed|strain strains straining strained|heat heats heating heated|warm warms warming warmed|bottle bottles bottling bottled|pour pours pouring poured|fill fills filling filled|seal seals sealing sealed|cap caps capping capped|close closes closing closed|form forms forming formed|produce produces producing produced|make makes making made|manufacture manufactures manufacturing manufactured`.split('|').forEach(l=>{const f=l.split(' ');V[f[0]]=f});
+const KEY=('sugar sugarcane tropical regions farmers juice crusher crushers partially partly completely fully filtration raw germany german company airplane aeroplane plane shipment purification syrup crystal crystals crystallise crystallize crystallised crystallized crystallisation crystallization crystallising crystallizing packet packets packaging delivery supermarket supermarkets restaurant restaurants apple apples picker washing tank sorting table grinder pulp strainer heater bottler capper bottles production process diagram illustrates describes stage stages finally firstly secondly thirdly following beginning starting ending seven eight '+Object.values(V).flat().join(' ')).split(/\s+/).filter(Boolean);
+const COMMON=new Set((KEY.join(' ')+' packed picture pictures sticks tastes waste water after final first second third fourth fifth sixth seventh eighth next then before clear clean clearly large small whole while where which these those their there three state states shows showing shown using being pieces place places plate metal machine machines equipment juicy juices liquid mixture product products people person workers worker farms farmer remove removed removing separate separated solid solids skins seeds sweet fresh ready stored storage stores steps involves includes consists different various manmade main begins starts start stand called order several customers shops markets market house factory factories stage last lastly later process processes processed processing described illustrate describe number eight seven finish finishes finished finishing completed complete completing heats heated beaten boiled boil boiling bottled poured power powder produce producing plant plants plastic paper boxes glass strain trucks truck lorry vehicle vehicles drying dryer dryers cooling cooler blower sugars crushing press presses pressure crystalline method methods moved moving hands handed tanks tables picks picking pickers packs').split(/\s+/));
+const BAD={grinded:'ground',dryed:'dried',puted:'put',sended:'sent',maked:'made',taked:'taken',shiped:'shipped'};
+const dist=(a,b)=>{const d=[...Array(a.length+1)].map((_,i)=>[i]);for(let j=1;j<=b.length;j++)d[0][j]=j;for(let i=1;i<=a.length;i++)for(let j=1;j<=b.length;j++){d[i][j]=Math.min(d[i-1][j]+1,d[i][j-1]+1,d[i-1][j-1]+(a[i-1]!==b[j-1]));if(i>1&&j>1&&a[i-1]===b[j-2]&&a[i-2]===b[j-1])d[i][j]=Math.min(d[i][j],d[i-2][j-2]+1)}return d[a.length][b.length]};
+const spell=t=>{const bad=[];const fixed=t.replace(/[A-Za-z]{4,}/g,w=>{const l=w.toLowerCase();if(BAD[l]){bad.push([w,BAD[l],1]);return BAD[l]}if(COMMON.has(l)||l.length<5)return w;let best,bd=9;for(const k of KEY){if(Math.abs(k.length-l.length)>2||k[0]!==l[0])continue;const d=dist(l,k);if(d<bd){bd=d;best=k}}if(bd<=(l.length>=8?2:1)){bad.push([w,best]);return best}return w});return[fixed,bad]};
+const any=(vs,n)=>vs.map(v=>V[v][n]).join('|'),ADV='(?:\\w+ly\\s+|then\\s+|also\\s+|next\\s+|first\\s+|not\\s+)*';
+function passive(t,vs){const pp=any(vs,3),m=r=>t.match(new RegExp(r,'i'));let x;
+ if(x=m(`\\b(?:was|were)\\s+${ADV}(?:${pp})\\b`))return[0,`Use the present simple for a process that always happens. Change was or were to is or are.`];
+ if(x=m(`\\b(?:is|are|be|been|being)\\s+${ADV}(?:${pp})\\b`))return[1,`Your passive verb is correct: “${x[0]}”.`];
+ if(x=m(`\\b(?:is|are)\\s+${ADV}(${any(vs,0)}|${any(vs,1)})\\b`))return[0,`After is or are, use the past participle. Change the form of “${x[1]}”.`];
+ if(x=m(`\\b(?:is|are)\\s+${ADV}(${any(vs,2)})\\b`))return[0,`“${x[0]}” means that the thing does the action itself. Use is or are + past participle.`];
+ if(x=m(`\\b(${pp})\\b`))return[0,`The verb needs is or are. Add it before “${x[1]}”.`];
+ if(x=m(`\\b(${any(vs,0)}|${any(vs,1)}|${any(vs,2)})\\b`))return[0,`The action “${x[1]}” is right. Now make it passive: is or are + past participle.`];
+ return[0,`Say what happens at this stage. Look at the diagram and use a passive verb.`]}
+const L0='first|firstly|to begin with|to start with|initially|at the first stage|in the first stage|in the first step|the first step',LE='finally|lastly|in the final stage|at the final stage|in the last stage|at the last stage|in the final step|in the last step|the final step|the last step|the final stage|the last stage';
+const LM='second|secondly|third|thirdly|fourthly|fifthly|then|next|after that|after this|afterwards|following that|following this|subsequently|once|when|after|in germany|(?:in|at|during) the (?:next|second|third|fourth|fifth|sixth|following) (?:stage|step|phase)|the (?:next|following|second|third|fourth|fifth|sixth) (?:stage|step)';
+function check(raw,g){const o=[];const add=(k,m)=>o.push([k,m]);let t=raw.trim().replace(/[’`]/g,"'").replace(/\s+/g,' ');
+ if(!t)return[['fix','Write your answer first, then check it.']];
+ let[f,bad]=spell(t);bad.slice(0,2).forEach(b=>add('fix',b[2]?`“${esc(b[0])}” is not a correct form. Use “${b[1]}”.`:`Check the spelling of “${esc(b[0])}”. Did you mean “${b[1]}”?`));
+ let x=f.toLowerCase();
+ if(g.kind==='link'){const w=x.replace(/[,.]+$/,'');
+  if(new RegExp(`^(${LE})$`).test(w))add('fix','This phrase is for the last stage only. Choose one for the middle of the process.');
+  else if(new RegExp(`^(${L0})$`).test(w))add('fix','This phrase is for the first stage. Choose one for the middle of the process.');
+  else if(!new RegExp(`^(${LM})$`).test(w)||/^(once|when|after|second|third)$/.test(w))add('fix','Use a sequence phrase, such as one from the word bank.');
+  else if(g.wrong&&g.wrong.test(w))add('fix',`Check the number. This is stage ${g.n}.`);
+  if(/^[a-z]/.test(t))add('fix','It begins the sentence, so it needs a capital letter.');
+  if(w==='then')add('tip','You use “Then” in another sentence too. Try a different phrase for variety.');
+  if(!o.some(a=>a[0]==='fix'))o.unshift(['ok','Good linking phrase for this stage.']);return o}
+ const full=(g.pre||'')+x;
+ for(const[r,m]of g.not||[])if(r.test(x)){add('fix',m)}
+ if(g.v){const p=passive(full,g.v);add(p[0]?'ok':'fix',p[1])}
+ const miss=(g.must||[]).filter(a=>!a[0].test(full));miss.forEach(a=>add('fix',a[1]));
+ if(!miss.length&&g.must)add('ok',g.yes||'The information matches the diagram.');
+ if(g.v){let m;
+  if((m=full.match(/\b(apples|crystals|they|bottles|packets|bags|fruits) (?:is|has)\b/)))add('fix',`“${m[1]}” is plural, so use are, not is.`);
+  if((m=full.match(/(\w+ )?\b(?:the |raw |apple |filtered |hot |sweet )*(juice|sugar|pulp|sugarcane|syrup|it|cane) are\b/))&&!/and (the |raw |apple )*\w+ are\b/.test(full))add('fix',`“${m[2]}” is singular here, so use is, not are.`);
+  if((m=full.match(/\bare \w+ and (sort|cap|seal|filter|clean|crush|grind|press)\b/)||full.match(/\bis \w+ and (sort|cap|seal|filter|clean|melt|press)\b/)))add('fix',`Both verbs need the past participle. Change “and ${m[1]}”.`);
+  if(g.kind==='sent'&&!/\b(apples?|fruits?|they|it|juice|pulp|sugar|crystals|bottles?|mixture|packets|bags|product|sugarcane|cane|liquid)\b.*\b(is|are|has|have|was|were)\b/.test(full)&&!o.some(a=>a[0]==='fix'))add('fix','Your sentence needs a subject before is or are. What is processed here?');
+  if(/\bthe apple is\b/.test(full))add('tip','The process uses many apples, so “the apples are” is better.')}
+ let m;if(m=x.match(/\b(\w+) \1\b/))add('fix',`You wrote “${m[1]}” twice.`);
+ if(/\b(it's|don't|they're|isn't|aren't|there's|that's)\b/.test(x))add('fix','Academic writing uses full forms, for example “it is”, not “it’s”.');
+ if(/\bapples juice\b/.test(x))add('fix','Write “apple juice”, without s on apple.');
+ if(g.kind==='sent'){
+  if(/^[a-z]/.test(t))add('fix','Begin the sentence with a capital letter.');
+  if(!/[.]$/.test(t))add('fix','Finish the sentence with a full stop.');
+  if(g.n){const last=g.n===g.of,s=new RegExp(`\\b(${last?LE:g.n===1?L0:LM})\\b`),e=new RegExp(`\\b(${LE})\\b`),b=new RegExp(`^(${L0})\\b`);
+   if(!last&&e.test(x))add('fix','Keep this linking phrase for the last stage.');
+   else if(g.n>1&&b.test(x))add('fix',`This is stage ${g.n}. Choose a phrase that is not for the first stage.`);
+   else if(!s.test(x))add('tip',last?'Add a phrase that shows this is the last stage, such as Finally.':'Add a linking phrase to show the order.');
+   if((m=t.match(/^(After that|After this|Next|Firstly|First|Secondly|Finally|Lastly|Following this|Following that|Subsequently) [a-z]/)))add('tip',`Put a comma after “${m[1]}”.`)}
+ }else if(g.kind==='phrase'&&/^(The|A|There|How|Eight)\b/.test(t))add('tip','You are in the middle of a sentence, so begin with a small letter.');
+ (g.tip||[]).filter(a=>!a[0].test(full)).forEach(a=>add('tip',a[1]));
+ const u={fix:0,ok:1,tip:2};return o.sort((a,b)=>u[a[0]]-u[b[0]])}
+// ---------- content ----------
+const w=(r,m)=>[r,m],bk=s=>s.split('|');
+const T={
+sugar:{name:'Sugar',sub:'Guided: complete the paragraphs',ask:'The diagram shows how a German company produces sugar for supermarkets and restaurants. Study the stages, then complete the paragraphs.',
+ st:[['cane','Sugarcane harvest','tropical regions'],['crush','Juice collection','by crusher'],['funnel','Partial filtration','to collect raw sugar'],['purify','Complete purification','through melting and filtering'],['crystal','Crystallisation','from sugar syrup'],['fan','Drying','of sugar crystals'],['bag','Packaging',''],['truck','Delivery','to supermarkets and restaurants']],plane:3,
+ q:[['How many numbered stages are there?',['Six','Seven','Eight'],2,'Count the numbers under the pictures. The flight to Germany has no number.'],['Where does the raw sugar go after partial filtration?',['To Germany','To restaurants','Back to the farm'],0,'Look at the plane between stages 3 and 4.'],['What kind of process is this?',['Natural','Man-made','Both start and end in nature'],1,'Machines and a company change the sugarcane into sugar.']],
+ vb:[['The sugarcane','harvest','is'],['The juice','collect','is'],['The juice','filter','is'],['The raw sugar','purify','is'],['The sugar crystals','dry','are'],['The bags of sugar','deliver','are']],
+ cards:[
+ {t:'Introduction',on:0,p:['The diagram shows ',0,'.'],bank:bk('how|the process of|is produced|the production of|by a German company'),hint:'Say what is made. Use “how” + subject + passive verb, or begin with a noun: “the production of…”.',
+  g:[{kind:'phrase',ex:'how sugar is produced by a German company for supermarkets and restaurants',must:[w(/sugar/,'Say which product the diagram is about.'),w(/produc|made|making|manufactur|process/,'Say that something is produced or made.')],yes:'Your introduction says what the diagram is about.',not:[w(/^how (is|are) /,'After “shows how”, use normal word order: subject first, then is.'),w(/^(the )?sugar (is|are) /,'Put “how” before this, or begin with a noun phrase.'),w(/^how (the )?sugar (produce|made|make|produced|manufactured?)\b/,'Use the passive after “how sugar”: is + past participle.'),w(/^how (the )?sugar is (produce|make|making|producing)\b/,'After is, use the past participle.')],tip:[w(/german|supermarket|restaurant/,'You could add who makes it or who it is for.')]}]},
+ {t:'Overview',on:-1,p:['It is clear that ',0,', starting with ',1,' and ending with ',2,'.'],bank:bk('there are|main stages|the harvest of|harvesting|the delivery of|delivering'),hint:'Give the number of stages, the first stage and the last stage. After “with”, use a noun or a verb with -ing.',
+  g:[{kind:'phrase',ex:'there are eight main stages in the process',must:[w(/\b(eight|8)\b/,'Give the correct number of stages. Count the numbers in the diagram.'),w(/stage|step|phase/,'Use the word stages or steps.'),w(/\b(are|is|has|have|consists?|involves?|includes?|contains?)\b/,'After “that”, you need a subject and a verb, for example “there are…”.')],yes:'You gave the number of stages.',not:[w(/there is/,'“stages” is plural. Use “there are”.'),w(/\b(stage|step|phase)\b(?!s)/,'Use the plural: stages or steps.')],tip:[w(/^(?!.*\b8\b)/,'Write small numbers as words: eight.')]},
+  {kind:'phrase',ex:'the harvest of sugarcane in tropical regions',must:[w(/harvest/,'Name the first stage in the diagram.'),w(/cane/,'Say what is harvested.')],yes:'This is the first stage.',not:[w(/^harvest (the )?sugar/,'After “with”, use a noun or -ing: “the harvest of…” or “harvesting…”.'),w(/\b(is|are) harvest/,'After “with”, use a noun or -ing, not a full sentence.')]},
+  {kind:'phrase',ex:'the delivery of the sugar to supermarkets and restaurants',must:[w(/deliver|transport|distribut/,'Name the last stage in the diagram.'),w(/supermarket|restaurant/,'Say where the sugar goes.')],yes:'This is the last stage.',not:[w(/^deliver\b/,'After “with”, use a noun or -ing: “the delivery of…” or “delivering…”.'),w(/\b(is|are) deliver/,'After “with”, use a noun or -ing, not a full sentence.'),w(/deliver\w*( \w+)* for (the )?(super|rest)/,'We deliver something to a place. Change “for”.')]}]},
+ {t:'Stages 1 and 2',on:1,p:['The first step is that the sugarcane is harvested from tropical regions by farmers. Secondly, ',0,'.'],bank:bk('the juice|the sugarcane|is collected|is crushed|by a crusher'),hint:'Say what happens to the juice and which machine does it.',
+  g:[{kind:'phrase',v:['crush','collect','extract','squeeze'],ex:'the juice is collected by a crusher',must:[w(/juice/,'Mention the juice.'),w(/crush/,'Mention the crusher or the action crush.')],yes:'This matches stage 2.'}]},
+ {t:'Stage 3',on:2,p:[0,', the juice is ',1,'.'],bank:bk('After that|Thirdly|Next|partially|to collect|raw sugar'),hint:'Begin with a linking phrase. Then say what happens to the juice and why.',
+  g:[{kind:'link',n:3,wrong:/second|fourth|fifth|sixth/,ex:'After that'},{kind:'phrase',v:['filter'],pre:'the juice is ',ex:'partially filtered to collect raw sugar',must:[w(/raw sugar/,'Say what we get from this stage.')],yes:'This matches stage 3.',tip:[w(/partial|partly/,'Is all of it filtered? Add an adverb from the diagram.')]}]},
+ {t:'Stage 4',on:3,p:['Then, the raw sugar is transported and shipped to Germany by an airplane. ',0,', raw sugar is ',1,'.'],bank:bk('In Germany|Following this|At the fourth stage|completely|through melting|and filtering'),hint:'Name the main action, then how it is done. After “through” or “by”, use -ing.',
+  g:[{kind:'link',n:4,wrong:/second|third|fifth|sixth/,ex:'Following this'},{kind:'phrase',v:['purify','refine','clean','melt','filter'],pre:'raw sugar is ',ex:'completely purified through melting and filtering',must:[w(/melt/,'Mention melting.'),w(/filter|filtration/,'Mention filtering.')],yes:'This matches stage 4.',not:[w(/\b(through|by) (melt|filter)\b/,'After “through” or “by”, use the -ing form.')],tip:[w(/purif|refin|clean/,'Say the result too: the sugar is purified.')]}]},
+ {t:'Stage 5',on:4,p:['The following step is ',0,'.'],bank:bk('the crystallisation of|sugar|from|the syrup'),hint:'After “The following step is”, use a noun phrase. The noun is under the picture.',
+  g:[{kind:'phrase',ex:'the crystallisation of sugar from the syrup',must:[w(/crystal/,'Name the stage. What is formed?'),w(/syrup/,'Say what the crystals come from.')],yes:'This matches stage 5.',not:[w(/^crystalli[sz]e\b/,'Use the noun here: crystallisation.'),w(/^(the )?(sugar )?(crystals|sugar|syrup) (is|are)\b/,'Add “that” first, or use the noun crystallisation.')]}]},
+ {t:'Stage 6',on:5,p:['Next, the sugar crystals are dried ',0,'.'],bank:bk('by|using|with|a fan|a machine'),hint:'Look at the picture. What dries the crystals?',
+  g:[{kind:'phrase',ex:'using a fan',must:[w(/fan|air|machine|dry|blower/,'Look at the picture and name what dries the crystals.'),w(/\b(by|using|with|in|under)\b/,'Use by, with or using before the machine.')],yes:'This matches stage 6.',not:[w(/\b(by|using|with|in) fan\b/,'Use a before fan: “a fan”.')]}]},
+ {t:'Stage 7',on:6,p:['Then, ',0,'.'],bank:bk('the sugar|the dried crystals|is packaged|are packed|into bags'),hint:'What happens to the dry sugar? Use a passive verb.',
+  g:[{kind:'phrase',v:['package','pack','put','place'],ex:'the sugar is packed into bags',must:[w(/sugar|crystals|\bit\b|they/,'Say what is packed.')],yes:'This matches stage 7.',tip:[w(/bag|packet|sack/,'You could add what it is packed into.')]}]},
+ {t:'Stage 8',on:7,p:[0],bank:bk('Finally|the packaged sugar|is delivered|to|supermarkets|restaurants'),hint:'Write the whole last sentence: linking phrase + subject + passive + place.',
+  g:[{kind:'sent',n:8,of:8,v:['deliver','transport','send','ship','distribute','take'],ex:'Finally, the packaged sugar is delivered to supermarkets and restaurants.',must:[w(/supermarket/,'Mention the supermarkets.'),w(/restaurant/,'Mention the restaurants.')],yes:'This matches stage 8.',not:[w(/(delivered|sent|transported) (for|in|at) /,'Use to before the place.')]}]}],
+ para:[2,8],
+ model:`The diagram shows how sugar is produced by a German company for supermarkets and restaurants. It is clear that there are eight main stages in the process, starting with the harvest of sugarcane in tropical regions and ending with the delivery of the sugar to supermarkets and restaurants.\n\nThe first step is that the sugarcane is harvested from tropical regions by farmers. Secondly, the juice is collected by a crusher. After that, the juice is partially filtered to collect raw sugar. Then, the raw sugar is transported and shipped to Germany by an airplane. Following this, raw sugar is completely purified through melting and filtering. The following step is the crystallisation of sugar from the syrup. Next, the sugar crystals are dried using a fan. Then, the sugar is packed into bags. Finally, the packaged sugar is delivered to supermarkets and restaurants.`,
+ seq:[/harvest(ed)?\b.*?(region|farmer)|cane is harvested/,/crush/,/partial|partly|filtered to|raw sugar/,/purif|melt|refin/,/crystalli|syrup|crystals are formed/,/dried|drying/,/pack/,/(delivered|delivery|sent|transported|distributed)/]},
+apple:{name:'Apple juice',sub:'Independent: write a full report',ask:'The diagram shows how apple juice is produced. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.',
+ st:[['apple','Pick apples','apple picker'],['wash','Wash and sort','washing tank, sorting table'],['grind','Crush apples','crusher, grinder'],['press','Press pulp','juice press'],['strain','Filter juice','strainer'],['heat','Heat juice','heater'],['bottle','Bottle juice','bottler, capper']],
+ q:[['How many stages are there?',['Six','Seven','Eight'],1,'Count the numbers under the pictures.'],['What do the small labels show?',['The equipment for each stage','The time for each stage','The price of each stage'],0,'Look at the words under each action: tank, press, heater.'],['At which stage does the pulp become juice?',['Wash and sort','Heat juice','Press pulp'],2,'Look for the first picture with a drop of juice.']],
+ vb:[['The apples','pick','are'],['The apples','wash','are'],['The apples','crush','are'],['The pulp','press','is'],['The juice','filter','is'],['The juice','heat','is'],['The juice','bottle','is']],
+ cards:[
+ {t:'Introduction',on:-1,p:[0],bank:bk('The diagram|illustrates|describes|the process of|making|is made'),hint:'Say the question again in your own words. Change “shows” or “is produced”.',
+  g:[{kind:'sent',ex:'The diagram illustrates the process of making apple juice.',must:[w(/diagram|picture|chart|flow ?chart/,'Begin with “The diagram”.'),w(/apple juice/,'Say which product the diagram is about.'),w(/show|illustrat|describ|explain|present|depict|outline/,'Add a reporting verb, such as illustrates.'),w(/produc|made|making|manufactur|process/,'Say that something is made.')],yes:'Your introduction says what the diagram is about.',not:[w(/diagram below|below shows/,'Leave out “below”. The reader of your report does not need it.'),w(/shows how (the )?apple juice is produced/,'These are the words of the question. Change the verb or use “the process of”.'),w(/how is (the )?apple/,'After “how”, use normal word order: subject first, then is.'),w(/diagram (illustrate|show|describe|explain|present)\b/,'“The diagram” is singular, so the verb needs -s.'),w(/how (the )?apple juice (made|produced|make|produce)\b/,'Use the passive after “how apple juice”: is + past participle.'),w(/process of (make|produce|made)\b/,'After “of”, use the -ing form.')]}]},
+ {t:'Overview',on:-1,p:[0],bank:bk('Overall|there are|seven main stages|beginning with|picking|and ending with|bottling'),hint:'Use one sentence for the whole process: number of stages, first stage and last stage. Keep the details for later.',
+  g:[{kind:'sent',ex:'Overall, there are seven main stages in the process, beginning with picking the apples and ending with bottling the juice.',must:[w(/\b(seven|7)\b/,'Give the correct number of stages. Count them in the diagram.'),w(/stages|steps|phases/,'Use the plural word stages or steps.'),w(/pick|harvest/,'Mention the first stage.'),w(/bottl/,'Mention the last stage.')],yes:'You gave the number of stages, the beginning and the end.',not:[w(/there is seven/,'“stages” is plural. Use “there are”.'),w(/with (pick|bottle|harvest) /,'After “with”, use a noun or the -ing form.')],tip:[w(/overall|in general|it is clear|generally|in summary/,'Begin with an overview phrase, such as Overall.'),w(/^(?!.*\b7\b)/,'Write small numbers as words: seven.')]}]},
+ ...[['pick',['pick','harvest','collect','gather'],[w(/apple|fruit/,'Say what is picked.')],/picker|hand|worker|farmer/,'First, the apples are picked by an apple picker.','First|the apples|are picked|by an apple picker'],
+ ['wash and sort',['wash','clean','sort'],[w(/wash|clean/,'Mention washing.'),w(/sort/,'Mention sorting.')],/tank|table/,'After that, they are washed in a washing tank and sorted on a sorting table.','After that|they|washed|sorted|in a washing tank|on a sorting table'],
+ ['crush',['crush','grind'],[w(/apple|fruit|they/,'Say what is crushed.')],/crusher|grinder|machine/,'Next, the clean apples are crushed into pulp using a crusher or a grinder.','Next|the clean apples|into pulp|using|a crusher|a grinder'],
+ ['press',['press','squeeze'],[w(/pulp|crushed|mixture/,'Say what is pressed. Look at the diagram: it is not whole apples now.')],/juice press|in a press|using a press|by a press|machine/,'The pulp is then pressed in a juice press to extract the juice.','the pulp|then|in a juice press|to extract the juice'],
+ ['filter',['filter','strain'],[w(/juice|liquid|\bit\b/,'Say what is filtered.')],/strainer/,'Following this, the juice is filtered through a strainer to remove any solid pieces.','Following this|the juice|through a strainer|to remove'],
+ ['heat',['heat','warm'],[w(/juice|liquid|\bit\b/,'Say what is heated.')],/heater/,'In the next stage, the filtered juice is heated in a heater.','In the next stage|the filtered juice|in a heater'],
+ ['bottle',['bottle','pour','put','fill','seal','cap','close','place'],[w(/juice|liquid|\bit\b/,'Say what goes into the bottles.'),w(/bottl/,'Mention the bottles or the verb bottle.')],/bottler|capper|\bcaps?\b|capped/,'Finally, the hot juice is bottled by a bottler, and the bottles are closed by a capper.','Finally|the juice|is bottled|by a bottler|the bottles|are closed|by a capper']
+ ].map((a,i)=>({t:`Stage ${i+1}: ${a[0]}`,on:i,p:[0],bank:bk(a[5]),hint:'Linking phrase + subject + passive verb + equipment.',g:[{kind:'sent',n:i+1,of:7,v:a[1],must:a[2],ex:a[4],yes:`This matches stage ${i+1}.`,tip:[w(a[3],'To make it stronger, add the equipment from the diagram.')],not:i===5?[w(/boil/,'The diagram says heat, not boil.')]:[]}]}))],
+ para:[1,2,6,9],
+ model:`The diagram illustrates the process of making apple juice, from picking the fruit to bottling the final product.\n\nOverall, it is clear that there are seven main stages in this man-made process, beginning with picking the apples and ending with bottling the juice. Different equipment is used at each stage.\n\nFirst, the apples are picked by an apple picker. After that, they are washed in a washing tank and sorted on a sorting table. Next, the clean apples are crushed into pulp using a crusher or a grinder. The pulp is then pressed in a juice press to extract the juice.\n\nFollowing this, the juice is filtered through a strainer to remove any solid pieces. In the next stage, the filtered juice is heated in a heater. While the first three stages prepare the solid fruit, the later stages deal with the liquid. Finally, the hot juice is bottled by a bottler, and the bottles are closed by a capper.`,
+ seq:[/pick|harvest/,/wash/,/crush|ground|grind/,/press/,/filter|strain/,/heat|warm/,/bottle/]}};
+// ---------- state ----------
+const blank=()=>({step:0,order:0,shuf:0,wrong:-1,q:{},vb:{},vt:{},a:{},ck:{},fin:'',edited:false,fc:false,name:''});
+let S={task:'sugar',sugar:blank(),apple:blank(),url:''};
+const KEYN='process-writing-coach-1',save=()=>{try{localStorage.setItem(KEYN,JSON.stringify(S))}catch{}};
+const load=d=>{if(d&&d.sugar&&d.apple)S={...S,...d,sugar:{...blank(),...d.sugar},apple:{...blank(),...d.apple}}};
+const P=()=>S[S.task],C=()=>T[S.task],id=(i,j)=>i+'-'+j,val=(i,j)=>P().a[id(i,j)]||'';
+const good=r=>!r.some(x=>x[0]==='fix');
+const fbs=r=>r.map(([k,m])=>`<div class="fb ${k}"><b>${{ok:'Correct.',fix:'Fix this.',tip:'Make it stronger.'}[k]}</b>${m}</div>`).join('');
+const cardRes=i=>C().cards[i].g.map((g,j)=>check(val(i,j),g));
+const cardGood=i=>P().ck[i]&&cardRes(i).every(good);
+const verbCheck=(s,[n,v,be])=>{const pp=V[v][3],t=s.trim().toLowerCase().replace(/[.]$/,'').replace(/\s+/g,' '),x=t.replace(new RegExp('^'+n.toLowerCase()+' '),''),[a,...r]=x.split(' '),b=r.join(' '),ot=be==='is'?'are':'is';
+ if(!x)return['fix','Write is or are and the past participle.'];if(x===be+' '+pp)return['ok',`${n} ${be} ${pp}.`];
+ if(/^(was|were)$/.test(a))return['fix','Use the present: is or are.'];if(a===ot)return['fix',b===pp?`Is “${n.toLowerCase()}” singular or plural? Change ${ot}.`:`Look at the subject again: is or are? Check the verb form too.`];
+ if(a!==be)return['fix',x===pp?'Good participle. Now add is or are before it.':'Begin with is or are, then the past participle.'];
+ if(b===V[v][2])return['fix','Do not use -ing here. Use the past participle.'];if(b===v)return['fix','Now change the verb to the past participle.'];return['fix','Check the spelling of the past participle.']};
+const cnt=k=>{const p=P(),c=C();return k===0?[Math.min(p.order,c.st.length)+c.q.filter((q,i)=>p.q[i]===q[2]).length,c.st.length+c.q.length]:k===1?[c.vb.filter((v,i)=>p.vt[i]&&verbCheck(p.vb[i]||'',v)[0]==='ok').length,c.vb.length]:k===2?[c.cards.filter((_,i)=>cardGood(i)).length,c.cards.length]:0};
+const compile=()=>{const c=C();let o='',k=0;c.cards.forEach((d,i)=>{if(d.g.every((_,j)=>!val(i,j).trim()))return;let s=d.p.map(x=>typeof x==='string'?x:(v=>d.g[x].kind==='sent'?v:v.replace(/[.,]+$/,''))(val(i,x).trim())||'_____').join('');while(c.para[k]<=i){k++;if(o)o=o.trimEnd()+'\n\n'}o+=s+' '});return o.trim()};
+// ---------- views ----------
+const nav=()=>{$('nav').innerHTML=['Read','Verbs','Write','Report'].map((n,i)=>{const c=cnt(i);return`<button data-s="${i}" ${P().step===i?'aria-current="step"':''}>${n}<small>${c?c[0]+' of '+c[1]:'check it'}</small></button>`}).join('')};
+const light=k=>{document.querySelectorAll('.st').forEach(e=>e.classList.toggle('on',+e.dataset.i===k));const e=document.querySelector(`.st[data-i="${k}"]`);if(e)$('dia').scrollLeft=e.offsetLeft-$('dia').offsetLeft-$('dia').clientWidth/2+e.clientWidth/2};
+const SH=[5,2,7,0,4,1,6,3];
+const top=()=>{const c=C();$('tasks').innerHTML=Object.keys(T).map(k=>`<button data-t="${k}" aria-pressed="${k===S.task}">${T[k].name}<small>${T[k].sub}</small></button>`).join('');$('ask').textContent=c.ask;
+ $('dia').innerHTML=c.st.map((s,i)=>`<div class="st" data-i="${i}">${svg(s[0])}<b>${i+1}. ${s[1]}</b><span>${s[2]}</span></div>`+(c.plane===i+1?`<div class="st">${svg('plane')}<b>Raw sugar shipment</b><span>to Germany</span></div>`:'')).join('');$('dia').scrollLeft=0};
+const vRead=()=>{const p=P(),c=C(),n=c.st.length;return`<h2>Read the diagram</h2><p>Which stage comes next? Choose the stages in order.</p><div class="pick">${SH.filter(i=>i<n).map(i=>`<button data-o="${i}" ${i<p.order?'disabled':''}>${i<p.order?i+1+'. ':''}${c.st[i][1]}</button>`).join('')}</div><div aria-live="polite">${p.order>=n?'<div class="fb ok"><b>Correct.</b>You know the order of the whole process.</div>':p.wrong>=0?`<div class="fb fix"><b>Not yet.</b>“${c.st[p.wrong][1]}” comes later. ${p.order?`Look at the picture after “${c.st[p.order-1][1]}”.`:'Look at the first picture.'}</div>`:p.order?`<div class="fb ok"><b>Correct.</b>What comes after “${c.st[p.order-1][1]}”?</div>`:''}</div>
+${c.q.map((q,i)=>`<div class="card ${p.q[i]===q[2]?'good':''}"><h3>${q[0]}</h3><div class="row" style="margin-top:12px">${q[1].map((a,j)=>`<button data-q="${i},${j}" aria-pressed="${p.q[i]===j}">${a}</button>`).join('')}</div>${p.q[i]==null?'':p.q[i]===q[2]?`<div class="fb ok"><b>Correct.</b>${q[1][q[2]]}.</div>`:`<div class="fb fix"><b>Look again.</b>${q[3]}</div>`}</div>`).join('')}<div class="row end"><span></span><button class="go" data-s="1">Go to verbs</button></div>`};
+const vVerb=()=>{const p=P(),c=C();return`<h2>Practise the passive</h2><p>In a process, the action is more important than the person. Use <b>is</b> or <b>are</b> + <b>past participle</b>.</p>${c.vb.map((v,i)=>`<div class="verb"><label for="v${i}">${v[0]} … <b>(${v[1]})</b></label><input id="v${i}" data-v="${i}" value="${esc(p.vb[i]||'')}" placeholder="is or are + verb" autocapitalize="off" autocomplete="off" autocorrect="off" spellcheck="false"><button data-vc="${i}">Check</button><div class="out" id="vo${i}" aria-live="polite">${p.vt[i]?fbs([verbCheck(p.vb[i]||'',v)]):''}</div></div>`).join('')}<div class="row end"><button data-s="0">Back</button><button class="go" data-s="2">Go to writing</button></div>`};
+const cardFb=i=>{const n=P().ck[i],d=C().cards[i];if(!n)return'';const r=cardRes(i);return r.map((x,j)=>(r.length>1?`<p class="soft" style="margin-bottom:0">Gap ${j+1}</p>`:'')+fbs(x)).join('')+(n>1||r.every(good)?`<details><summary>Compare with an example</summary><p>${d.p.map(x=>typeof x==='string'?x:'<b>'+d.g[x].ex+'</b>').join('')}</p></details>`:'')};
+const vWrite=()=>{const c=C();return`<h2>Write one part at a time</h2><p>Press Check for feedback. Then correct your sentence, and the feedback changes as you type.</p>${c.cards.map((d,i)=>`<section class="card ${cardGood(i)?'good':''}" id="c${i}" data-c="${i}"><h3>${d.t}</h3><div class="frame">${d.p.map(x=>typeof x==='string'?(x==='.'?'':`<span>${x}</span>`):(d.g[x].kind==='link'?`<input id="g${id(i,x)}" data-g="${id(i,x)}" aria-label="${d.t}, linking phrase" value="${esc(val(i,x))}" placeholder="${d.g.length>1?'Gap '+(x+1)+': ':''}linking phrase" autocomplete="off">`:`<textarea id="g${id(i,x)}" data-g="${id(i,x)}" rows="2" aria-label="${d.t}, gap ${x+1}" placeholder="${d.g.length>1?'Gap '+(x+1):d.g[x].kind==='sent'?'Write a full sentence':'Complete the sentence'}">${esc(val(i,x))}</textarea>`)).join('')}</div>
+<details><summary>Help me</summary><p>${d.hint}</p><div class="bank">${d.bank.map(b=>`<button data-b="${b}">${b}</button>`).join('')}</div></details><button class="go" data-ck="${i}">Check</button><div id="f${i}" aria-live="polite">${cardFb(i)}</div></section>`).join('')}<div class="row end"><button data-s="1">Back</button><button class="go" data-s="3">Build my report</button></div>`};
+function report(t){const c=C(),o=[],x=spell(t)[0].toLowerCase(),add=(k,m)=>o.push([k,m]),n=(t.match(/[A-Za-z0-9'’-]+/g)||[]).length;
+ if(n<10)return[['fix','Write your report first. Your sentences from the Write step appear here.']];
+ if(/_{3}/.test(t))add('fix','There are still empty gaps (_____). Complete them.');
+ const miss=c.st.filter((s,i)=>!c.seq[i].test(x)).map(s=>s[1].toLowerCase());miss.length?add('fix','Missing stage: '+miss.join(', ')+'.'):add('ok','All the stages are in your report.');
+ const ps=t.trim().split(/\n\s*\n/).length;ps<2?add('fix','Use paragraphs. Leave an empty line after the introduction and overview.'):add('ok',`You have ${ps} paragraphs.`);
+ /\b(overall|it is clear|in general|generally)\b/.test(x)?add('ok','You have an overview.'):add('fix','Add an overview sentence, beginning with Overall or It is clear that.');
+ const pa=new Set((x.match(new RegExp(`\\b(is|are)\\s+${ADV}(${any(Object.keys(V),3)})\\b`,'g'))||[]));pa.size>=5?add('ok',`You use ${pa.size} different passive verbs.`):add('fix',`You use ${pa.size} passive verb${pa.size===1?'':'s'}. Use the passive for each stage.`);
+ if(/\b(was|were)\b/.test(x))add('fix','Use the present simple, not was or were.');
+ if(/\b\w+n't\b|\bit's\b/.test(x.replace(/’/g,"'")))add('fix','Use full forms, not short forms such as it’s.');
+ const ls=x.match(new RegExp(`(?:^|[.\\n]\\s*)(${L0}|${LM}|${LE})\\b`,'g'))||[],lw=ls.map(s=>s.replace(/^[.\s]+/,'')),rep=[...new Set(lw.filter((a,i)=>lw.indexOf(a)!==i))].filter(a=>!/^(the|once|when)/.test(a));
+ new Set(lw).size>=4?add('ok','You use a good range of linking phrases.'):add('tip','Use more linking phrases at the beginning of sentences, such as After that or Following this.');
+ if(rep.length)add('tip',`You repeat “${rep[0]}” at the start of sentences. Change one.`);
+ if(/(^|[.\n]\s+)[a-z]/.test(t.trim()))add('fix','Begin every sentence with a capital letter.');if(!/[.]$/.test(t.trim()))add('fix','Finish the report with a full stop.');
+ spell(t)[1].slice(0,4).forEach(b=>add('fix',`Check the spelling of “${esc(b[0])}”. Did you mean “${b[1]}”?`));
+ if(n<150)add('tip',`You have ${n} words. The IELTS test asks for at least 150. Add equipment, purpose and details.`);else add('ok',`You have ${n} words.`);
+ const u={fix:0,ok:1,tip:2};return o.sort((a,b)=>u[a[0]]-u[b[0]])}
+const repFb=()=>P().fc?fbs(report(P().fin))+`<details><summary>Compare with a model report</summary><p class="model">${C().model}</p></details>`:'';
+const vRep=()=>{const p=P();if(!p.edited)p.fin=compile();return`<h2>Check your report</h2><p>Your sentences are together now. Read them, improve them here, then check the whole report.</p><textarea id="fin" rows="14" aria-label="My report" placeholder="Complete the Write step, or type your report here.">${esc(p.fin)}</textarea><p class="soft" id="wc"></p><div class="row"><button class="go" id="fck">Check my report</button><button id="reb">Use my sentences again</button></div><div id="ffb" aria-live="polite">${repFb()}</div>
+<div class="card"><h3>Send it to your teacher</h3><label for="nm" style="display:block;margin-top:10px">Name</label><input id="nm" value="${esc(p.name)}" autocomplete="name"><p class="soft">Copy the report and paste it where your teacher asks. Your writing stays on this device until you do.</p><button class="go" id="cp">Copy my report</button> <span id="cm" role="status"></span></div>
+<div class="row end"><button data-s="2">Back</button>${S.task==='sugar'?'<button class="go" data-t="apple">Go to apple juice</button>':''}</div><details><summary>Start this task again</summary><p>This deletes your answers for ${C().name.toLowerCase()}.</p><button id="rst">Delete my answers</button></details>`};
+const wc=()=>{if($('wc'))$('wc').textContent=(P().fin.match(/[A-Za-z0-9'’-]+/g)||[]).length+' words'};
+const draw=()=>{nav();$('view').innerHTML=[vRead,vVerb,vWrite,vRep][P().step]();wc()};
+const all=()=>{top();draw()};
+const setTask=k=>{S.task=k;save();all()};
+const upCard=i=>{$('f'+i).innerHTML=cardFb(i);$('c'+i).classList.toggle('good',!!cardGood(i));nav()};
+let last=null;
+document.addEventListener('focusin',e=>{const c=e.target.closest('[data-c]');if(e.target.dataset.g){last=e.target;light(C().cards[+c.dataset.c].on)}});
+document.addEventListener('input',e=>{const d=e.target.dataset,p=P();if(d.v){p.vb[d.v]=e.target.value;if(p.vt[d.v]){$('vo'+d.v).innerHTML=fbs([verbCheck(e.target.value,C().vb[d.v])]);nav()}}
+ else if(d.g){p.a[d.g]=e.target.value;const i=+d.g.split('-')[0];if(p.ck[i])upCard(i)}
+ else if(e.target.id==='fin'){p.fin=e.target.value;p.edited=true;wc();if(p.fc)$('ffb').innerHTML=repFb()}
+ else if(e.target.id==='nm')p.name=e.target.value;else if(e.target.id==='url'){S.url=e.target.value.trim();qr()}save()});
+document.addEventListener('keydown',e=>{const d=e.target.dataset;if(e.key!=='Enter'||e.shiftKey||e.isComposing)return;if(d.v){e.preventDefault();document.querySelector(`[data-vc="${d.v}"]`).click()}else if(d.g){e.preventDefault();document.querySelector(`[data-ck="${d.g.split('-')[0]}"]`).click()}});
+document.addEventListener('click',async e=>{const b=e.target.closest('button');if(!b)return;const d=b.dataset,p=P();
+ if(d.t){setTask(d.t);scrollTo(0,0);return}
+ if(d.s){p.step=+d.s;save();draw();light(-1);$('nav').scrollIntoView();return}
+ if(d.o){const o=+d.o;if(o===p.order){p.order++;p.wrong=-1}else p.wrong=o;save();draw();light(p.order-1);return}
+ if(d.q){const[i,j]=d.q.split(',').map(Number);p.q[i]=j;save();draw();return}
+ if(d.vc){p.vt[d.vc]=1;$('vo'+d.vc).innerHTML=fbs([verbCheck(p.vb[d.vc]||'',C().vb[d.vc])]);nav();save();return}
+ if(d.ck){const i=+d.ck;p.ck[i]=(p.ck[i]||0)+1;upCard(i);save();return}
+ if(d.b){const c=b.closest('[data-c]');let t=last&&c.contains(last)?last:null;if(!t){const g=[...c.querySelectorAll('[data-g]')];t=g.find(x=>!x.value)||g[0]}t.value=(t.value.trimEnd()+' '+d.b).trim();t.dispatchEvent(new Event('input',{bubbles:true}));last=t;return}
+ if(b.id==='fck'){p.fc=true;$('ffb').innerHTML=repFb();save()}
+ else if(b.id==='reb'){p.edited=false;draw();save()}
+ else if(b.id==='rst'){S[S.task]=blank();save();all()}
+ else if(b.id==='cp'){const t=`Name: ${p.name}\nTask: ${C().name}\n\n${p.fin}`;try{await navigator.clipboard.writeText(t);$('cm').textContent='Copied. Now paste it.'}catch{$('fin').focus();$('fin').select();$('cm').textContent='Copying is blocked here. Your report is selected, so copy it yourself.'}}
+ else if(b.id==='qrbtn'){$('url').value=base();qr();$('dlg').showModal()}
+ else if(b.id==='qx')$('dlg').close();
+ else if(d.h!=null){qh=d.h;qr()}});
+// ---------- QR ----------
+let qh='';
+const here=()=>/^https?:$/.test(location.protocol)&&!/claude|localhost|127\.0/.test(location.hostname)?location.href.split('#')[0]:HOME,base=()=>S.url||here();
+function qr(){const u=base().split('#')[0]+(qh?'#'+qh:'');$('qt').innerHTML=[['','Whole tool'],['sugar','Sugar'],['apple','Apple juice']].map(([k,n])=>`<button data-h="${k}" aria-pressed="${k===qh}" ${k===qh?'class="go"':''}>${n}</button>`).join('');
+ try{const q=qrcode(0,'M');q.addData(u);q.make();$('qr').innerHTML=q.createSvgTag({cellSize:4,margin:16,scalable:true})}catch{$('qr').textContent='This link is too long for a QR code.'}}
+const route=()=>{const h=location.hash.slice(1);if(T[h]&&h!==S.task)setTask(h)};
+addEventListener('hashchange',route);
+const start=d=>{try{load(JSON.parse(localStorage.getItem(KEYN)))}catch{}load(d);all();route()};
+window.claude?.hot?.snapshot?.(()=>S);window.claude?.hot?.ready?window.claude.hot.ready(start):start(window.claude?.hot?.data);
+window.coach={T,check,report,passive,set:k=>{S.task=k}};
+}
+</script></body></html>
