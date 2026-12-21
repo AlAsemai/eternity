@@ -1,0 +1,2584 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bar chart coach</title>
+<meta name="claude:search" content="An interactive lesson for describing and comparing bar charts in English. Students read a chart, practise verbs, comparatives and joining words, write each comparison with instant feedback on numbers and grammar, then check a full report. Five charts, eight exercise sets, unlimited new practice charts and a QR code. Coral pages. Also known as an IELTS Task 1 static bar chart worksheet.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700&family=Gabarito:wght@600;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#1e1310);--ink:light-dark(#331711,#fbe9e2);--main:light-dark(#ffa183,#6e2f1c);--pale:light-dark(#ffe9e1,#2d1c17);--card:light-dark(#fff,#2e1e19);--line:light-dark(#e6c3b6,#614236);--soft:light-dark(#704f45,#d2b3a8);--c0:light-dark(#2a5fc4,#5b8df0);--c1:light-dark(#e0661f,#d9702c);--btn:#b3231f;--red:light-dark(#b3231f,#ff9d8c);--ok:light-dark(#1c6b38,#8fdba6);--okbg:light-dark(#e5f5e6,#183121);--fixbg:light-dark(#fdeae5,#43201a);--tipbg:light-dark(#fff3d3,#3b2a12)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Gabarito,Figtree,sans-serif;line-height:1.1;margin:0;text-wrap:balance}h2{font-size:28px}h3{font-size:20px}p{margin:8px 0}
+.band{padding:24px max(5vw,16px)}.in{max-width:1080px;margin:auto}
+button,input,textarea,select{font:inherit;color:inherit}button{min-height:44px;padding:8px 16px;border:2px solid var(--line);border-radius:12px;background:var(--card);cursor:pointer;font-weight:600}
+button.go{background:var(--btn);border-color:var(--btn);color:#fff}
+:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+input,textarea,select{width:100%;font-size:17px;padding:10px 12px;border:2px solid var(--line);border-radius:10px;background:var(--bg);display:block}textarea{resize:vertical}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}.soft{color:var(--soft);font-size:15px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>
+header{background:var(--main)}.head{display:flex;gap:10px;align-items:center;justify-content:space-between}h1{font-size:clamp(27px,5vw,46px);flex:1}
+#tasks{margin-top:18px;display:flex;gap:8px;overflow-x:auto;padding:3px}#tasks button{flex:1 0 158px;text-align:left;padding:10px 14px;border-color:transparent;line-height:1.3}#tasks small{display:block;font-weight:400;font-size:14px}
+#tasks button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.panel{background:var(--card);border-radius:18px;padding:14px 14px 8px;margin-top:14px}.panel h2{font-size:19px;margin-bottom:6px}
+svg.ch{display:block;width:100%;height:auto;font-family:Figtree,system-ui,sans-serif}svg.ch text{fill:var(--ink)}
+.leg{display:flex;flex-wrap:wrap;gap:4px 18px;font-size:15px;align-items:center}.leg i{display:inline-block;width:22px;height:0;border-top:4px solid var(--c0);margin-right:7px;vertical-align:middle}.leg i.b{border-top-color:var(--c1);}.leg button{margin-left:auto;font-size:15px;padding:4px 12px}
+</style>
+<header class="band"><div class="in">
+<div class="head"><h1>Bar chart coach</h1><button id="qrbtn">QR code</button></div>
+<div id="tasks"></div><p id="ask" style="max-width:70ch;margin-top:16px"></p>
+<div class="panel"><h2 id="ct"></h2><div class="leg" id="leg"></div><div id="big"></div><p class="soft" id="src"></p></div>
+</div></header>
+<style>
+nav{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;margin-bottom:24px}nav button{padding:8px 4px;line-height:1.2}nav button[aria-current=step]{background:var(--ink);color:var(--bg);border-color:var(--ink)}nav small{display:block;font-weight:400;font-size:13px}
+.card{border:2px solid var(--line);border-radius:16px;padding:16px;margin:14px 0;background:var(--card)}.card.good{border-color:var(--ok)}
+.card svg.ch{max-width:460px;margin:8px 0}.frame{font-size:18px;margin:8px 0}.frame input,.frame textarea{margin:6px 0}
+.fb{border-radius:10px;padding:9px 12px;margin:8px 0;font-size:16px;line-height:1.45}.fb b{margin-right:4px}.fb.ok{background:var(--okbg)}.fb.ok b{color:var(--ok)}.fb.fix{background:var(--fixbg)}.fb.fix b{color:var(--red)}.fb.tip{background:var(--tipbg)}
+.bank{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}.bank button{font-weight:400;padding:4px 12px;font-size:15px;border-width:1px}
+.sets{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 20px}.sets button{text-align:left;line-height:1.25;font-size:16px}.sets small{display:block;font-weight:400;font-size:13px}.sets button[aria-pressed=true]{background:var(--main);border-color:var(--ink)}
+.ex{padding:14px 0;border-top:1px solid var(--line)}.ex .q{font-size:18px}.ex .in2{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px;margin-top:8px}.ex svg{width:120px;height:60px;display:block;margin:6px 0}.opt[aria-pressed=true]{border-color:var(--ink);box-shadow:inset 0 0 0 1px var(--ink)}
+.end{margin-top:24px;justify-content:space-between}details{margin:10px 0}summary{cursor:pointer;font-weight:600;min-height:44px;padding:9px 0}.model{white-space:pre-line}
+</style>
+<main class="band"><div class="in" style="max-width:820px"><nav id="nav" aria-label="Lesson steps"></nav><div id="view"></div></div></main>
+<style>footer{background:var(--pale)}footer a{color:var(--red);overflow-wrap:anywhere}
+dialog{border:0;border-radius:20px;padding:22px;width:min(560px,94vw);max-height:94dvh;overflow:auto;background:var(--bg);color:var(--ink)}dialog::backdrop{background:#101010cc}
+#qr{background:#fff;padding:10px;border-radius:12px;margin:14px auto;max-width:min(400px,50dvh)}#qr svg{display:block;width:100%;height:auto}label.l{display:block;margin-top:12px}</style>
+<footer class="band"><div class="in"><details><summary>Teacher's guide</summary><ul><li>Start with children’s activities, the example on the handout. Then use the other charts for practice.</li><li>The steps follow the handout: opening sentence, measurement, overview, then similar and different figures.</li><li>The Verbs step has eight exercise sets for verbs and comparisons, and “New graphs”, which makes a new practice chart each time.</li>
+<li>An example appears after two checks, or when the answer is correct. The model report appears after the report is checked.</li>
+<li>The feedback follows fixed rules. It compares numbers and directions with the graph and checks common grammar errors. It is practice, not a grade: it can miss errors or question an unusual correct sentence.</li>
+<li>Work is saved only in the student's own browser. To collect it, ask students to press “Copy my report” and paste it where you want it.</li>
+<li>The QR code can open the whole tool or one task.</li></ul></details>
+<details><summary>References</summary><p>Children’s activities: IELTS Answers (2014). <i>IELTS Academic Writing Task 1 static bar chart model answer</i> [Bar chart]. The chart here is redrawn, and the example sentences are new.</p><p>Structure and food consumption: Baabood, S. (2026). <i>Unit 4: Static bar graph writing handout</i> [Unpublished handout]. CPS, Dhofar University. Food chart: OpenAI (2026), generated with ChatGPT; redrawn here.</p><p>Income by region: <i>Bar chart practice</i> [Worksheet]. CPS, Dhofar University. The chart here is redrawn.</p><p>Travel to college, drinks in two cafés, and all exercises: original material for this tool.</p></details><p class="soft">Created by the Al Asem team</p></div></footer>
+<dialog id="dlg" aria-labelledby="qh"><div class="head"><h2 id="qh">Scan to open</h2><button id="qx">Close</button></div><div id="qr"></div>
+<label class="l" for="qt">Open</label><select id="qt"></select><label class="l" for="url">Link in the code</label><input id="url" type="url" autocomplete="off"><p class="soft">If you move the tool to another website, paste its new link here.</p></dialog>
+<script>//---------------------------------------------------------------------
+//
+// QR Code Generator for JavaScript
+//
+// Copyright (c) 2009 Kazuhiko Arase
+//
+// URL: http://www.d-project.com/
+//
+// Licensed under the MIT license:
+//  http://www.opensource.org/licenses/mit-license.php
+//
+// The word 'QR Code' is registered trademark of
+// DENSO WAVE INCORPORATED
+//  http://www.denso-wave.com/qrcode/faqpatent-e.html
+//
+//---------------------------------------------------------------------
+
+var qrcode = function() {
+
+  //---------------------------------------------------------------------
+  // qrcode
+  //---------------------------------------------------------------------
+
+  /**
+   * qrcode
+   * @param typeNumber 1 to 40
+   * @param errorCorrectionLevel 'L','M','Q','H'
+   */
+  var qrcode = function(typeNumber, errorCorrectionLevel) {
+
+    var PAD0 = 0xEC;
+    var PAD1 = 0x11;
+
+    var _typeNumber = typeNumber;
+    var _errorCorrectionLevel = QRErrorCorrectionLevel[errorCorrectionLevel];
+    var _modules = null;
+    var _moduleCount = 0;
+    var _dataCache = null;
+    var _dataList = [];
+
+    var _this = {};
+
+    var makeImpl = function(test, maskPattern) {
+
+      _moduleCount = _typeNumber * 4 + 17;
+      _modules = function(moduleCount) {
+        var modules = new Array(moduleCount);
+        for (var row = 0; row < moduleCount; row += 1) {
+          modules[row] = new Array(moduleCount);
+          for (var col = 0; col < moduleCount; col += 1) {
+            modules[row][col] = null;
+          }
+        }
+        return modules;
+      }(_moduleCount);
+
+      setupPositionProbePattern(0, 0);
+      setupPositionProbePattern(_moduleCount - 7, 0);
+      setupPositionProbePattern(0, _moduleCount - 7);
+      setupPositionAdjustPattern();
+      setupTimingPattern();
+      setupTypeInfo(test, maskPattern);
+
+      if (_typeNumber >= 7) {
+        setupTypeNumber(test);
+      }
+
+      if (_dataCache == null) {
+        _dataCache = createData(_typeNumber, _errorCorrectionLevel, _dataList);
+      }
+
+      mapData(_dataCache, maskPattern);
+    };
+
+    var setupPositionProbePattern = function(row, col) {
+
+      for (var r = -1; r <= 7; r += 1) {
+
+        if (row + r <= -1 || _moduleCount <= row + r) continue;
+
+        for (var c = -1; c <= 7; c += 1) {
+
+          if (col + c <= -1 || _moduleCount <= col + c) continue;
+
+          if ( (0 <= r && r <= 6 && (c == 0 || c == 6) )
+              || (0 <= c && c <= 6 && (r == 0 || r == 6) )
+              || (2 <= r && r <= 4 && 2 <= c && c <= 4) ) {
+            _modules[row + r][col + c] = true;
+          } else {
+            _modules[row + r][col + c] = false;
+          }
+        }
+      }
+    };
+
+    var getBestMaskPattern = function() {
+
+      var minLostPoint = 0;
+      var pattern = 0;
+
+      for (var i = 0; i < 8; i += 1) {
+
+        makeImpl(true, i);
+
+        var lostPoint = QRUtil.getLostPoint(_this);
+
+        if (i == 0 || minLostPoint > lostPoint) {
+          minLostPoint = lostPoint;
+          pattern = i;
+        }
+      }
+
+      return pattern;
+    };
+
+    var setupTimingPattern = function() {
+
+      for (var r = 8; r < _moduleCount - 8; r += 1) {
+        if (_modules[r][6] != null) {
+          continue;
+        }
+        _modules[r][6] = (r % 2 == 0);
+      }
+
+      for (var c = 8; c < _moduleCount - 8; c += 1) {
+        if (_modules[6][c] != null) {
+          continue;
+        }
+        _modules[6][c] = (c % 2 == 0);
+      }
+    };
+
+    var setupPositionAdjustPattern = function() {
+
+      var pos = QRUtil.getPatternPosition(_typeNumber);
+
+      for (var i = 0; i < pos.length; i += 1) {
+
+        for (var j = 0; j < pos.length; j += 1) {
+
+          var row = pos[i];
+          var col = pos[j];
+
+          if (_modules[row][col] != null) {
+            continue;
+          }
+
+          for (var r = -2; r <= 2; r += 1) {
+
+            for (var c = -2; c <= 2; c += 1) {
+
+              if (r == -2 || r == 2 || c == -2 || c == 2
+                  || (r == 0 && c == 0) ) {
+                _modules[row + r][col + c] = true;
+              } else {
+                _modules[row + r][col + c] = false;
+              }
+            }
+          }
+        }
+      }
+    };
+
+    var setupTypeNumber = function(test) {
+
+      var bits = QRUtil.getBCHTypeNumber(_typeNumber);
+
+      for (var i = 0; i < 18; i += 1) {
+        var mod = (!test && ( (bits >> i) & 1) == 1);
+        _modules[Math.floor(i / 3)][i % 3 + _moduleCount - 8 - 3] = mod;
+      }
+
+      for (var i = 0; i < 18; i += 1) {
+        var mod = (!test && ( (bits >> i) & 1) == 1);
+        _modules[i % 3 + _moduleCount - 8 - 3][Math.floor(i / 3)] = mod;
+      }
+    };
+
+    var setupTypeInfo = function(test, maskPattern) {
+
+      var data = (_errorCorrectionLevel << 3) | maskPattern;
+      var bits = QRUtil.getBCHTypeInfo(data);
+
+      // vertical
+      for (var i = 0; i < 15; i += 1) {
+
+        var mod = (!test && ( (bits >> i) & 1) == 1);
+
+        if (i < 6) {
+          _modules[i][8] = mod;
+        } else if (i < 8) {
+          _modules[i + 1][8] = mod;
+        } else {
+          _modules[_moduleCount - 15 + i][8] = mod;
+        }
+      }
+
+      // horizontal
+      for (var i = 0; i < 15; i += 1) {
+
+        var mod = (!test && ( (bits >> i) & 1) == 1);
+
+        if (i < 8) {
+          _modules[8][_moduleCount - i - 1] = mod;
+        } else if (i < 9) {
+          _modules[8][15 - i - 1 + 1] = mod;
+        } else {
+          _modules[8][15 - i - 1] = mod;
+        }
+      }
+
+      // fixed module
+      _modules[_moduleCount - 8][8] = (!test);
+    };
+
+    var mapData = function(data, maskPattern) {
+
+      var inc = -1;
+      var row = _moduleCount - 1;
+      var bitIndex = 7;
+      var byteIndex = 0;
+      var maskFunc = QRUtil.getMaskFunction(maskPattern);
+
+      for (var col = _moduleCount - 1; col > 0; col -= 2) {
+
+        if (col == 6) col -= 1;
+
+        while (true) {
+
+          for (var c = 0; c < 2; c += 1) {
+
+            if (_modules[row][col - c] == null) {
+
+              var dark = false;
+
+              if (byteIndex < data.length) {
+                dark = ( ( (data[byteIndex] >>> bitIndex) & 1) == 1);
+              }
+
+              var mask = maskFunc(row, col - c);
+
+              if (mask) {
+                dark = !dark;
+              }
+
+              _modules[row][col - c] = dark;
+              bitIndex -= 1;
+
+              if (bitIndex == -1) {
+                byteIndex += 1;
+                bitIndex = 7;
+              }
+            }
+          }
+
+          row += inc;
+
+          if (row < 0 || _moduleCount <= row) {
+            row -= inc;
+            inc = -inc;
+            break;
+          }
+        }
+      }
+    };
+
+    var createBytes = function(buffer, rsBlocks) {
+
+      var offset = 0;
+
+      var maxDcCount = 0;
+      var maxEcCount = 0;
+
+      var dcdata = new Array(rsBlocks.length);
+      var ecdata = new Array(rsBlocks.length);
+
+      for (var r = 0; r < rsBlocks.length; r += 1) {
+
+        var dcCount = rsBlocks[r].dataCount;
+        var ecCount = rsBlocks[r].totalCount - dcCount;
+
+        maxDcCount = Math.max(maxDcCount, dcCount);
+        maxEcCount = Math.max(maxEcCount, ecCount);
+
+        dcdata[r] = new Array(dcCount);
+
+        for (var i = 0; i < dcdata[r].length; i += 1) {
+          dcdata[r][i] = 0xff & buffer.getBuffer()[i + offset];
+        }
+        offset += dcCount;
+
+        var rsPoly = QRUtil.getErrorCorrectPolynomial(ecCount);
+        var rawPoly = qrPolynomial(dcdata[r], rsPoly.getLength() - 1);
+
+        var modPoly = rawPoly.mod(rsPoly);
+        ecdata[r] = new Array(rsPoly.getLength() - 1);
+        for (var i = 0; i < ecdata[r].length; i += 1) {
+          var modIndex = i + modPoly.getLength() - ecdata[r].length;
+          ecdata[r][i] = (modIndex >= 0)? modPoly.getAt(modIndex) : 0;
+        }
+      }
+
+      var totalCodeCount = 0;
+      for (var i = 0; i < rsBlocks.length; i += 1) {
+        totalCodeCount += rsBlocks[i].totalCount;
+      }
+
+      var data = new Array(totalCodeCount);
+      var index = 0;
+
+      for (var i = 0; i < maxDcCount; i += 1) {
+        for (var r = 0; r < rsBlocks.length; r += 1) {
+          if (i < dcdata[r].length) {
+            data[index] = dcdata[r][i];
+            index += 1;
+          }
+        }
+      }
+
+      for (var i = 0; i < maxEcCount; i += 1) {
+        for (var r = 0; r < rsBlocks.length; r += 1) {
+          if (i < ecdata[r].length) {
+            data[index] = ecdata[r][i];
+            index += 1;
+          }
+        }
+      }
+
+      return data;
+    };
+
+    var createData = function(typeNumber, errorCorrectionLevel, dataList) {
+
+      var rsBlocks = QRRSBlock.getRSBlocks(typeNumber, errorCorrectionLevel);
+
+      var buffer = qrBitBuffer();
+
+      for (var i = 0; i < dataList.length; i += 1) {
+        var data = dataList[i];
+        buffer.put(data.getMode(), 4);
+        buffer.put(data.getLength(), QRUtil.getLengthInBits(data.getMode(), typeNumber) );
+        data.write(buffer);
+      }
+
+      // calc num max data.
+      var totalDataCount = 0;
+      for (var i = 0; i < rsBlocks.length; i += 1) {
+        totalDataCount += rsBlocks[i].dataCount;
+      }
+
+      if (buffer.getLengthInBits() > totalDataCount * 8) {
+        throw 'code length overflow. ('
+          + buffer.getLengthInBits()
+          + '>'
+          + totalDataCount * 8
+          + ')';
+      }
+
+      // end code
+      if (buffer.getLengthInBits() + 4 <= totalDataCount * 8) {
+        buffer.put(0, 4);
+      }
+
+      // padding
+      while (buffer.getLengthInBits() % 8 != 0) {
+        buffer.putBit(false);
+      }
+
+      // padding
+      while (true) {
+
+        if (buffer.getLengthInBits() >= totalDataCount * 8) {
+          break;
+        }
+        buffer.put(PAD0, 8);
+
+        if (buffer.getLengthInBits() >= totalDataCount * 8) {
+          break;
+        }
+        buffer.put(PAD1, 8);
+      }
+
+      return createBytes(buffer, rsBlocks);
+    };
+
+    _this.addData = function(data, mode) {
+
+      mode = mode || 'Byte';
+
+      var newData = null;
+
+      switch(mode) {
+      case 'Numeric' :
+        newData = qrNumber(data);
+        break;
+      case 'Alphanumeric' :
+        newData = qrAlphaNum(data);
+        break;
+      case 'Byte' :
+        newData = qr8BitByte(data);
+        break;
+      case 'Kanji' :
+        newData = qrKanji(data);
+        break;
+      default :
+        throw 'mode:' + mode;
+      }
+
+      _dataList.push(newData);
+      _dataCache = null;
+    };
+
+    _this.isDark = function(row, col) {
+      if (row < 0 || _moduleCount <= row || col < 0 || _moduleCount <= col) {
+        throw row + ',' + col;
+      }
+      return _modules[row][col];
+    };
+
+    _this.getModuleCount = function() {
+      return _moduleCount;
+    };
+
+    _this.make = function() {
+      if (_typeNumber < 1) {
+        var typeNumber = 1;
+
+        for (; typeNumber < 40; typeNumber++) {
+          var rsBlocks = QRRSBlock.getRSBlocks(typeNumber, _errorCorrectionLevel);
+          var buffer = qrBitBuffer();
+
+          for (var i = 0; i < _dataList.length; i++) {
+            var data = _dataList[i];
+            buffer.put(data.getMode(), 4);
+            buffer.put(data.getLength(), QRUtil.getLengthInBits(data.getMode(), typeNumber) );
+            data.write(buffer);
+          }
+
+          var totalDataCount = 0;
+          for (var i = 0; i < rsBlocks.length; i++) {
+            totalDataCount += rsBlocks[i].dataCount;
+          }
+
+          if (buffer.getLengthInBits() <= totalDataCount * 8) {
+            break;
+          }
+        }
+
+        _typeNumber = typeNumber;
+      }
+
+      makeImpl(false, getBestMaskPattern() );
+    };
+
+    _this.createTableTag = function(cellSize, margin) {
+
+      cellSize = cellSize || 2;
+      margin = (typeof margin == 'undefined')? cellSize * 4 : margin;
+
+      var qrHtml = '';
+
+      qrHtml += '<table style="';
+      qrHtml += ' border-width: 0px; border-style: none;';
+      qrHtml += ' border-collapse: collapse;';
+      qrHtml += ' padding: 0px; margin: ' + margin + 'px;';
+      qrHtml += '">';
+      qrHtml += '<tbody>';
+
+      for (var r = 0; r < _this.getModuleCount(); r += 1) {
+
+        qrHtml += '<tr>';
+
+        for (var c = 0; c < _this.getModuleCount(); c += 1) {
+          qrHtml += '<td style="';
+          qrHtml += ' border-width: 0px; border-style: none;';
+          qrHtml += ' border-collapse: collapse;';
+          qrHtml += ' padding: 0px; margin: 0px;';
+          qrHtml += ' width: ' + cellSize + 'px;';
+          qrHtml += ' height: ' + cellSize + 'px;';
+          qrHtml += ' background-color: ';
+          qrHtml += _this.isDark(r, c)? '#000000' : '#ffffff';
+          qrHtml += ';';
+          qrHtml += '"/>';
+        }
+
+        qrHtml += '</tr>';
+      }
+
+      qrHtml += '</tbody>';
+      qrHtml += '</table>';
+
+      return qrHtml;
+    };
+
+    _this.createSvgTag = function(cellSize, margin, alt, title) {
+
+      var opts = {};
+      if (typeof arguments[0] == 'object') {
+        // Called by options.
+        opts = arguments[0];
+        // overwrite cellSize and margin.
+        cellSize = opts.cellSize;
+        margin = opts.margin;
+        alt = opts.alt;
+        title = opts.title;
+      }
+
+      cellSize = cellSize || 2;
+      margin = (typeof margin == 'undefined')? cellSize * 4 : margin;
+
+      // Compose alt property surrogate
+      alt = (typeof alt === 'string') ? {text: alt} : alt || {};
+      alt.text = alt.text || null;
+      alt.id = (alt.text) ? alt.id || 'qrcode-description' : null;
+
+      // Compose title property surrogate
+      title = (typeof title === 'string') ? {text: title} : title || {};
+      title.text = title.text || null;
+      title.id = (title.text) ? title.id || 'qrcode-title' : null;
+
+      var size = _this.getModuleCount() * cellSize + margin * 2;
+      var c, mc, r, mr, qrSvg='', rect;
+
+      rect = 'l' + cellSize + ',0 0,' + cellSize +
+        ' -' + cellSize + ',0 0,-' + cellSize + 'z ';
+
+      qrSvg += '<svg version="1.1" xmlns="http://www.w3.org/2000/svg"';
+      qrSvg += !opts.scalable ? ' width="' + size + 'px" height="' + size + 'px"' : '';
+      qrSvg += ' viewBox="0 0 ' + size + ' ' + size + '" ';
+      qrSvg += ' preserveAspectRatio="xMinYMin meet"';
+      qrSvg += (title.text || alt.text) ? ' role="img" aria-labelledby="' +
+          escapeXml([title.id, alt.id].join(' ').trim() ) + '"' : '';
+      qrSvg += '>';
+      qrSvg += (title.text) ? '<title id="' + escapeXml(title.id) + '">' +
+          escapeXml(title.text) + '</title>' : '';
+      qrSvg += (alt.text) ? '<description id="' + escapeXml(alt.id) + '">' +
+          escapeXml(alt.text) + '</description>' : '';
+      qrSvg += '<rect width="100%" height="100%" fill="white" cx="0" cy="0"/>';
+      qrSvg += '<path d="';
+
+      for (r = 0; r < _this.getModuleCount(); r += 1) {
+        mr = r * cellSize + margin;
+        for (c = 0; c < _this.getModuleCount(); c += 1) {
+          if (_this.isDark(r, c) ) {
+            mc = c*cellSize+margin;
+            qrSvg += 'M' + mc + ',' + mr + rect;
+          }
+        }
+      }
+
+      qrSvg += '" stroke="transparent" fill="black"/>';
+      qrSvg += '</svg>';
+
+      return qrSvg;
+    };
+
+    _this.createDataURL = function(cellSize, margin) {
+
+      cellSize = cellSize || 2;
+      margin = (typeof margin == 'undefined')? cellSize * 4 : margin;
+
+      var size = _this.getModuleCount() * cellSize + margin * 2;
+      var min = margin;
+      var max = size - margin;
+
+      return createDataURL(size, size, function(x, y) {
+        if (min <= x && x < max && min <= y && y < max) {
+          var c = Math.floor( (x - min) / cellSize);
+          var r = Math.floor( (y - min) / cellSize);
+          return _this.isDark(r, c)? 0 : 1;
+        } else {
+          return 1;
+        }
+      } );
+    };
+
+    _this.createImgTag = function(cellSize, margin, alt) {
+
+      cellSize = cellSize || 2;
+      margin = (typeof margin == 'undefined')? cellSize * 4 : margin;
+
+      var size = _this.getModuleCount() * cellSize + margin * 2;
+
+      var img = '';
+      img += '<img';
+      img += '\u0020src="';
+      img += _this.createDataURL(cellSize, margin);
+      img += '"';
+      img += '\u0020width="';
+      img += size;
+      img += '"';
+      img += '\u0020height="';
+      img += size;
+      img += '"';
+      if (alt) {
+        img += '\u0020alt="';
+        img += escapeXml(alt);
+        img += '"';
+      }
+      img += '/>';
+
+      return img;
+    };
+
+    var escapeXml = function(s) {
+      var escaped = '';
+      for (var i = 0; i < s.length; i += 1) {
+        var c = s.charAt(i);
+        switch(c) {
+        case '<': escaped += '&lt;'; break;
+        case '>': escaped += '&gt;'; break;
+        case '&': escaped += '&amp;'; break;
+        case '"': escaped += '&quot;'; break;
+        default : escaped += c; break;
+        }
+      }
+      return escaped;
+    };
+
+    var _createHalfASCII = function(margin) {
+      var cellSize = 1;
+      margin = (typeof margin == 'undefined')? cellSize * 2 : margin;
+
+      var size = _this.getModuleCount() * cellSize + margin * 2;
+      var min = margin;
+      var max = size - margin;
+
+      var y, x, r1, r2, p;
+
+      var blocks = {
+        '██': '█',
+        '█ ': '▀',
+        ' █': '▄',
+        '  ': ' '
+      };
+
+      var blocksLastLineNoMargin = {
+        '██': '▀',
+        '█ ': '▀',
+        ' █': ' ',
+        '  ': ' '
+      };
+
+      var ascii = '';
+      for (y = 0; y < size; y += 2) {
+        r1 = Math.floor((y - min) / cellSize);
+        r2 = Math.floor((y + 1 - min) / cellSize);
+        for (x = 0; x < size; x += 1) {
+          p = '█';
+
+          if (min <= x && x < max && min <= y && y < max && _this.isDark(r1, Math.floor((x - min) / cellSize))) {
+            p = ' ';
+          }
+
+          if (min <= x && x < max && min <= y+1 && y+1 < max && _this.isDark(r2, Math.floor((x - min) / cellSize))) {
+            p += ' ';
+          }
+          else {
+            p += '█';
+          }
+
+          // Output 2 characters per pixel, to create full square. 1 character per pixels gives only half width of square.
+          ascii += (margin < 1 && y+1 >= max) ? blocksLastLineNoMargin[p] : blocks[p];
+        }
+
+        ascii += '\n';
+      }
+
+      if (size % 2 && margin > 0) {
+        return ascii.substring(0, ascii.length - size - 1) + Array(size+1).join('▀');
+      }
+
+      return ascii.substring(0, ascii.length-1);
+    };
+
+    _this.createASCII = function(cellSize, margin) {
+      cellSize = cellSize || 1;
+
+      if (cellSize < 2) {
+        return _createHalfASCII(margin);
+      }
+
+      cellSize -= 1;
+      margin = (typeof margin == 'undefined')? cellSize * 2 : margin;
+
+      var size = _this.getModuleCount() * cellSize + margin * 2;
+      var min = margin;
+      var max = size - margin;
+
+      var y, x, r, p;
+
+      var white = Array(cellSize+1).join('██');
+      var black = Array(cellSize+1).join('  ');
+
+      var ascii = '';
+      var line = '';
+      for (y = 0; y < size; y += 1) {
+        r = Math.floor( (y - min) / cellSize);
+        line = '';
+        for (x = 0; x < size; x += 1) {
+          p = 1;
+
+          if (min <= x && x < max && min <= y && y < max && _this.isDark(r, Math.floor((x - min) / cellSize))) {
+            p = 0;
+          }
+
+          // Output 2 characters per pixel, to create full square. 1 character per pixels gives only half width of square.
+          line += p ? white : black;
+        }
+
+        for (r = 0; r < cellSize; r += 1) {
+          ascii += line + '\n';
+        }
+      }
+
+      return ascii.substring(0, ascii.length-1);
+    };
+
+    _this.renderTo2dContext = function(context, cellSize) {
+      cellSize = cellSize || 2;
+      var length = _this.getModuleCount();
+      for (var row = 0; row < length; row++) {
+        for (var col = 0; col < length; col++) {
+          context.fillStyle = _this.isDark(row, col) ? 'black' : 'white';
+          context.fillRect(col * cellSize, row * cellSize, cellSize, cellSize);
+        }
+      }
+    }
+
+    return _this;
+  };
+
+  //---------------------------------------------------------------------
+  // qrcode.stringToBytes
+  //---------------------------------------------------------------------
+
+  qrcode.stringToBytesFuncs = {
+    'default' : function(s) {
+      var bytes = [];
+      for (var i = 0; i < s.length; i += 1) {
+        var c = s.charCodeAt(i);
+        bytes.push(c & 0xff);
+      }
+      return bytes;
+    }
+  };
+
+  qrcode.stringToBytes = qrcode.stringToBytesFuncs['default'];
+
+  //---------------------------------------------------------------------
+  // qrcode.createStringToBytes
+  //---------------------------------------------------------------------
+
+  /**
+   * @param unicodeData base64 string of byte array.
+   * [16bit Unicode],[16bit Bytes], ...
+   * @param numChars
+   */
+  qrcode.createStringToBytes = function(unicodeData, numChars) {
+
+    // create conversion map.
+
+    var unicodeMap = function() {
+
+      var bin = base64DecodeInputStream(unicodeData);
+      var read = function() {
+        var b = bin.read();
+        if (b == -1) throw 'eof';
+        return b;
+      };
+
+      var count = 0;
+      var unicodeMap = {};
+      while (true) {
+        var b0 = bin.read();
+        if (b0 == -1) break;
+        var b1 = read();
+        var b2 = read();
+        var b3 = read();
+        var k = String.fromCharCode( (b0 << 8) | b1);
+        var v = (b2 << 8) | b3;
+        unicodeMap[k] = v;
+        count += 1;
+      }
+      if (count != numChars) {
+        throw count + ' != ' + numChars;
+      }
+
+      return unicodeMap;
+    }();
+
+    var unknownChar = '?'.charCodeAt(0);
+
+    return function(s) {
+      var bytes = [];
+      for (var i = 0; i < s.length; i += 1) {
+        var c = s.charCodeAt(i);
+        if (c < 128) {
+          bytes.push(c);
+        } else {
+          var b = unicodeMap[s.charAt(i)];
+          if (typeof b == 'number') {
+            if ( (b & 0xff) == b) {
+              // 1byte
+              bytes.push(b);
+            } else {
+              // 2bytes
+              bytes.push(b >>> 8);
+              bytes.push(b & 0xff);
+            }
+          } else {
+            bytes.push(unknownChar);
+          }
+        }
+      }
+      return bytes;
+    };
+  };
+
+  //---------------------------------------------------------------------
+  // QRMode
+  //---------------------------------------------------------------------
+
+  var QRMode = {
+    MODE_NUMBER :    1 << 0,
+    MODE_ALPHA_NUM : 1 << 1,
+    MODE_8BIT_BYTE : 1 << 2,
+    MODE_KANJI :     1 << 3
+  };
+
+  //---------------------------------------------------------------------
+  // QRErrorCorrectionLevel
+  //---------------------------------------------------------------------
+
+  var QRErrorCorrectionLevel = {
+    L : 1,
+    M : 0,
+    Q : 3,
+    H : 2
+  };
+
+  //---------------------------------------------------------------------
+  // QRMaskPattern
+  //---------------------------------------------------------------------
+
+  var QRMaskPattern = {
+    PATTERN000 : 0,
+    PATTERN001 : 1,
+    PATTERN010 : 2,
+    PATTERN011 : 3,
+    PATTERN100 : 4,
+    PATTERN101 : 5,
+    PATTERN110 : 6,
+    PATTERN111 : 7
+  };
+
+  //---------------------------------------------------------------------
+  // QRUtil
+  //---------------------------------------------------------------------
+
+  var QRUtil = function() {
+
+    var PATTERN_POSITION_TABLE = [
+      [],
+      [6, 18],
+      [6, 22],
+      [6, 26],
+      [6, 30],
+      [6, 34],
+      [6, 22, 38],
+      [6, 24, 42],
+      [6, 26, 46],
+      [6, 28, 50],
+      [6, 30, 54],
+      [6, 32, 58],
+      [6, 34, 62],
+      [6, 26, 46, 66],
+      [6, 26, 48, 70],
+      [6, 26, 50, 74],
+      [6, 30, 54, 78],
+      [6, 30, 56, 82],
+      [6, 30, 58, 86],
+      [6, 34, 62, 90],
+      [6, 28, 50, 72, 94],
+      [6, 26, 50, 74, 98],
+      [6, 30, 54, 78, 102],
+      [6, 28, 54, 80, 106],
+      [6, 32, 58, 84, 110],
+      [6, 30, 58, 86, 114],
+      [6, 34, 62, 90, 118],
+      [6, 26, 50, 74, 98, 122],
+      [6, 30, 54, 78, 102, 126],
+      [6, 26, 52, 78, 104, 130],
+      [6, 30, 56, 82, 108, 134],
+      [6, 34, 60, 86, 112, 138],
+      [6, 30, 58, 86, 114, 142],
+      [6, 34, 62, 90, 118, 146],
+      [6, 30, 54, 78, 102, 126, 150],
+      [6, 24, 50, 76, 102, 128, 154],
+      [6, 28, 54, 80, 106, 132, 158],
+      [6, 32, 58, 84, 110, 136, 162],
+      [6, 26, 54, 82, 110, 138, 166],
+      [6, 30, 58, 86, 114, 142, 170]
+    ];
+    var G15 = (1 << 10) | (1 << 8) | (1 << 5) | (1 << 4) | (1 << 2) | (1 << 1) | (1 << 0);
+    var G18 = (1 << 12) | (1 << 11) | (1 << 10) | (1 << 9) | (1 << 8) | (1 << 5) | (1 << 2) | (1 << 0);
+    var G15_MASK = (1 << 14) | (1 << 12) | (1 << 10) | (1 << 4) | (1 << 1);
+
+    var _this = {};
+
+    var getBCHDigit = function(data) {
+      var digit = 0;
+      while (data != 0) {
+        digit += 1;
+        data >>>= 1;
+      }
+      return digit;
+    };
+
+    _this.getBCHTypeInfo = function(data) {
+      var d = data << 10;
+      while (getBCHDigit(d) - getBCHDigit(G15) >= 0) {
+        d ^= (G15 << (getBCHDigit(d) - getBCHDigit(G15) ) );
+      }
+      return ( (data << 10) | d) ^ G15_MASK;
+    };
+
+    _this.getBCHTypeNumber = function(data) {
+      var d = data << 12;
+      while (getBCHDigit(d) - getBCHDigit(G18) >= 0) {
+        d ^= (G18 << (getBCHDigit(d) - getBCHDigit(G18) ) );
+      }
+      return (data << 12) | d;
+    };
+
+    _this.getPatternPosition = function(typeNumber) {
+      return PATTERN_POSITION_TABLE[typeNumber - 1];
+    };
+
+    _this.getMaskFunction = function(maskPattern) {
+
+      switch (maskPattern) {
+
+      case QRMaskPattern.PATTERN000 :
+        return function(i, j) { return (i + j) % 2 == 0; };
+      case QRMaskPattern.PATTERN001 :
+        return function(i, j) { return i % 2 == 0; };
+      case QRMaskPattern.PATTERN010 :
+        return function(i, j) { return j % 3 == 0; };
+      case QRMaskPattern.PATTERN011 :
+        return function(i, j) { return (i + j) % 3 == 0; };
+      case QRMaskPattern.PATTERN100 :
+        return function(i, j) { return (Math.floor(i / 2) + Math.floor(j / 3) ) % 2 == 0; };
+      case QRMaskPattern.PATTERN101 :
+        return function(i, j) { return (i * j) % 2 + (i * j) % 3 == 0; };
+      case QRMaskPattern.PATTERN110 :
+        return function(i, j) { return ( (i * j) % 2 + (i * j) % 3) % 2 == 0; };
+      case QRMaskPattern.PATTERN111 :
+        return function(i, j) { return ( (i * j) % 3 + (i + j) % 2) % 2 == 0; };
+
+      default :
+        throw 'bad maskPattern:' + maskPattern;
+      }
+    };
+
+    _this.getErrorCorrectPolynomial = function(errorCorrectLength) {
+      var a = qrPolynomial([1], 0);
+      for (var i = 0; i < errorCorrectLength; i += 1) {
+        a = a.multiply(qrPolynomial([1, QRMath.gexp(i)], 0) );
+      }
+      return a;
+    };
+
+    _this.getLengthInBits = function(mode, type) {
+
+      if (1 <= type && type < 10) {
+
+        // 1 - 9
+
+        switch(mode) {
+        case QRMode.MODE_NUMBER    : return 10;
+        case QRMode.MODE_ALPHA_NUM : return 9;
+        case QRMode.MODE_8BIT_BYTE : return 8;
+        case QRMode.MODE_KANJI     : return 8;
+        default :
+          throw 'mode:' + mode;
+        }
+
+      } else if (type < 27) {
+
+        // 10 - 26
+
+        switch(mode) {
+        case QRMode.MODE_NUMBER    : return 12;
+        case QRMode.MODE_ALPHA_NUM : return 11;
+        case QRMode.MODE_8BIT_BYTE : return 16;
+        case QRMode.MODE_KANJI     : return 10;
+        default :
+          throw 'mode:' + mode;
+        }
+
+      } else if (type < 41) {
+
+        // 27 - 40
+
+        switch(mode) {
+        case QRMode.MODE_NUMBER    : return 14;
+        case QRMode.MODE_ALPHA_NUM : return 13;
+        case QRMode.MODE_8BIT_BYTE : return 16;
+        case QRMode.MODE_KANJI     : return 12;
+        default :
+          throw 'mode:' + mode;
+        }
+
+      } else {
+        throw 'type:' + type;
+      }
+    };
+
+    _this.getLostPoint = function(qrcode) {
+
+      var moduleCount = qrcode.getModuleCount();
+
+      var lostPoint = 0;
+
+      // LEVEL1
+
+      for (var row = 0; row < moduleCount; row += 1) {
+        for (var col = 0; col < moduleCount; col += 1) {
+
+          var sameCount = 0;
+          var dark = qrcode.isDark(row, col);
+
+          for (var r = -1; r <= 1; r += 1) {
+
+            if (row + r < 0 || moduleCount <= row + r) {
+              continue;
+            }
+
+            for (var c = -1; c <= 1; c += 1) {
+
+              if (col + c < 0 || moduleCount <= col + c) {
+                continue;
+              }
+
+              if (r == 0 && c == 0) {
+                continue;
+              }
+
+              if (dark == qrcode.isDark(row + r, col + c) ) {
+                sameCount += 1;
+              }
+            }
+          }
+
+          if (sameCount > 5) {
+            lostPoint += (3 + sameCount - 5);
+          }
+        }
+      };
+
+      // LEVEL2
+
+      for (var row = 0; row < moduleCount - 1; row += 1) {
+        for (var col = 0; col < moduleCount - 1; col += 1) {
+          var count = 0;
+          if (qrcode.isDark(row, col) ) count += 1;
+          if (qrcode.isDark(row + 1, col) ) count += 1;
+          if (qrcode.isDark(row, col + 1) ) count += 1;
+          if (qrcode.isDark(row + 1, col + 1) ) count += 1;
+          if (count == 0 || count == 4) {
+            lostPoint += 3;
+          }
+        }
+      }
+
+      // LEVEL3
+
+      for (var row = 0; row < moduleCount; row += 1) {
+        for (var col = 0; col < moduleCount - 6; col += 1) {
+          if (qrcode.isDark(row, col)
+              && !qrcode.isDark(row, col + 1)
+              &&  qrcode.isDark(row, col + 2)
+              &&  qrcode.isDark(row, col + 3)
+              &&  qrcode.isDark(row, col + 4)
+              && !qrcode.isDark(row, col + 5)
+              &&  qrcode.isDark(row, col + 6) ) {
+            lostPoint += 40;
+          }
+        }
+      }
+
+      for (var col = 0; col < moduleCount; col += 1) {
+        for (var row = 0; row < moduleCount - 6; row += 1) {
+          if (qrcode.isDark(row, col)
+              && !qrcode.isDark(row + 1, col)
+              &&  qrcode.isDark(row + 2, col)
+              &&  qrcode.isDark(row + 3, col)
+              &&  qrcode.isDark(row + 4, col)
+              && !qrcode.isDark(row + 5, col)
+              &&  qrcode.isDark(row + 6, col) ) {
+            lostPoint += 40;
+          }
+        }
+      }
+
+      // LEVEL4
+
+      var darkCount = 0;
+
+      for (var col = 0; col < moduleCount; col += 1) {
+        for (var row = 0; row < moduleCount; row += 1) {
+          if (qrcode.isDark(row, col) ) {
+            darkCount += 1;
+          }
+        }
+      }
+
+      var ratio = Math.abs(100 * darkCount / moduleCount / moduleCount - 50) / 5;
+      lostPoint += ratio * 10;
+
+      return lostPoint;
+    };
+
+    return _this;
+  }();
+
+  //---------------------------------------------------------------------
+  // QRMath
+  //---------------------------------------------------------------------
+
+  var QRMath = function() {
+
+    var EXP_TABLE = new Array(256);
+    var LOG_TABLE = new Array(256);
+
+    // initialize tables
+    for (var i = 0; i < 8; i += 1) {
+      EXP_TABLE[i] = 1 << i;
+    }
+    for (var i = 8; i < 256; i += 1) {
+      EXP_TABLE[i] = EXP_TABLE[i - 4]
+        ^ EXP_TABLE[i - 5]
+        ^ EXP_TABLE[i - 6]
+        ^ EXP_TABLE[i - 8];
+    }
+    for (var i = 0; i < 255; i += 1) {
+      LOG_TABLE[EXP_TABLE[i] ] = i;
+    }
+
+    var _this = {};
+
+    _this.glog = function(n) {
+
+      if (n < 1) {
+        throw 'glog(' + n + ')';
+      }
+
+      return LOG_TABLE[n];
+    };
+
+    _this.gexp = function(n) {
+
+      while (n < 0) {
+        n += 255;
+      }
+
+      while (n >= 256) {
+        n -= 255;
+      }
+
+      return EXP_TABLE[n];
+    };
+
+    return _this;
+  }();
+
+  //---------------------------------------------------------------------
+  // qrPolynomial
+  //---------------------------------------------------------------------
+
+  function qrPolynomial(num, shift) {
+
+    if (typeof num.length == 'undefined') {
+      throw num.length + '/' + shift;
+    }
+
+    var _num = function() {
+      var offset = 0;
+      while (offset < num.length && num[offset] == 0) {
+        offset += 1;
+      }
+      var _num = new Array(num.length - offset + shift);
+      for (var i = 0; i < num.length - offset; i += 1) {
+        _num[i] = num[i + offset];
+      }
+      return _num;
+    }();
+
+    var _this = {};
+
+    _this.getAt = function(index) {
+      return _num[index];
+    };
+
+    _this.getLength = function() {
+      return _num.length;
+    };
+
+    _this.multiply = function(e) {
+
+      var num = new Array(_this.getLength() + e.getLength() - 1);
+
+      for (var i = 0; i < _this.getLength(); i += 1) {
+        for (var j = 0; j < e.getLength(); j += 1) {
+          num[i + j] ^= QRMath.gexp(QRMath.glog(_this.getAt(i) ) + QRMath.glog(e.getAt(j) ) );
+        }
+      }
+
+      return qrPolynomial(num, 0);
+    };
+
+    _this.mod = function(e) {
+
+      if (_this.getLength() - e.getLength() < 0) {
+        return _this;
+      }
+
+      var ratio = QRMath.glog(_this.getAt(0) ) - QRMath.glog(e.getAt(0) );
+
+      var num = new Array(_this.getLength() );
+      for (var i = 0; i < _this.getLength(); i += 1) {
+        num[i] = _this.getAt(i);
+      }
+
+      for (var i = 0; i < e.getLength(); i += 1) {
+        num[i] ^= QRMath.gexp(QRMath.glog(e.getAt(i) ) + ratio);
+      }
+
+      // recursive call
+      return qrPolynomial(num, 0).mod(e);
+    };
+
+    return _this;
+  };
+
+  //---------------------------------------------------------------------
+  // QRRSBlock
+  //---------------------------------------------------------------------
+
+  var QRRSBlock = function() {
+
+    var RS_BLOCK_TABLE = [
+
+      // L
+      // M
+      // Q
+      // H
+
+      // 1
+      [1, 26, 19],
+      [1, 26, 16],
+      [1, 26, 13],
+      [1, 26, 9],
+
+      // 2
+      [1, 44, 34],
+      [1, 44, 28],
+      [1, 44, 22],
+      [1, 44, 16],
+
+      // 3
+      [1, 70, 55],
+      [1, 70, 44],
+      [2, 35, 17],
+      [2, 35, 13],
+
+      // 4
+      [1, 100, 80],
+      [2, 50, 32],
+      [2, 50, 24],
+      [4, 25, 9],
+
+      // 5
+      [1, 134, 108],
+      [2, 67, 43],
+      [2, 33, 15, 2, 34, 16],
+      [2, 33, 11, 2, 34, 12],
+
+      // 6
+      [2, 86, 68],
+      [4, 43, 27],
+      [4, 43, 19],
+      [4, 43, 15],
+
+      // 7
+      [2, 98, 78],
+      [4, 49, 31],
+      [2, 32, 14, 4, 33, 15],
+      [4, 39, 13, 1, 40, 14],
+
+      // 8
+      [2, 121, 97],
+      [2, 60, 38, 2, 61, 39],
+      [4, 40, 18, 2, 41, 19],
+      [4, 40, 14, 2, 41, 15],
+
+      // 9
+      [2, 146, 116],
+      [3, 58, 36, 2, 59, 37],
+      [4, 36, 16, 4, 37, 17],
+      [4, 36, 12, 4, 37, 13],
+
+      // 10
+      [2, 86, 68, 2, 87, 69],
+      [4, 69, 43, 1, 70, 44],
+      [6, 43, 19, 2, 44, 20],
+      [6, 43, 15, 2, 44, 16],
+
+      // 11
+      [4, 101, 81],
+      [1, 80, 50, 4, 81, 51],
+      [4, 50, 22, 4, 51, 23],
+      [3, 36, 12, 8, 37, 13],
+
+      // 12
+      [2, 116, 92, 2, 117, 93],
+      [6, 58, 36, 2, 59, 37],
+      [4, 46, 20, 6, 47, 21],
+      [7, 42, 14, 4, 43, 15],
+
+      // 13
+      [4, 133, 107],
+      [8, 59, 37, 1, 60, 38],
+      [8, 44, 20, 4, 45, 21],
+      [12, 33, 11, 4, 34, 12],
+
+      // 14
+      [3, 145, 115, 1, 146, 116],
+      [4, 64, 40, 5, 65, 41],
+      [11, 36, 16, 5, 37, 17],
+      [11, 36, 12, 5, 37, 13],
+
+      // 15
+      [5, 109, 87, 1, 110, 88],
+      [5, 65, 41, 5, 66, 42],
+      [5, 54, 24, 7, 55, 25],
+      [11, 36, 12, 7, 37, 13],
+
+      // 16
+      [5, 122, 98, 1, 123, 99],
+      [7, 73, 45, 3, 74, 46],
+      [15, 43, 19, 2, 44, 20],
+      [3, 45, 15, 13, 46, 16],
+
+      // 17
+      [1, 135, 107, 5, 136, 108],
+      [10, 74, 46, 1, 75, 47],
+      [1, 50, 22, 15, 51, 23],
+      [2, 42, 14, 17, 43, 15],
+
+      // 18
+      [5, 150, 120, 1, 151, 121],
+      [9, 69, 43, 4, 70, 44],
+      [17, 50, 22, 1, 51, 23],
+      [2, 42, 14, 19, 43, 15],
+
+      // 19
+      [3, 141, 113, 4, 142, 114],
+      [3, 70, 44, 11, 71, 45],
+      [17, 47, 21, 4, 48, 22],
+      [9, 39, 13, 16, 40, 14],
+
+      // 20
+      [3, 135, 107, 5, 136, 108],
+      [3, 67, 41, 13, 68, 42],
+      [15, 54, 24, 5, 55, 25],
+      [15, 43, 15, 10, 44, 16],
+
+      // 21
+      [4, 144, 116, 4, 145, 117],
+      [17, 68, 42],
+      [17, 50, 22, 6, 51, 23],
+      [19, 46, 16, 6, 47, 17],
+
+      // 22
+      [2, 139, 111, 7, 140, 112],
+      [17, 74, 46],
+      [7, 54, 24, 16, 55, 25],
+      [34, 37, 13],
+
+      // 23
+      [4, 151, 121, 5, 152, 122],
+      [4, 75, 47, 14, 76, 48],
+      [11, 54, 24, 14, 55, 25],
+      [16, 45, 15, 14, 46, 16],
+
+      // 24
+      [6, 147, 117, 4, 148, 118],
+      [6, 73, 45, 14, 74, 46],
+      [11, 54, 24, 16, 55, 25],
+      [30, 46, 16, 2, 47, 17],
+
+      // 25
+      [8, 132, 106, 4, 133, 107],
+      [8, 75, 47, 13, 76, 48],
+      [7, 54, 24, 22, 55, 25],
+      [22, 45, 15, 13, 46, 16],
+
+      // 26
+      [10, 142, 114, 2, 143, 115],
+      [19, 74, 46, 4, 75, 47],
+      [28, 50, 22, 6, 51, 23],
+      [33, 46, 16, 4, 47, 17],
+
+      // 27
+      [8, 152, 122, 4, 153, 123],
+      [22, 73, 45, 3, 74, 46],
+      [8, 53, 23, 26, 54, 24],
+      [12, 45, 15, 28, 46, 16],
+
+      // 28
+      [3, 147, 117, 10, 148, 118],
+      [3, 73, 45, 23, 74, 46],
+      [4, 54, 24, 31, 55, 25],
+      [11, 45, 15, 31, 46, 16],
+
+      // 29
+      [7, 146, 116, 7, 147, 117],
+      [21, 73, 45, 7, 74, 46],
+      [1, 53, 23, 37, 54, 24],
+      [19, 45, 15, 26, 46, 16],
+
+      // 30
+      [5, 145, 115, 10, 146, 116],
+      [19, 75, 47, 10, 76, 48],
+      [15, 54, 24, 25, 55, 25],
+      [23, 45, 15, 25, 46, 16],
+
+      // 31
+      [13, 145, 115, 3, 146, 116],
+      [2, 74, 46, 29, 75, 47],
+      [42, 54, 24, 1, 55, 25],
+      [23, 45, 15, 28, 46, 16],
+
+      // 32
+      [17, 145, 115],
+      [10, 74, 46, 23, 75, 47],
+      [10, 54, 24, 35, 55, 25],
+      [19, 45, 15, 35, 46, 16],
+
+      // 33
+      [17, 145, 115, 1, 146, 116],
+      [14, 74, 46, 21, 75, 47],
+      [29, 54, 24, 19, 55, 25],
+      [11, 45, 15, 46, 46, 16],
+
+      // 34
+      [13, 145, 115, 6, 146, 116],
+      [14, 74, 46, 23, 75, 47],
+      [44, 54, 24, 7, 55, 25],
+      [59, 46, 16, 1, 47, 17],
+
+      // 35
+      [12, 151, 121, 7, 152, 122],
+      [12, 75, 47, 26, 76, 48],
+      [39, 54, 24, 14, 55, 25],
+      [22, 45, 15, 41, 46, 16],
+
+      // 36
+      [6, 151, 121, 14, 152, 122],
+      [6, 75, 47, 34, 76, 48],
+      [46, 54, 24, 10, 55, 25],
+      [2, 45, 15, 64, 46, 16],
+
+      // 37
+      [17, 152, 122, 4, 153, 123],
+      [29, 74, 46, 14, 75, 47],
+      [49, 54, 24, 10, 55, 25],
+      [24, 45, 15, 46, 46, 16],
+
+      // 38
+      [4, 152, 122, 18, 153, 123],
+      [13, 74, 46, 32, 75, 47],
+      [48, 54, 24, 14, 55, 25],
+      [42, 45, 15, 32, 46, 16],
+
+      // 39
+      [20, 147, 117, 4, 148, 118],
+      [40, 75, 47, 7, 76, 48],
+      [43, 54, 24, 22, 55, 25],
+      [10, 45, 15, 67, 46, 16],
+
+      // 40
+      [19, 148, 118, 6, 149, 119],
+      [18, 75, 47, 31, 76, 48],
+      [34, 54, 24, 34, 55, 25],
+      [20, 45, 15, 61, 46, 16]
+    ];
+
+    var qrRSBlock = function(totalCount, dataCount) {
+      var _this = {};
+      _this.totalCount = totalCount;
+      _this.dataCount = dataCount;
+      return _this;
+    };
+
+    var _this = {};
+
+    var getRsBlockTable = function(typeNumber, errorCorrectionLevel) {
+
+      switch(errorCorrectionLevel) {
+      case QRErrorCorrectionLevel.L :
+        return RS_BLOCK_TABLE[(typeNumber - 1) * 4 + 0];
+      case QRErrorCorrectionLevel.M :
+        return RS_BLOCK_TABLE[(typeNumber - 1) * 4 + 1];
+      case QRErrorCorrectionLevel.Q :
+        return RS_BLOCK_TABLE[(typeNumber - 1) * 4 + 2];
+      case QRErrorCorrectionLevel.H :
+        return RS_BLOCK_TABLE[(typeNumber - 1) * 4 + 3];
+      default :
+        return undefined;
+      }
+    };
+
+    _this.getRSBlocks = function(typeNumber, errorCorrectionLevel) {
+
+      var rsBlock = getRsBlockTable(typeNumber, errorCorrectionLevel);
+
+      if (typeof rsBlock == 'undefined') {
+        throw 'bad rs block @ typeNumber:' + typeNumber +
+            '/errorCorrectionLevel:' + errorCorrectionLevel;
+      }
+
+      var length = rsBlock.length / 3;
+
+      var list = [];
+
+      for (var i = 0; i < length; i += 1) {
+
+        var count = rsBlock[i * 3 + 0];
+        var totalCount = rsBlock[i * 3 + 1];
+        var dataCount = rsBlock[i * 3 + 2];
+
+        for (var j = 0; j < count; j += 1) {
+          list.push(qrRSBlock(totalCount, dataCount) );
+        }
+      }
+
+      return list;
+    };
+
+    return _this;
+  }();
+
+  //---------------------------------------------------------------------
+  // qrBitBuffer
+  //---------------------------------------------------------------------
+
+  var qrBitBuffer = function() {
+
+    var _buffer = [];
+    var _length = 0;
+
+    var _this = {};
+
+    _this.getBuffer = function() {
+      return _buffer;
+    };
+
+    _this.getAt = function(index) {
+      var bufIndex = Math.floor(index / 8);
+      return ( (_buffer[bufIndex] >>> (7 - index % 8) ) & 1) == 1;
+    };
+
+    _this.put = function(num, length) {
+      for (var i = 0; i < length; i += 1) {
+        _this.putBit( ( (num >>> (length - i - 1) ) & 1) == 1);
+      }
+    };
+
+    _this.getLengthInBits = function() {
+      return _length;
+    };
+
+    _this.putBit = function(bit) {
+
+      var bufIndex = Math.floor(_length / 8);
+      if (_buffer.length <= bufIndex) {
+        _buffer.push(0);
+      }
+
+      if (bit) {
+        _buffer[bufIndex] |= (0x80 >>> (_length % 8) );
+      }
+
+      _length += 1;
+    };
+
+    return _this;
+  };
+
+  //---------------------------------------------------------------------
+  // qrNumber
+  //---------------------------------------------------------------------
+
+  var qrNumber = function(data) {
+
+    var _mode = QRMode.MODE_NUMBER;
+    var _data = data;
+
+    var _this = {};
+
+    _this.getMode = function() {
+      return _mode;
+    };
+
+    _this.getLength = function(buffer) {
+      return _data.length;
+    };
+
+    _this.write = function(buffer) {
+
+      var data = _data;
+
+      var i = 0;
+
+      while (i + 2 < data.length) {
+        buffer.put(strToNum(data.substring(i, i + 3) ), 10);
+        i += 3;
+      }
+
+      if (i < data.length) {
+        if (data.length - i == 1) {
+          buffer.put(strToNum(data.substring(i, i + 1) ), 4);
+        } else if (data.length - i == 2) {
+          buffer.put(strToNum(data.substring(i, i + 2) ), 7);
+        }
+      }
+    };
+
+    var strToNum = function(s) {
+      var num = 0;
+      for (var i = 0; i < s.length; i += 1) {
+        num = num * 10 + chatToNum(s.charAt(i) );
+      }
+      return num;
+    };
+
+    var chatToNum = function(c) {
+      if ('0' <= c && c <= '9') {
+        return c.charCodeAt(0) - '0'.charCodeAt(0);
+      }
+      throw 'illegal char :' + c;
+    };
+
+    return _this;
+  };
+
+  //---------------------------------------------------------------------
+  // qrAlphaNum
+  //---------------------------------------------------------------------
+
+  var qrAlphaNum = function(data) {
+
+    var _mode = QRMode.MODE_ALPHA_NUM;
+    var _data = data;
+
+    var _this = {};
+
+    _this.getMode = function() {
+      return _mode;
+    };
+
+    _this.getLength = function(buffer) {
+      return _data.length;
+    };
+
+    _this.write = function(buffer) {
+
+      var s = _data;
+
+      var i = 0;
+
+      while (i + 1 < s.length) {
+        buffer.put(
+          getCode(s.charAt(i) ) * 45 +
+          getCode(s.charAt(i + 1) ), 11);
+        i += 2;
+      }
+
+      if (i < s.length) {
+        buffer.put(getCode(s.charAt(i) ), 6);
+      }
+    };
+
+    var getCode = function(c) {
+
+      if ('0' <= c && c <= '9') {
+        return c.charCodeAt(0) - '0'.charCodeAt(0);
+      } else if ('A' <= c && c <= 'Z') {
+        return c.charCodeAt(0) - 'A'.charCodeAt(0) + 10;
+      } else {
+        switch (c) {
+        case ' ' : return 36;
+        case '$' : return 37;
+        case '%' : return 38;
+        case '*' : return 39;
+        case '+' : return 40;
+        case '-' : return 41;
+        case '.' : return 42;
+        case '/' : return 43;
+        case ':' : return 44;
+        default :
+          throw 'illegal char :' + c;
+        }
+      }
+    };
+
+    return _this;
+  };
+
+  //---------------------------------------------------------------------
+  // qr8BitByte
+  //---------------------------------------------------------------------
+
+  var qr8BitByte = function(data) {
+
+    var _mode = QRMode.MODE_8BIT_BYTE;
+    var _data = data;
+    var _bytes = qrcode.stringToBytes(data);
+
+    var _this = {};
+
+    _this.getMode = function() {
+      return _mode;
+    };
+
+    _this.getLength = function(buffer) {
+      return _bytes.length;
+    };
+
+    _this.write = function(buffer) {
+      for (var i = 0; i < _bytes.length; i += 1) {
+        buffer.put(_bytes[i], 8);
+      }
+    };
+
+    return _this;
+  };
+
+  //---------------------------------------------------------------------
+  // qrKanji
+  //---------------------------------------------------------------------
+
+  var qrKanji = function(data) {
+
+    var _mode = QRMode.MODE_KANJI;
+    var _data = data;
+
+    var stringToBytes = qrcode.stringToBytesFuncs['SJIS'];
+    if (!stringToBytes) {
+      throw 'sjis not supported.';
+    }
+    !function(c, code) {
+      // self test for sjis support.
+      var test = stringToBytes(c);
+      if (test.length != 2 || ( (test[0] << 8) | test[1]) != code) {
+        throw 'sjis not supported.';
+      }
+    }('\u53cb', 0x9746);
+
+    var _bytes = stringToBytes(data);
+
+    var _this = {};
+
+    _this.getMode = function() {
+      return _mode;
+    };
+
+    _this.getLength = function(buffer) {
+      return ~~(_bytes.length / 2);
+    };
+
+    _this.write = function(buffer) {
+
+      var data = _bytes;
+
+      var i = 0;
+
+      while (i + 1 < data.length) {
+
+        var c = ( (0xff & data[i]) << 8) | (0xff & data[i + 1]);
+
+        if (0x8140 <= c && c <= 0x9FFC) {
+          c -= 0x8140;
+        } else if (0xE040 <= c && c <= 0xEBBF) {
+          c -= 0xC140;
+        } else {
+          throw 'illegal char at ' + (i + 1) + '/' + c;
+        }
+
+        c = ( (c >>> 8) & 0xff) * 0xC0 + (c & 0xff);
+
+        buffer.put(c, 13);
+
+        i += 2;
+      }
+
+      if (i < data.length) {
+        throw 'illegal char at ' + (i + 1);
+      }
+    };
+
+    return _this;
+  };
+
+  //=====================================================================
+  // GIF Support etc.
+  //
+
+  //---------------------------------------------------------------------
+  // byteArrayOutputStream
+  //---------------------------------------------------------------------
+
+  var byteArrayOutputStream = function() {
+
+    var _bytes = [];
+
+    var _this = {};
+
+    _this.writeByte = function(b) {
+      _bytes.push(b & 0xff);
+    };
+
+    _this.writeShort = function(i) {
+      _this.writeByte(i);
+      _this.writeByte(i >>> 8);
+    };
+
+    _this.writeBytes = function(b, off, len) {
+      off = off || 0;
+      len = len || b.length;
+      for (var i = 0; i < len; i += 1) {
+        _this.writeByte(b[i + off]);
+      }
+    };
+
+    _this.writeString = function(s) {
+      for (var i = 0; i < s.length; i += 1) {
+        _this.writeByte(s.charCodeAt(i) );
+      }
+    };
+
+    _this.toByteArray = function() {
+      return _bytes;
+    };
+
+    _this.toString = function() {
+      var s = '';
+      s += '[';
+      for (var i = 0; i < _bytes.length; i += 1) {
+        if (i > 0) {
+          s += ',';
+        }
+        s += _bytes[i];
+      }
+      s += ']';
+      return s;
+    };
+
+    return _this;
+  };
+
+  //---------------------------------------------------------------------
+  // base64EncodeOutputStream
+  //---------------------------------------------------------------------
+
+  var base64EncodeOutputStream = function() {
+
+    var _buffer = 0;
+    var _buflen = 0;
+    var _length = 0;
+    var _base64 = '';
+
+    var _this = {};
+
+    var writeEncoded = function(b) {
+      _base64 += String.fromCharCode(encode(b & 0x3f) );
+    };
+
+    var encode = function(n) {
+      if (n < 0) {
+        // error.
+      } else if (n < 26) {
+        return 0x41 + n;
+      } else if (n < 52) {
+        return 0x61 + (n - 26);
+      } else if (n < 62) {
+        return 0x30 + (n - 52);
+      } else if (n == 62) {
+        return 0x2b;
+      } else if (n == 63) {
+        return 0x2f;
+      }
+      throw 'n:' + n;
+    };
+
+    _this.writeByte = function(n) {
+
+      _buffer = (_buffer << 8) | (n & 0xff);
+      _buflen += 8;
+      _length += 1;
+
+      while (_buflen >= 6) {
+        writeEncoded(_buffer >>> (_buflen - 6) );
+        _buflen -= 6;
+      }
+    };
+
+    _this.flush = function() {
+
+      if (_buflen > 0) {
+        writeEncoded(_buffer << (6 - _buflen) );
+        _buffer = 0;
+        _buflen = 0;
+      }
+
+      if (_length % 3 != 0) {
+        // padding
+        var padlen = 3 - _length % 3;
+        for (var i = 0; i < padlen; i += 1) {
+          _base64 += '=';
+        }
+      }
+    };
+
+    _this.toString = function() {
+      return _base64;
+    };
+
+    return _this;
+  };
+
+  //---------------------------------------------------------------------
+  // base64DecodeInputStream
+  //---------------------------------------------------------------------
+
+  var base64DecodeInputStream = function(str) {
+
+    var _str = str;
+    var _pos = 0;
+    var _buffer = 0;
+    var _buflen = 0;
+
+    var _this = {};
+
+    _this.read = function() {
+
+      while (_buflen < 8) {
+
+        if (_pos >= _str.length) {
+          if (_buflen == 0) {
+            return -1;
+          }
+          throw 'unexpected end of file./' + _buflen;
+        }
+
+        var c = _str.charAt(_pos);
+        _pos += 1;
+
+        if (c == '=') {
+          _buflen = 0;
+          return -1;
+        } else if (c.match(/^\s$/) ) {
+          // ignore if whitespace.
+          continue;
+        }
+
+        _buffer = (_buffer << 6) | decode(c.charCodeAt(0) );
+        _buflen += 6;
+      }
+
+      var n = (_buffer >>> (_buflen - 8) ) & 0xff;
+      _buflen -= 8;
+      return n;
+    };
+
+    var decode = function(c) {
+      if (0x41 <= c && c <= 0x5a) {
+        return c - 0x41;
+      } else if (0x61 <= c && c <= 0x7a) {
+        return c - 0x61 + 26;
+      } else if (0x30 <= c && c <= 0x39) {
+        return c - 0x30 + 52;
+      } else if (c == 0x2b) {
+        return 62;
+      } else if (c == 0x2f) {
+        return 63;
+      } else {
+        throw 'c:' + c;
+      }
+    };
+
+    return _this;
+  };
+
+  //---------------------------------------------------------------------
+  // gifImage (B/W)
+  //---------------------------------------------------------------------
+
+  var gifImage = function(width, height) {
+
+    var _width = width;
+    var _height = height;
+    var _data = new Array(width * height);
+
+    var _this = {};
+
+    _this.setPixel = function(x, y, pixel) {
+      _data[y * _width + x] = pixel;
+    };
+
+    _this.write = function(out) {
+
+      //---------------------------------
+      // GIF Signature
+
+      out.writeString('GIF87a');
+
+      //---------------------------------
+      // Screen Descriptor
+
+      out.writeShort(_width);
+      out.writeShort(_height);
+
+      out.writeByte(0x80); // 2bit
+      out.writeByte(0);
+      out.writeByte(0);
+
+      //---------------------------------
+      // Global Color Map
+
+      // black
+      out.writeByte(0x00);
+      out.writeByte(0x00);
+      out.writeByte(0x00);
+
+      // white
+      out.writeByte(0xff);
+      out.writeByte(0xff);
+      out.writeByte(0xff);
+
+      //---------------------------------
+      // Image Descriptor
+
+      out.writeString(',');
+      out.writeShort(0);
+      out.writeShort(0);
+      out.writeShort(_width);
+      out.writeShort(_height);
+      out.writeByte(0);
+
+      //---------------------------------
+      // Local Color Map
+
+      //---------------------------------
+      // Raster Data
+
+      var lzwMinCodeSize = 2;
+      var raster = getLZWRaster(lzwMinCodeSize);
+
+      out.writeByte(lzwMinCodeSize);
+
+      var offset = 0;
+
+      while (raster.length - offset > 255) {
+        out.writeByte(255);
+        out.writeBytes(raster, offset, 255);
+        offset += 255;
+      }
+
+      out.writeByte(raster.length - offset);
+      out.writeBytes(raster, offset, raster.length - offset);
+      out.writeByte(0x00);
+
+      //---------------------------------
+      // GIF Terminator
+      out.writeString(';');
+    };
+
+    var bitOutputStream = function(out) {
+
+      var _out = out;
+      var _bitLength = 0;
+      var _bitBuffer = 0;
+
+      var _this = {};
+
+      _this.write = function(data, length) {
+
+        if ( (data >>> length) != 0) {
+          throw 'length over';
+        }
+
+        while (_bitLength + length >= 8) {
+          _out.writeByte(0xff & ( (data << _bitLength) | _bitBuffer) );
+          length -= (8 - _bitLength);
+          data >>>= (8 - _bitLength);
+          _bitBuffer = 0;
+          _bitLength = 0;
+        }
+
+        _bitBuffer = (data << _bitLength) | _bitBuffer;
+        _bitLength = _bitLength + length;
+      };
+
+      _this.flush = function() {
+        if (_bitLength > 0) {
+          _out.writeByte(_bitBuffer);
+        }
+      };
+
+      return _this;
+    };
+
+    var getLZWRaster = function(lzwMinCodeSize) {
+
+      var clearCode = 1 << lzwMinCodeSize;
+      var endCode = (1 << lzwMinCodeSize) + 1;
+      var bitLength = lzwMinCodeSize + 1;
+
+      // Setup LZWTable
+      var table = lzwTable();
+
+      for (var i = 0; i < clearCode; i += 1) {
+        table.add(String.fromCharCode(i) );
+      }
+      table.add(String.fromCharCode(clearCode) );
+      table.add(String.fromCharCode(endCode) );
+
+      var byteOut = byteArrayOutputStream();
+      var bitOut = bitOutputStream(byteOut);
+
+      // clear code
+      bitOut.write(clearCode, bitLength);
+
+      var dataIndex = 0;
+
+      var s = String.fromCharCode(_data[dataIndex]);
+      dataIndex += 1;
+
+      while (dataIndex < _data.length) {
+
+        var c = String.fromCharCode(_data[dataIndex]);
+        dataIndex += 1;
+
+        if (table.contains(s + c) ) {
+
+          s = s + c;
+
+        } else {
+
+          bitOut.write(table.indexOf(s), bitLength);
+
+          if (table.size() < 0xfff) {
+
+            if (table.size() == (1 << bitLength) ) {
+              bitLength += 1;
+            }
+
+            table.add(s + c);
+          }
+
+          s = c;
+        }
+      }
+
+      bitOut.write(table.indexOf(s), bitLength);
+
+      // end code
+      bitOut.write(endCode, bitLength);
+
+      bitOut.flush();
+
+      return byteOut.toByteArray();
+    };
+
+    var lzwTable = function() {
+
+      var _map = {};
+      var _size = 0;
+
+      var _this = {};
+
+      _this.add = function(key) {
+        if (_this.contains(key) ) {
+          throw 'dup key:' + key;
+        }
+        _map[key] = _size;
+        _size += 1;
+      };
+
+      _this.size = function() {
+        return _size;
+      };
+
+      _this.indexOf = function(key) {
+        return _map[key];
+      };
+
+      _this.contains = function(key) {
+        return typeof _map[key] != 'undefined';
+      };
+
+      return _this;
+    };
+
+    return _this;
+  };
+
+  var createDataURL = function(width, height, getPixel) {
+    var gif = gifImage(width, height);
+    for (var y = 0; y < height; y += 1) {
+      for (var x = 0; x < width; x += 1) {
+        gif.setPixel(x, y, getPixel(x, y) );
+      }
+    }
+
+    var b = byteArrayOutputStream();
+    gif.write(b);
+
+    var base64 = base64EncodeOutputStream();
+    var bytes = b.toByteArray();
+    for (var i = 0; i < bytes.length; i += 1) {
+      base64.writeByte(bytes[i]);
+    }
+    base64.flush();
+
+    return 'data:image/gif;base64,' + base64;
+  };
+
+  //---------------------------------------------------------------------
+  // returns qrcode function.
+
+  return qrcode;
+}();
+
+// multibyte support
+!function() {
+
+  qrcode.stringToBytesFuncs['UTF-8'] = function(s) {
+    // http://stackoverflow.com/questions/18729405/how-to-convert-utf8-string-to-byte-array
+    function toUTF8Array(str) {
+      var utf8 = [];
+      for (var i=0; i < str.length; i++) {
+        var charcode = str.charCodeAt(i);
+        if (charcode < 0x80) utf8.push(charcode);
+        else if (charcode < 0x800) {
+          utf8.push(0xc0 | (charcode >> 6),
+              0x80 | (charcode & 0x3f));
+        }
+        else if (charcode < 0xd800 || charcode >= 0xe000) {
+          utf8.push(0xe0 | (charcode >> 12),
+              0x80 | ((charcode>>6) & 0x3f),
+              0x80 | (charcode & 0x3f));
+        }
+        // surrogate pair
+        else {
+          i++;
+          // UTF-16 encodes 0x10000-0x10FFFF by
+          // subtracting 0x10000 and splitting the
+          // 20 bits of 0x0-0xFFFFF into two halves
+          charcode = 0x10000 + (((charcode & 0x3ff)<<10)
+            | (str.charCodeAt(i) & 0x3ff));
+          utf8.push(0xf0 | (charcode >>18),
+              0x80 | ((charcode>>12) & 0x3f),
+              0x80 | ((charcode>>6) & 0x3f),
+              0x80 | (charcode & 0x3f));
+        }
+      }
+      return utf8;
+    }
+    return toUTF8Array(s);
+  };
+
+}();
+
+(function (factory) {
+  if (typeof define === 'function' && define.amd) {
+      define([], factory);
+  } else if (typeof exports === 'object') {
+      module.exports = factory();
+  }
+}(function () {
+    return qrcode;
+}));
+</script>
+<script>
+{
+const WORDS='about their there which would people other after first think could these because where should really right years being going before still never those world great through while something every state three around between always better little since another things under during thing house place school again without against found family might please money second someone number night until company doing called different having thought however getting government group looking public women business start system times already anything nothing person today change enough everything making point support including music power states water based believe national small white though actually american later order party service country season thank children everyone general trying united using black following makes together whole maybe president story working course games health important least means within early friends information local thanks video young others social court given level often single become coming control death hours office problem south almost history known large research several started taking university wrong along anyone matter pretty remember friend needs playing probably saying understand class close comes international looks possible wanted cause happy human members months question series woman community leave north special watch either fucking future light million morning police short taken rather reason report third whether among check development further heart minutes myself services yourself although asked child living major media phone players behind building gonna market political quite talking works according available education final former front ready sometimes street bring college current example experience heard london program chance father march process study across action clear himself month outside students words board field instead moment mother seems thinking wants department energy fight force issue played points price results running shows space summer america beautiful killed project strong account especially include parents period position record similar total above common happened likely military perfect personal security share april center county couple english happen industry inside issues online player private problems return rights sense weeks break british companies event higher member middle needed present result sorry takes training answer design finally girls guess interest learn policy society added alone average brought certain church hands longer medical movie original performance press received themselves tried worked worth areas became books director exactly giving ground meeting provide questions relationship september sound source usually value evidence follow lives official production reading round stand stuff whatever amount countries david drive federal feeling green league management match model picture trust central changes england forward groups range review science trade various attention brother cannot character chief football james looked lower natural october property quality style amazing august blood china complete economic involved itself language november related serious stage terms title article attack decided decision enjoy entire french january perhaps release situation technology turned website written choice considered continue council cover currently election european events financial foreign increase legal michael seven simple simply staff super union washington began built career changed crazy daily daughter december difficult figure hospital knows modern paper parts popular published starting systems version voice whose writing australia earth forget internet listen practice rules success towards waiting access below created followed missing offer professional released schools sleep table truth build cases district europe george india minister percent piece products recent seeing straight visit wanna wrote allowed culture february gives growth included married officer places respect response river shall speak specific standard tonight write album century charge create effect eight except funny limited moving network peace provided recently required sales spent store student tomorrow track watching weight addition ahead allow association brown capital chinese committee conference difference double expect island moved normal plans population potential pressure radio russian station treatment western beginning california campaign certainly completely content credit cross described despite female focus husband individual interesting leading loved message miles nearly particular previous quickly region reported section speed travel consider contact jesus positive throughout welcome absolutely additional beyond conditions earlier extra forces immediately leaving minute nature numbers quick significant studies unless winning agree canada clean computer construction episode favorite income justice levels manager movement photo posted safety scene sounds spend statement teams ability announced asking calling coach collection continued costs definitely designed expected friday happens heavy includes knowledge particularly search subject train author centre claim developed generally german global goals gotta hotel interested judge leader letter lines material named nobody opportunity product regular secretary sister stories workers annual anymore battle brain contract degree families features finished floor france growing image insurance majority meant opening opinion physical reach seriously sports stupid successful active administration approach australian biggest cancer civil dance defense direction independent master reasons russia stock trump weekend wonder worst africa awesome beach clearly commercial compared effort ended fighting imagine impact latest learning multiple older operation organization passed pictures protect secret senior spring sunday telling activities address analysis anyway bought calls choose christmas color commission competition details direct dream easily finish grand increased indian literally marriage names necessary patients resources speaking supposed sweet touch yesterday caught closed congress damage directly disease doctor doubt drink driving established facebook feels germany greater largest machine notice overall planning professor programs records reports shown associated basic captain carry crime effective effects explain fully highly holding japan parties plant reality smith texas winter worse advice agreement award block broken caused challenge characters christian comment equipment eventually helped killing lived nation otherwise peter prices primary purpose rates responsible showing teacher theory william agency avoid camera catch coast comments economy environment executive meaning mission officers operations politics produced saturday status therefore trial truly weather activity application claims coffee complex condition division evening flight freedom google highest interview library located location murder obama offered putting queen seconds showed sitting standing stars walking accept actual appear attempt broke channel distance eating exchange finding glass learned losing mobile northern opened placed powerful prior protection reached receive religious robert royal screen serve signed species speech traffic types wearing wonderful agreed airport animals appears begin benefits bottom cities demand engine everybody famous ideas investment keeping notes partner plays raised solution songs sources southern square stopped structure thomas traditional twice worry americans appeared becomes brand chicago count covered critical digital forced fourth fresh mental mentioned missed mostly mouth owner photos previously realize remain scale score separate smart starts surface throw totally twitter views wedding acting actions african benefit budget click estate failed faith fashion feature generation hearing larger louis metal paris profile returned seemed sexual target understanding village agent animal apply authority basis becoming chris employees enter follows foundation individuals japanese leaders memory prime projects selling served silver spread supply waste weird adult apparently artist chairman edition engineering grade happening healthy institute method monday nations obviously option prison provides remains senate smaller somebody stone strength users window winner arrived christ continues correct dangerous extremely greatest handle improve indeed leaves movies negative prevent removed richard spirit television trouble videos advantage apart aware customers decide dinner dollars eastern fifth function helping herself impossible influence items marketing materials produce progress proud require shooting standards tells thinks background birth bridge carried charles classes completed concept drugs efforts garden housing israel journal labor leadership length lucky neither patient possibly prove setting skills software thousands tough units alive apple balance birthday bitch cards changing connection dress easier fellow florida horse knowing liked magic managed owned request stick turns vehicle volume beauty believed billion buying cells concerned conversation corner criminal cultural develop driver existing frank guide images investigation mexico operating paying presented raise responsibility slightly suggest surprise technical thoughts treat unique variety violence weapons yours youth appreciate bigger breaking discovered excited forever funds helps henry injury lovely magazine martin models offers ordered parliament prepared reference religion sites somewhere stated strategy teachers accounts angeles audience closer democratic description dropped excellent exist figures forms guard honest issued joined jones likes medicine mention mountain nuclear orders presence reaction reduce shoot sides solid spanish sport steps stress taste victory afternoon assistant britain citizens classic clothes decisions electric emergency entered entirely facts failure festival harry hello houses initial introduced johnson links massive matters picked pieces plane plenty prince proper providing quarter regional scott session shape teaching toward transfer upper useful valley watched willing windows accident advanced alternative anywhere articles awards bringing capacity cheap climate communities discussion drinking fantastic feelings flying governor hundred industrial joint museum options plants policies promise proposed purchase remove signs spending steel steve supporting terrible tired treated turning afraid border canadian command crowd dating elements enemy ensure environmental filled fixed forest intelligence intended labour limit ocean powers profit proof republican soldiers appearance asian attorney banks behavior bodies brothers buildings chair creating domestic expensive historical homes honestly honor launch listed minimum native noted originally planned suddenly supreme survey trees update writer yellow younger ancient attacks charges combined communication connected contains download email ending exercise express formed girlfriend illegal increasing methods officials performed planet relationships restaurant scotland selected shared shopping stuck sugar suggested supported surprised taught transport accepted adding affairs allows appeal applied appropriate artists boston confirmed device drama entry factor golden grant grown heads hoping keeps lawyer lying measures mistake muslim organizations platform pulled regarding relations requires route saved schedule scientific shoes smoke squad teach testing tests values walked williams abuse angry businesses candidate comfortable concern developing discuss elections emotional everywhere facilities falling holiday interests internal ireland italian italy jersey laugh letters liberal listening loves lunch payment perform recorded relatively sector sharing storm streets strike studio youtube actor advance apartment chain chapter committed confidence equal finance focused identity journey kitchen korea leads maintain measure numerous owners posts properties quiet revealed specifically split taxes taylor twenty urban affected aircraft applications approved approximately argument arrested claimed conflict considering corporate debate determined distribution documents escape extended factors faster fault films flowers friendly ladies lights millions mixed phase properly reduced requirements residents revenue secure smile strange talent temperature thousand troops truck votes authorities basically besides blame causes chicken collected context coverage determine display dying elected examples experienced falls false fired forgot funding identified incredible inspired launched ministry noticed novel obvious passing positions remaining scored shirt shots slowly stadium stores surgery trading tuesday vision whenever worried allowing begins champion charged cream crisis daniel delivered editor estimated giant kingdom literature mayor minor moments opposite orange ourselves pages remained selection serving signal stream struggle suicide talked theme thursday typically unfortunately usual vehicles virginia voted voting walls alcohol assembly breakfast bright brings capable carrying chosen combination conservative customer cutting desire destroyed draft drunk essential familiar finds granted guilty humans hundreds improved jewish largely laughing markets medium opportunities papers perfectly recommend referred relevant sending spoke stands talks ticket unable upset answers birds creative cycle dealing directed educational entertainment extreme facility fields goods holds mainly maximum newspaper offering painting republic reserve returns scared scottish shares statistics switch territory threat tickets wales adults affect appointed armed aside assistance boyfriend careful circumstances communications concerns controlled corporation danger deals delivery deserve devices dollar dreams empty enjoyed explained faces folks fucked gender instance kinda matches motion moves pacific prize realized reasonable receiving register resolution rural saving singing spain tools typical universe warning wednesday admit attitude branch brazil conducted decades dedicated definition drawing favor frame guest heaven independence institutions jackson possibility random recovery replace represent reviews scenes seeking senator sentence teeth trained understood academic academy accurate achieve afford andrew assume bottle bunch category cheese chemical clinton competitive detail favourite fruit harder index normally occurred opposition parent permanent personally pleasure prefer programme representative scheme shift stood storage tight transportation ultimately unlike weekly anybody assets basketball button candidates combat constitution consumer counter creation crown crying defined depending depression describe drivers employment exclusive excuse expert frequently grace hopefully identify importance kevin latter manufacturing mining object partners pattern performing personnel perspective pregnant premier promote revolution rooms severe sleeping suppose tournament turkey victim victims agents amazon arrest attend brilliant carbon catholic chose circle concert crash declared deliver depth deputy dirty doctors earned electronic error existence experiences expression factory headed interior legislation maintenance manner nearby noise origin pakistan panel personality plate practices prepare relief replaced resistance retail roads shame ships somewhat staying stronger surely updated writers absolute advertising agencies baseball bathroom bible cable championship checked client constant dates degrees democrats doors driven empire exciting expansion heavily incident irish linked manage messages michigan multi politicians print refused reporting sight significantly soviet weapon widely worldwide anniversary attractive broad causing closely constantly contest deaths depends drawn francisco hardly height hidden invited letting manchester marine motor officially portion pounds princess protein reform regions represented respond retirement sample seats secondary solar somehow stayed suffering sydney tries ultimate unknown wilson wondering attached attacked automatically balls battery bills blind breath brief carolina chest conduct debut decade destroy differences edward engaged experts expressed external fantasy hollywood immediate introduction joseph license paint pilot presidential principal recognize recognized registered regularly representatives rising seasons shipping singer smoking steam suffered survive thats theatre therapy witness adopted campus chances childhood clinical clubs comedy commander comparison covers defeat defence democracy detailed entitled exact exposed injured jordan kinds loans musical objects opposed organized plastic protected purposes quote recording statements suspect swear techniques trend valuable wealth yards approval aspects attempts bread burning champions contain convention dancing document employee engineer equivalent facing fairly fingers founded functions graduate greek hanging inner islands marked memories miller monthly mountains neighborhood operate outstanding permission racing recommended regulations reply republicans roman scientists shoulder shower solutions stations stephen tower tradition visited visual wheel zealand achieved admitted appointment authors barely cabinet celebrate challenges chocolate colour contemporary criticism davis effectively extensive faced filed formation fought gained gallery highway historic improvement initially junior korean marks monster obtained olympic philosophy pride promised repeat returning riding rough santa settlement smell sought speaker studied suggests surrounding topic toronto universal visitors wanting consistent continuing exists finger guitar heading howard ignore involving latin lewis meanwhile meetings naturally necessarily offices pants partnership payments percentage pocket practical primarily proved regardless relative represents rescue resulting sarah sessions sharp simon soccer stable structures supplies symptoms temporary tested trick attended audio brian bullshit chamber chart circuit clothing complicated confused consequences defend divided elizabeth everyday extent fishing format gotten healthcare household immigration impressive joining killer lesson limits loving managers membership miami mirror mount nights occur parking proposal province purchased recognition reputation rolling shortly situations strongly tears technique accused adventure argue assessment atmosphere awful bedroom belief bound breaks carefully choices closing cloud colorado colors contrast courses courts donald element elsewhere establish extension files founder georgia hills hitting increases infrastructure jason locations loose machines moral offensive package pointed poverty processes processing qualified railway reaching ridiculous sensitive server shock silence soldier superior supporters thick threw transition violent voters actress administrative alongside angel anxiety babies bonus castle charity clients compare contained cooking covering curious directors discovery discussed egypt encourage enforcement featuring finals flash formal formula governments gross horses hungry informed innocent losses minds mistakes mystery networks olympics palace passes penalty phones photography producing protest publication rating refer respectively scheduled select silent spoken successfully suffer temple tracks trail uncle unusual waters woods arrival assault awareness badly captured chase components concrete deeply expectations explanation exposure featured fiction guarantee happiness harris hearts horrible ideal illinois injuries islamic jimmy kelly legend lieutenant muscle muslims passion picking pleased procedure producer pushing replacement retired roles savings settled shadow singles thread victoria visiting wings avenue beating believes blocks boring charlie checking clock commissioner commitment confident containing copies crimes custom denied drinks electricity episodes farmers grounds helpful horror iphone label liverpool locked naked opens output persons pitch pizza plain pushed raising reveal romantic scores sisters speaks stages strategic swimming welfare winners worker afterwards alright android anger architecture assist attempted behalf capture centers ceremony comic dallas designer diamond disappointed dressed economics efficient electrical employed enjoying entering essentially establishment expecting explains flower ghost guests handed hockey houston https hunting industries islam judges languages morgan moscow nervous newly ordinary participate philadelphia prayer principles racist rarely references skill solve stomach struck studying supports trash vegas virus walker whoever amounts anthony arthur aspect banned boost bureau colonel comfort controls cousin crack demands dragon dramatic dutch engineers evolution foods hired illness inspiration institution kings knife lately lowest memorial mexican minority opinions patterns presents priority promotion readers remote repair saint steal stolen telephone titles trans whereas abandoned acquired actors alexander alliance annoying buddy buried butter cares columbia conclusion confirm congratulations contracts convinced crystal decent decline delay describes desert downtown elite enemies forgotten forth hopes insane installed israeli landing layer managing marry nowhere nurse obtain organic ownership participants pennsylvania poetry printed recall rugby sheet signing smooth spiritual stops string sudden sweden syria throwing thrown vacation abroad assigned associate assumed atlantic bench bother broadcast cambridge citizen cleaning compete consists consumers contributed cricket critics damaged disaster discover disney entrance equally fallen figured fitness francis friendship handling idiot intense lawyers lifetime liquid makeup medal mortgage narrative narrow observed occasionally physics posting potentially reduction reflect refuse researchers resource roger sciences seattle serves shell silly subsequent towns translation visible allen amendment angle arizona arrive belong berlin bishop channels clark commonly connect defensive designs efficiency enterprise experiment females findings firms forum gifts grass hence increasingly incredibly journalist kicked lessons lists maintained occasion oxford passenger possession races rapid regulation resident rocks shaped sixth styles subjects sucks suitable thirty valid vital whilst agriculture alleged atlanta bands christians collect commerce creek currency emotions exhibition fraud funeral genuine gordon honey honour hunter immigrants improving instructions introduce kansas lands legacy matthew merely monitor patrick prisoners programming publishing ratio regret rejected remind resort resulted reverse routine scary settle spell summary survival sword tongue waves wayne achievement anderson argued asleep austin automatic begun behaviour cents comprehensive consent daddy destruction diego diseases divorce drove engage extraordinary frequency gaming glory headquarters heritage initiative interviews juice landscape logic meets melbourne microsoft objective organisation privacy procedures profits reducing regard representing residence roughly salary scoring script searching sections strip surrounded threatened transferred universities walter wisconsin writes ambassador awarded banking breast carter chelsea chemistry concluded consumption corruption cotton crossed detroit discount dozen engines exception expand fancy gorgeous grateful heroes holes impression inches indicate input johnny knock leather luxury lyrics manufacturers masters movements operated ought outcome painted preferred pulling ranked referring removal reporter risks screaming sequence singapore stretch tennis terrorist theater twelve versions virgin voices wishes absence agricultural asshole athletes bears blues boxes bruce cameras commonwealth contribute contribution contributions couples delicious deserves extend flood generated genetic glasses impressed indicated instant investors involves kills liberty maria ministers monitoring occurs passengers photographs principle producers progressive punishment rally rapidly reader representation restaurants reveals roots samples shops swing texts upcoming veterans alert arena arguments billy boots brave claiming column commit compensation composition computers conservation constitutional crossing defending density difficulty dropping drops elementary ethnic expenses fleet foster fuckin fundamental genius greatly guidance hospitals infection instagram intention jokes mechanical nigeria parks participation periods precious pregnancy premium preparing pretend priest prominent proven radical remembered requested residential reward rings robin russell satellite shake shore spots stats struggling substantial temperatures transmission uniform wildlife wooden aggressive answered apparent blast bones brands centuries communist complaint component connections courage desperate diversity duties encouraged faculty feedback fighter frozen guards hiding humanity innovation instruments invest jacket justin legislative listing manual mothers murdered nursing occupied ongoing operator painful pound preparation punch purple railroad registration releases romance submitted sufficient survived suspended technologies tissue trailer trends trials ukraine underground versus virtual walks wounded amongst announcement arranged arsenal attending attracted biological blocked boards burned categories checks concerning database define discrimination disorder distributed districts documentary domain dynamic edited engagement explore favour fewer footage giants grave hamilton implementation indiana investigate jonathan laboratory lawrence lincoln literary massachusetts midnight minnesota mouse oscar packed piano praise presentation psychology relation restrictions rocket saudi secrets slave stability steady stones symbol terminal toilet treaty triple unlikely updates vietnam viewed affair agenda calendar collective conversations cooperation craft darkness deeper devil enable equity estimates failing finishing fortune gates goodbye graham hardware hillary hurts intellectual invite involvement kentucky madrid oregon partly petition phrase physically protecting racial rated regime rivers rounds ruled sauce separated shield similarly slide summit talented throat tiger touched visits warriors wisdom accounting alien attacking awkward beast candy carrier celebration celebrity certificate cited coaching colleagues constructed dated default delhi derived dialogue disabled distinct educated eligible estimate execution existed fifty followers framework franchise funded furniture generations guaranteed integrated intelligent interaction journalists lifestyle lighting overseas performances philippines polish recommendations recover regarded relax reliable remarkable responses ruling sacrifice stopping strategies succeed tables targets timing volunteers witnesses worship worthy acted alarm bloody breathing characteristics collaboration consideration counts creates crucial daughters dependent discussions drives edinburgh equipped expanded experimental feeding filter galaxy globe grades greece highlights hoped intent involve judgment kennedy knight larry malaysia mature moore netherlands peaceful philip photographer prevention printing promoting publicly repeated replied requests revenge satisfied seeds signals spaces spare specialist stocks stranger submit surprising thompson threats tourism turkish volunteer acceptable allies attempting auction bonds challenging chaos churches cleveland composed concentration copper corps counting credits dispute earnings editing executed firing frequent gardens gathered hilarious ignored improvements investments margin maryland mechanism moderate murray oklahoma opera overcome parallel passage psychological publications quest radiation shocked sized stroke stunning tanks tokyo topics trains traveling treating utility vessel wherever acquisition addressed alabama alice angels anime announce autumn backed barry borders breathe cameron choosing classical classified coaches coins concepts conspiracy controversy convince cooper disappeared encounter equality examination fails federation fiscal guardian homeless instrument intervention jerry lover mainstream missouri mounted mutual occasions offense panic peoples pursue realise refugees removing requirement responded ruined scope segment spectrum stays terror venture virtually waited warren accompanied adams aimed alpha approaches arguing arrangement beliefs boats boundaries brick brooklyn colleges considerable conventional danny designated emperor employers enormous errors focusing forgive gains garage gathering guidelines handled hosted indians indonesia inquiry inspector jumped loaded lonely maintaining measured mercy nevertheless newspapers outer oxygen pissed powder powered promises quotes racism ratings reads recovered refers screw seventh shelter signature sooner spider stewart strikes suggesting suits tracking tribute trigger venue wages wells wheels abortion accuracy albert applying artificial belongs beneath bitcoin bullet burns celebrated consistently conversion copyright counties democrat deposit destination diverse divine emails exclusively export fastest formerly functional gather grandfather habit harvard indicates isolated jealous knocked landed laughed laura marshall mitchell modified municipal naval neighbors nelson neutral noble oldest picks poland popularity professionals pussy reactions relate robot sacred securities speakers springs steven suggestions supplied susan suspension terrorism terry toxic treasury tunnel unions upgrade warrant wider wound aaron actively afghanistan applies arrangements asset assuming backing baker barcelona blessed brazilian brush burden campbell carries casual certified charter civilian coalition complain complaints controversial denver describing differently directions discipline discussing disgusting dominant earning essay expense explaining furthermore graphic healing hiring hosts implemented instantly invasion jacob jumping laptop legendary maker margaret mario opponents outdoor parker photograph quarters queensland rangers ranks reception recipe regulatory reviewed rolls rubber secured serial settings snake sponsored stealing strict subsequently substance suggestion switzerland syndrome tasks trips ultra unexpected usage worlds accidentally affordable amateur appeals argentina baltimore batman bearing beats biology bobby briefly canal cancelled charlotte cheaper christopher climb competing completion cruise custody delete demonstrated departure developers developments eagles employer evans explosion fever fluid generate handsome holidays hotels imagination integration integrity interpretation legitimate lightning loads longest magical mills motivation nasty oliver outfit pension permit perry plates pleasant portrait productive reminds reserves safely shirts shorter slight socialist streaming targeted tension thailand theories touching transactions twist unemployment unity useless viewers winds abilities advocate backup beaten bitter blown branches campaigns chips clever clinic closest collections continuous converted correctly creator creatures criteria declined detective difficulties disability douglas egyptian evaluation excess farming fence fighters flights forcing forming franklin gradually gravity habits hawaii highlight holder identical imperial investigations legally listened males manufacturer meters negotiations nonsense ontario operational orleans phoenix playoffs quoted relating repeatedly robinson rolled scientist slavery sorts souls stole swedish swiss tennessee transaction transformation veteran vulnerable wealthy additionally attract barbara blowing bored bronze caring catching cheating chronic cleared communicate convicted cultures dealt delayed demonstrate departments depend developer diagnosis dismissed distinguished eighth experiments flesh forty generous germans hated implement incorporated influenced jerusalem kidding laser loyal marijuana mentally missions occupation opponent paintings patch patience pointing pollution precisely prisoner privilege proposals protests radar regards relatives resist solely stepped striking terrorists tourist transit trucks trusted vessels villa volumes websites wireless wondered wright adopt airlines alaska albums anytime bacteria beings beside blade bottles bucks camps cargo census christianity coastal colored commentary confusion congressional cried customs dealer deemed destiny distant electronics emerging emotion emphasis ethics excitement exploration fights filling filming glasgow graphics helen humor insight invested jennifer louisiana marie meals mississippi nerve netflix nightmare operators overnight partially participating platforms populations poster practically preserve produces qualify ranging ranking receives respective restricted routes samuel sandy scenario sheep situated slaves spotted spreading stanley sustainable sustained themes threatening tobacco trace trapped turner uncomfortable wasted weakness widespread accepting accessible acknowledge advised advisory animation assignment balanced basement bases battles birmingham cancel carpet ceiling cherry chill classification codes collapse collecting compound conscious consecutive contents costume craig deleted devoted didnt displayed dominated endless escaped examine floating garbage gospel grain grows heating identification knees lions liver metro metropolitan mines mixture nominated parliamentary patent perception physician portland proceed proceedings pupils reserved restore rifle rival runner sadly shoulders significance sizes slept spray stored stressed structural suite tropical ukrainian unnecessary verse victor vintage warned watson acres adapted adoption anonymous antonio approaching artistic attendance aviation barrel beloved bless boxing celebrating charging chemicals chuck cinema colonial comics compliance contrary controlling corporations couch crush decrease defeated diabetes dressing expanding fears fires genre gentle grammar illustrated invented jamie jessica keith layers lease licensed loyalty madison magnetic metres monsters mysterious notion partial placing propaganda reflection reminded resolve revolutionary scandal shine simultaneously substitute surveillance tactics testimony treasure trophy tweet tyler underlying unfair villages acceptance accidents affects annually apologize appreciated approached arriving benjamin blake bubble buyers casino charts clouds connecting counsel creature deadly decides desired determination embrace emerged exhibit gentleman halloween hammer hitler hosting imposed indigenous infinite installation inter interactions introducing iranian kicking laying legislature liability maine makers manhattan marathon marvel michelle moreover organisations parade paradise perceived planes politician preliminary premiere presidency reaches react realistic remarks retain roberts rocky russians saints satisfaction scratch shade sheets sheriff sometime spirits sporting strictly sunshine teens tommy travelling vancouver vocal warrior worries yield accomplished admission adventures appearing bacon barrier belgium believing blacks bombs burst casting cattle classroom collins colours compromise convenient costa criminals earthquake elderly eliminate embarrassing farmer finest grants harbor harvey hates incidents inform jeremy lesbian lovers mathematics medication minded morris norway podcast portfolio productivity promoted protocol quietly rachel replacing responsibilities salad scholarship screening sends smiling southeast stake stating strain suspected swift tackle tigers timeline torture traded translated tricks twins urgent vegetables vertical violation wallet welsh workshop wrapped aboard abstract accent addiction associates awake beans binding blank buffalo commons conservatives contacts conviction corrupt curve depressed deserved dining disorders duration eddie emily encouraging farms fifteen flows genes graduated grandmother harsh heights hurry immune inflation ingredients inspection install instruction intensity inventory investigated invitation judicial justify lakes lecture libraries logical mason meaningful migration missile motivated muscles nancy norman northwest nurses organ patrol pearl pepper provision releasing requiring revised scream stairs staring statistical sticks strangers succeeded sweat switched syrian tattoo teenage thunder tours tragedy trauma vincent wrestling accordance acquire activist activists addresses alike applicable arrow availability boundary breach cabin chancellor cheers circles closet combine companion comparing consciousness consultant controller corresponding courtesy damages demanding dishes dozens eagle eaten embassy engaging fascinating financing fitted flexible gaining gentlemen goodness guilt haven helicopter homework households iconic infected kenya lesser liberals mandatory manufactured mechanics miracle murphy nathan observation operates permitted phenomenon pittsburgh playoff precise profession prospect protective providers publisher putin reportedly retreat rookie sandwich seeks sentences separation sexually skilled sterling stuart surgeon theft understands valve washing adjacent agreements appreciation arabia athletic authorized banner beijing blocking caribbean charm chasing climbing colony complaining cookies cruel curriculum deadline delta demanded divide easter electoral eleven entity excessive exercises feminist governing interface jewelry journalism julia jungle linear occasional oriented pilots prayers predicted pressed preventing provisions pursuit reflected reminder restored resume richmond ridge samsung scholars sealed sounded streams strongest tends tribe unfortunate variable victorian worrying zones adjusted alternate arrives artwork ashley athlete attraction bankruptcy canon capabilities cared catherine chains closure cognitive competitors connecticut convert cooked deciding defender dental diplomatic divisions editorial enabled entertaining establishing eternal freeze generic grandma handful happily harmony humble hurting hybrid intentions investing keyboard lasting locally loses minimal mixing molecular nearest neighbor nowadays openly overview pairs palestinian parish pathetic poems possibilities potato potter preference promising proportion purchases reflects respected restoration selfish sergeant stamp throne voter warner wasting witch advantages archives array assisted backs belly booth breakdown bridges brutal calculated centres chapters citizenship civilians cliff conflicts consensus cycling declaration dennis derby distinction donations dragons draws examined facial faithful fatal fitting genuinely hardest holland honored hunger hurricane implications import innovative jurisdiction laughter lemon lifted loading matching mighty monetary novels nutrition outcomes outta polls poorly portugal proteins provider publish purely ralph rental resolved rewards seemingly senators severely shark shocking southwest studios survivors tales technically titled traditions unlimited washed watches advise anxious appearances bombing carlos challenged cigarettes colin consisting dairy dakota darling delighted delivering destroying diary disagree disappear drill earliest edges entries evolved exports fixing flags flies forecast governance heated importantly indicating indoor influential intend invisible jeans julie karen lasted lawsuit lighter lucas marcus mentions meter musicians olive passionate potatoes prevented receiver recommendation rogers roster safer sells sentenced servant setup skull smash statue surprisingly surrender suspicious teenager tender thoroughly treatments tweeted vacuum variations acknowledged advances agrees allegations anticipated approve architect basin beneficial bleeding breed breeding bride broadway butler careers cartoon celebrities chick comparable confirmation console contractor contributing diameter dubai dublin dynamics elephant enhanced essays exhausted fabric fabulous fairy fathers focuses freak frustrated gambling gently glorious grief harrison historically hughes inevitable investigating labels lacking laughs layout lined lodge lords merchant merit micro nintendo objectives obsessed organised overwhelming particles pastor penalties permanently pockets poison predict presenting presidents pressing prints provincial raped realised rebel repairs rotation separately shaking societies solved starring struggles subtle tastes throws tooth tragic trainer transformed unbelievable underneath variation viewing viral warehouse wears widow wives adjust administrator affecting allied altogether animated answering assess assumption assured austria avoided avoiding basket beard blanket brains bucket burger capability charming chiefs commented computing concentrate conducting consequence continent cookie curse displays drain emissions ethical excellence flame forests freely fruits grabbed graduation horizon hostile imagined inhabitants intel kicks legends magazines matrix measuring miserable momentum monkey montreal motorcycle nationwide newcastle nicely ninth nomination notable obligation optical outlook penny petty ports preserved programmes prospects publishers quantity quantum rainbow rebels recognised reign responding retained rises saves scare sectors shorts specialized spencer submission sunny supporter testament tremendous valued wounds accommodation achievements addressing adorable allegedly ambulance ashamed assure bailey ballot batteries blessing cemetery chambers cheat cheer chile cigarette compact completing consulting cooling corners deficit demon demonstration detected detection donated elaborate elder encountered expertise exploring fiber filmed fried grocery guided guinea halfway happier heels holmes independently indication insisted instances intensive interactive intimate laundry lifting linda martial nigerian northeast observe packing panels password pokemon politically presumably pretending priorities pronounced prosecution proves pulse purchasing qualities queens rational realm reforms revenues rides ripped shadows shout sierra smartphone specified spectacular streak subscription switching technological temporarily tolerance tourists traditionally traveled treats unhappy whites accomplish adequate alter apology arkansas attributed belonging booked bowling brass clarke comeback crops declare designers detect diagnosed diesel dimensions disturbing doesnt dresses dylan effectiveness eliminated ellen embarrassed exceptional filing frankly freezing graph hannah hatred ignorant influences interact judging knights limitations majesty measurement measurements median medieval milan mobility montana murders orientation passport penis pills planets proceeds rabbit raises ranges retire rhythm savage servers shook shooter siblings someday sophisticated speeds stack stance static subway supportive surgical symbols tablet thesis travels wallace warfare warming weekends withdraw withdrawal youngest aging airline alternatives anyways argues audit authentic backwards blonde blows brooks clearing clips collar columbus comply counted crashed creepy denmark divorced donate drawings dried editors edwards emotionally enhance experiencing extending finale flavor floors freaking gloves harper ignorance ignoring immigrant induced inspiring intermediate invention jesse joins joking likewise lineup logan magnificent mathematical meantime nails nevada newest nonetheless opposing origins orlando physicians pipeline placement planted pricing puerto questioning recreation renewed resigned shallow shanghai shitty singh sketch smells spite sponsor strengthen strings sunset taiwan thanksgiving thermal trades transform witnessed workplace yelling yorkshire achieving aliens amsterdam analyst arabic arctic assists bennett bristol burnt buyer calories cannabis cease championships chapel cloth conferences considers container cowboys crushed deployed differ dimensional eager elect elevated essence executives flames harold harvest headline hudson identifying impacts insist kenny kidney ladder lloyd lobby mechanisms mineral modest motors navigation nicholas orbit paragraph passive peninsula phillips portuguese profitable provinces ranch reasonably reject remainder schemes screens seized semester sentiment servants shipped socks suited supplement surviving thereby threshold tires tribal tribes trunk uncertainty vampire varied verdict abandon accommodate accordingly aesthetic algorithm altered anchor angela associations audiences badge bernard bizarre bounce broadcasting bullets buses cannon carol carriers chairs cleaned complexity confusing consultation continental convenience deliberately diamonds diana dictionary dignity dimension disappointing diving duncan enthusiasm environments equation extract favorites ferry fisher flexibility flowing fridge functioning fusion gauge graduates helmet holders ideology idiots inclusion initiatives innings insects instructor isolation justified keeper machinery mansion mercury namely needing nerves observations ordering palmer paths peers pending platinum possess praised premises probability questioned refuses resignation rider ritual ruins shelf stakes starter sticking subscribe superman surfaces territories towers transfers utterly voltage width workout activated adaptation advisor aluminum apartments attitudes attorneys barriers belonged bradley brandon broader caroline characterized civilization congrats contractors creativity dealers delicate derek desires disappointment enters evaluate formally frames goddess hampshire harassment insert lebanon leeds legit leonard liquor loser malcolm massage matched messed milwaukee musician nephew notably orchestra packages pakistani participated precision preservation priests privately prizes pulls qualifying reasoning relaxed reporters roses rumors salmon secretly seller sheer shifts simpson smallest specially stark struggled sympathy teenagers theoretical thumb timber transparent travis tweets upside urged visitor vitamin voluntary wheat wolves wrist abused acute admiral amanda arnold arrange banana behave betting blair borrow camping capitol celtic civic clerk conclusions considerably contacted cottage criticized crude decreased defended demons deposits disclosure disposal distinctive documented donation dragged drone encounters ensuring enterprises escort exams firmly flour geneva hindu holdings indie indirect inspire institutional interim interviewed jefferson kindly kindness leaked locals lottery louise magnitude minus noting organs outlet outlets parameters pause pledge portal prescription protesters proving publicity punished puppy recruitment screwed shades shakespeare silicon slice spelling spurs subscribers surveys survivor telegraph vaccine vinyl westminster wished wonders accurately adelaide affiliate alfred asylum bernie brussels cathedral centered clause cluster complained compounds consistency cracked cylinder dancer debts denial digging entrepreneur evident expectation expedition expressing extends facilitate failures fossil founding freight generating goddamn guides honesty inappropriate infant initiated injection instrumental insult interference interstate julian launching liking linux mates mediterranean negotiate nicole obligations offset outbreak palestine perfection pirates posters practicing praying probe prohibited projected propose quarterly recipes recruiting refusing rehabilitation remix resistant reynolds riders robots rockets roller sailing shapes skinny slipped sneak solving spark speculation steep stevens straw successor targeting triggered troubles uncertain upload vector violations weigh whatsoever wicked abraham absent acoustic adapt ancestors archive atomic bicycle bryan buttons circus claire cocaine cohen colleague compelling compiled complications construct crowded cyber debates defendant delays dense desperately doctrine expose financially freshman furious gameplay geography habitat harbour hazard hydrogen implies intact intake irrelevant kitty lauren manufacture martha medals mercedes mistaken moses nashville nebraska needle organize ottawa porter portions prophet raymond recalled reduces referendum refugee regulated rounded rushed sanders satisfy scales seasonal segments sensible sequel shifted shifting shining slower spinning stanford stepping teammates touches township travelled twisted vienna whale writings admire amber ankle armor autism bachelor berry billions brady brisbane bulls bullying capitalism caution certification characteristic clash columns compatible concerts condemned configuration continuously convincing coupled curiosity delight determining entities exceptions explosive flooding fortunate fortunately foundations frontier frustrating frustration geographic glenn grande grasp handy hardcore harmful headache hispanic incentive inclusive infections jackie kissing lanes licence lungs madness mandate manga memorable merger minorities occurring organizing performs poker portable priced quebec randomly rankings realizing resign revealing robbery runners sally scattered scout searched sexuality shouting steak succession superintendent suspicion sweep tactical talents therapist thereafter thorough tuition tumor variables varying wholesale administered affiliated apples architectural artillery assembled bangladesh barack beaches boarding bothered canvas canyon casey cheek cincinnati circular circulation clearance closes coincidence comedian commands commissioned concentrated conscience cooler countless curry deceased dedication defining detention disputes drake employ enforce explicit explicitly florence forbidden fraction infantry integral investor janet judged katie kidnapped lectures lightly linking maintains marble maritime modes monica mumbai nominee offence packaging patriots pillow pirate polar prediction preview processed pursuing puzzle rapper rebecca reconstruction renowned revelation scholar sharks shoots skirt socially spike sprint stuffed substantially suburbs superb supposedly tendency theirs toast touchdown traits tricky triumph underwear viable waist welcomed wreck absurd accessories adrian advocates ambitious annoyed appealing appointments assumptions ballet bargain binary blend blogs brake builds businessman collision colombia compassion consumed corrected correction cough cousins critic czech defenders denying depot distress documentation doubts dramatically drank dudes elegant elevator ellis exchanges excuses execute factories feast finland frederick frost herald hollow homeland imported internationally iraqi itunes kissed licensing limiting locker mainland marking meditation messenger metals missiles munich norwegian pencil philosophical pierre pipes plasma punish purse quarterback reagan relieved replies reservation rhetoric rivals rushing salvation sanctions secular sensitivity shane sixteen sovereign specifications spends spouse supervisor synthetic teaches tense terrifying toyota tracked traders varieties vegan waking walmart wilderness admits adviser aggregate anatomy annie announces applicants automobile barnes breasts cement chess citing colonies composite consequently consist councils curtis decorated delegates dreaming enables fashioned feared float generator grind grinding grove guessing hobby hunters illusion incorrect junction lance locate locks lynch manages masses medicare modeling motive nazis neighbourhood networking newer newton oppose optimal overtime packs permits playstation postal predictions profound prosecutor rebellion recipient refund remembering rescued risky robust shareholders sided simulation sober spice squeeze storms supervision suspects swept terrain terrified themed threaten thrilled towel tubes unconscious varies vegetable verified virtue wishing workforce zombie airports andrews arise ashes automotive battlefield begging berkeley bloom bundle butterfly casualties catches clown committees conjunction costly cries cuban cycles darker davies descent desktop directory disabilities discharge discusses dodge downs drilling drums elimination enjoys ginger governors guild henderson imaging implied impress inability incoming isaac leicester litigation mentor merchandise minerals miners neighborhoods obtaining occupy offended orthodox overhead painter perth pierce pistol printer prone raiders readily reflecting regiment remembers reunion revival sanctuary satan satisfying securing sensors seoul shells siege sixty sleeve sonic soundtrack speeches spine steering substances sullivan sustain tenure texture thankful translate treasurer triangle unclear upgraded venezuela venice vladimir wizard yankees absorbed admin affection airplane altitude athens attributes baked baking beautifully betty biblical cardiff collapsed coloured competent countryside cracking crane debris delegation demographic descriptions donor easiest educate enabling enrolled enrollment essex exceed excluding expressions fierce forgetting gabriel garlic gratitude heroin honda hooked illustration impose indicator inequality interpreted jamaica joshua journals leisure lengths lounge luckily manuscript marco marines molecules montgomery notification oakland outline pasta polite productions professors quicker randy receipt recognise reliability researcher retailers reviewing romans runway sculpture senses sensor sharon showcase smoked subsidiary tampa tenth theology topped trails underwater uploaded velocity venues wikipedia winston accountability aerial albeit alcoholic amazed ambition ammunition anthem architects automated batch borrowed carson catalog catalogue charitable christine clicking collector compliment consisted continually coordinator damaging danish deployment drafted enjoyable exotic exterior feminine firearms fountain genocide glance headlines hebrew hometown humanitarian hungary idaho immunity implementing inherited killers labeled lebron liberation likelihood massacre mitch nationalist nationals necessity nickname nixon observer offshore optional parked paste pioneer plaza prescribed pressures prosperity recreational refuge religions renewable richardson ricky ronald settlements sheffield shortage skies smarter smiles sophie sphere sponsors stamps stare suburban suppliers tablets terribly territorial thirds thriller transgender troubled turtle verbal violated vocals accountable advocacy aftermath aggression analyzed angles arguably armies armstrong assessed attractions balloon beers bells blamed blunt boobs bosses brakes brigade bulgaria burial canceled cardinal champ champagne cheated chorus chrome clarity classics cleaner combining conclude confidential coordination cracks dancers delaware directing discretion ditch drought ducks dumped elevation entrepreneurs esteem explored finances finishes framed fucks gesture ghana gibson gilbert griffin historian horizontal hospitality hostage hottest individually inevitably jeffrey kenneth lakers lasts leagues leslie listings literacy marriages migrants misleading moisture monument mortality notices obsession particle peanut persistent personalities petroleum pharmaceutical progression quinn rebuild recordings rejection relaxing reservoir respects riley scrap sebastian sensation shaft shepherd shuttle slope snack sounding specialists spotlight stabbed stern stiff striker sudan sworn terrific theres titans tomatoes trafficking transparency trinity unemployed unite unlock vault vince wagon withdrawn accessed adverse aiming allah alumni awhile bastard behaviors bikes biography broker browser cellular cocktail conditioning consuming contracted costumes counseling crews dangers designing destructive develops dislike doubled doubles economies embedded emerge excluded expects farewell feeds foolish garcia gifted hacking hawks highlighted holocaust homer hopkins imprisonment indonesian jenny lacks landlord landmark lanka launches leaning liable memphis midst misery module mommy monroe mosque museums nursery obamacare onion perspectives phrases plague plains positively powell prevents profiles pursued raids recruit resting rogue roosevelt salaries seated sharply showers sincerely sings solidarity specialty supernatural surprises thirteen touring traces trademark umbrella utilities voyage weaker willie yields abbey accepts adjustment andrea assignments attachment baron beatles belfast blaming bomber bunny candle carved choir clutch coconut committing comprising confession consume corridor credibility credited critically distracted dolphins estates ferguson ferrari filters fools fourteen geometry ghosts gossip grandparents header headphones highways holly immense imports incentives interfere intersection investigators juvenile karma knocking leaks leverage lining luther manila mankind mapping masks metric militia naming obstacles opener overwhelmed performers pointless poles preferences prompted proximity qualification qualifications ranger rendered rented reversed robbed sadness scenarios selective seniors shiny socialism spoon stressful stretched sucking teddy tenants terrace thief transported tribunal undoubtedly uniforms verify villain whats whistle workshops yearly yemen abusive alley announcing appetite backyard beverly billboard blades boris bully burke cables calculate calculations chicks conceived consult crashes crowds damned dissolved distinguish dominate dynasty economist endorsed europeans examining extensively festivals forehead foreigners forgiveness graves gregory haunted hayes heather hiking hypothesis illegally illustrations inclined informal learnt lending marker marsh marshal maturity messy minneapolis molly morrison muhammad neighboring neighbours ninja optimistic outlined parenting peaks pharmacy pools preparations problematic proceeded processor promotional prospective psychiatric regulate renaissance repeal reuters riots roast robertson rubbish salon seventeen shields sliding sodium surplus swallow systematic theaters transmitted tuned unacceptable unaware uncommon underway unified unstable upstairs vague abundance advancing alberta antique autonomy baptist behavioral biden booking breeze brett browns canadians carnival commodity congressman containers cooperative coral correlation correspondent coupon covid crosses curtain curves defines delivers demonstrates dentist dodgers dough endangered envelope exhibited fatigue fellowship fictional fragile fringe fulfill granite greens handbook hardy honors insights instinct inviting irony joyce judgement judiciary jumps legion lethal lively logistics lowered manning manuel maple mickey midfielder mindset mistress monkeys morality mortal mounting nonprofit operative panama patches pickup portraits pouring prestigious prompt quantities radius referee relay risen sacramento scroll searches smiled snacks snakes sovereignty strips stunt subjected sucked sunlight symbolic taxpayer tempted thrust trevor trilogy weights wheelchair whore wiped yahoo youre yourselves accompanying accusations acids administrators aired allowance andre apologies arbitrary autonomous averaged blogger brighton brotherhood buddhist builder cakes carriage celebrations censorship clarify climbed compilation composer comprises constitute correspondence cowboy defendants desirable devastating diagram dismiss editions erected explorer farther favorable feminism flaws forums freed galleries gasoline genesis geographical governed governmental grandson halls handles heavier herbert hints incomplete incorporate interrupted ivory kerry lengthy manipulation merchants misses necklace niche obscure peterson popped porch portrayed possessed princeton proposition railways readings recession richards seals secondly sequences settling sherman spinal spiral splash stretching successive superhero taxpayers therapeutic threads timely tomato undergraduate',HOME='https://eternity.alasemai.com/bar-chart-coach/',KEYN='bar-chart-coach-1';
+// ---------- shared checking helpers ----------
+const $=i=>document.getElementById(i),esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const COMMON=new Set(WORDS.split(' '));
+const BAD={falled:'fell',growed:'grew',grewed:'grew',rised:'rose',rosed:'rose',droped:'dropped',goed:'went',begined:'began',reachs:'reaches',remaind:'remained',peeked:'peaked',choosed:'chose',eated:'ate',spended:'spent',drinked:'drank',buyed:'bought',selled:'sold',maked:'made',taked:'took',taken:'taken',haved:'had',becomed:'became',popularer:'more popular',percents:'percent',millons:'million'};
+const dist=(a,b)=>{const d=[...Array(a.length+1)].map((_,i)=>[i]);for(let j=1;j<=b.length;j++)d[0][j]=j;for(let i=1;i<=a.length;i++)for(let j=1;j<=b.length;j++){d[i][j]=Math.min(d[i-1][j]+1,d[i][j-1]+1,d[i-1][j-1]+(a[i-1]!==b[j-1]));if(i>1&&j>1&&a[i-1]===b[j-2]&&a[i-2]===b[j-1])d[i][j]=Math.min(d[i][j],d[i-2][j-2]+1)}return d[a.length][b.length]};
+const cw=()=>innerWidth<640?330:460;
+let KEYW=[];const setKeys=s=>{KEYW=s.toLowerCase().split(/\s+/).filter(x=>x.length>3);KEYW.forEach(x=>COMMON.add(x))};
+const spell=t=>{const bad=[],fixed=t.replace(/[A-Za-zé]{4,}/g,w=>{const l=w.toLowerCase();if(BAD[l]&&BAD[l]!==l){bad.push([w,BAD[l],1]);return BAD[l]}if(COMMON.has(l)||l.length<5||(/s$/.test(l)&&COMMON.has(l.slice(0,-1))))return w;let best,bd=9;for(const k of KEYW){if(Math.abs(k.length-l.length)>2||k[0]!==l[0])continue;const d=dist(l,k);if(d<bd){bd=d;best=k}}if(bd<=(l.length>=8?2:1)){bad.push([w,best]);return best}return w});return[fixed,bad]};
+const clean=s=>s.trim().replace(/[’`]/g,"'").replace(/\s+/g,' ');
+const isYear=(n,T)=>/^\d{4}$/.test(n)&&(T.x?+n>=1990&&+n<=2030:+n===T.past);
+// every number in a text that is not a year: value, position, unit word
+const nums=(x,T)=>[...x.matchAll(/\$?(\d{1,3}(?:,\d{3})+|\d+(?:\.\d+)?)/g)].filter(m=>!isYear(m[1],T)).map(m=>{const a=x.slice(m.index+m[0].length),u=(a.match(/^\s*(million|thousand|%|percent|per cent)/)||[])[1],n=+m[1].replace(/,/g,'');return{raw:m[1],n,u,i:m.index,e:m.index+m[0].length,v:n*(u==='million'?1e6:u==='thousand'?1e3:1)}});
+const near=(o,d,T)=>Math.abs(o.v-d*T.scale)<=T.tol*T.scale;
+const noUnit=(o,d,T)=>T.scale>1&&!o.u&&Math.abs(o.n-d)<=T.tol;
+const mech=(t,sent)=>{const o=[],x=t.toLowerCase();let m;
+ if(sent){if(/^[a-z]/.test(t))o.push(['fix','Begin the sentence with a capital letter.']);else if(m=t.match(/[a-z%\d][.] ([a-z]\w*)/))o.push(['fix',`A new sentence begins at “${m[1]}”. Use a capital letter.`]);if(!/[.]$/.test(t))o.push(['fix','Finish the sentence with a full stop.'])}
+ if(m=x.match(/\b([a-z]+) \1\b/))o.push(['fix',`You wrote “${m[1]}” twice.`]);
+ if(/\b(it's|don't|didn't|wasn't|isn't|aren't|there's|that's|can't)\b/.test(x))o.push(['fix','Academic writing uses full forms, for example “it is”, not “it’s”.']);
+ if(/\bform (\d|january|the )/.test(x))o.push(['fix','You wrote “form”. Did you mean “from”?']);
+ return o};
+const spellFb=bad=>bad.slice(0,2).map(b=>['fix',b[2]?`“${esc(b[0])}” is not a correct form. Use “${b[1]}”.`:`Check the spelling of “${esc(b[0])}”. Did you mean “${b[1]}”?`]);
+const rank=o=>{const u={fix:0,ok:1,tip:2};return o.sort((a,b)=>u[a[0]]-u[b[0]])};
+function generic(raw,g){const t=clean(raw),[f,bad]=spell(t),x=f.toLowerCase(),o=spellFb(bad);(g.not||[]).forEach(([r,m])=>r.test(x)&&o.push(['fix',m]));const miss=(g.must||[]).filter(a=>!a[0].test(x));miss.forEach(a=>o.push(['fix',a[1]]));if(!miss.length)o.push(['ok',g.yes]);o.push(...mech(t,g.kind!=='phrase'));(g.tip||[]).filter(a=>!a[0].test(x)).forEach(a=>o.push(['tip',a[1]]));return rank(o)}
+
+// ---------- bar chart tool ----------
+const LANG='Verbs and comparisons';
+const fmt=n=>n>=1000?n.toLocaleString('en-US'):String(n);
+function chart(T,W,H,o={}){const f=W<500?(T.c.length>6?10.5:11.5):14,l=(fmt(T.max).length+(T.pc?2:0))*(W<500?7:8)+12,r=8,t=16,b=W<500?38:30,h=o.hl,cw=(W-l-r)/T.c.length,bw=Math.min(cw*.36,44);let s='';
+ if(h!=null)s+=`<rect x="${l+cw*h}" y="${t}" width="${cw}" height="${H-t-b}" fill="var(--main)" opacity=".45"/>`;
+ for(let y=0;y<=T.max;y+=T.step){const Y=H-b-(H-t-b)*y/T.max;s+=`<path d="M${l} ${Y}H${W-r}" stroke="var(--line)" stroke-width="1"/><text x="${l-7}" y="${Y+4}" text-anchor="end" font-size="${W<500?12:14}">${fmt(y)}${T.pc?'%':''}</text>`}
+ T.c.forEach((c,i)=>{const m=l+cw*(i+.5);s+=`<g opacity="${h!=null&&h!==i?.35:1}">`+T.s.map((q,k)=>{const v=q.v[i],y=(H-t-b)*v/T.max,X=k?m+1:m-1-bw,R=Math.min(4,y);return`<path d="M${X} ${H-b}v${-(y-R)}q0 ${-R} ${R} ${-R}h${bw-2*R}q${R} 0 ${R} ${R}v${y-R}z" fill="var(--c${k})"/>${o.nums&&(h==null||h===i)?`<text x="${X+bw/2}" y="${H-b-y-4}" text-anchor="middle" font-size="${W<500?10:13}" font-weight="700">${v>=10000?v/1000+'k':fmt(v)}</text>`:''}`}).join('');
+  const w=c.n.split(' '),ln=w.length>1&&(W<500||c.n.length*f*.55>cw)?[w.slice(0,Math.ceil(w.length/2)).join(' '),w.slice(Math.ceil(w.length/2)).join(' ')]:[c.n];s+=ln.map((z,j)=>`<text x="${m}" y="${H-b+16+j*13}" text-anchor="middle" font-size="${f}">${z}</text>`).join('')+'</g>'});
+ return`<svg class="ch" viewBox="0 0 ${W} ${H}" role="img" aria-label="Bar chart: ${T.title}">${s}</svg>`}
+const HI='higher|more|greater|larger|bigger',LO='lower|less|fewer|smaller';
+const ent=(x,T)=>{const o=[];T.s.forEach((s,k)=>{for(const m of x.matchAll(new RegExp(s.re.source,'g')))o.push({k,i:m.index,e:m.index+m[0].length})});return o.sort((a,b)=>a.i-b.i)};
+function grammarB(x,T){const o=[],a=(k,m)=>o.push([k,m]);let m;
+ if(m=x.match(/\bmore (higher|lower|bigger|larger|smaller|greater)\b/))a('fix',`Use “${m[1]}” alone, without “more”.`);
+ if(/\bmore (high|low|big)\b/.test(x))a('fix','This adjective is short, so add -er: higher, lower, bigger.');
+ if(m=x.match(/\b(higher|lower|more|less|fewer|bigger|larger|smaller)( [\w ]{0,30}?)? (then|from|that) (?=the |country|caf|male|female|new|austral|men|women)/))if(m[3]!=='that'||!/that of/.test(x))a('fix',`After a comparison, use “than”, not “${m[3]}”.`);
+ if(/\b(highest|lowest|most|least)\b[\w ]{0,20}\bthan\b/.test(x))a('fix','Use higher or lower with “than”. Highest and lowest are for a whole group.');
+ if(/(?<!the )\b(highest|lowest)\b/.test(x))a('fix','Write “the” before highest and lowest.');
+ if(/\bhave the almost the same\b|\bthe almost the same\b/.test(x))a('fix','Write “almost the same”, with only one “the”.');
+ if(/(?<!the )(?<!the very )\bsame\b/.test(x)&&!/\bthe almost same\b/.test(x))a('fix','Write “the same”.');
+ if(/\bthe almost same\b/.test(x))a('fix','Write “almost the same”.');
+ if(m=x.match(/\bboth ([\w ]+? and [\w ]+?|[a-z]+s) (has|was|is|earns|likes|eats)\b/))a('fix',`“Both” is plural. Change “${m[2]}”.`);
+ if(m=x.match(/\bcountry [xy] (are|have|eat|consume|were)\b/))if(!/country x and country y|country y and country x/.test(x))a('fix',`One country is singular. Change “${m[1]}”.`);
+ if(m=x.match(/(?<!\b(?:for|of|in|by|with|than|from) )\b(australians|new zealanders|males|females|male students|female students|men|women) (is|was|has|likes|earns|eats|prefers|travels|uses)\b/))a('fix',`“${m[1]}” is plural. Change “${m[2]}”.`);
+ if(/\b(percentage|figure|number|income) (for|of) [\w ]+? (are|were)\b/.test(x)&&!/\b(percentages|figures|numbers|incomes)\b/.test(x)&&!/ and [\w ]+ (are|were)\b/.test(x)&&!/while|whereas|but/.test(x))a('fix','The subject (figure, percentage, number) is singular. Use is or was.');
+ if(/\b\w+ (are|were|is|was) (about |almost |nearly |around |roughly |only |just over |just under |approximately )?\d[\d,.]*( ?%| percent| million)/.test(x)&&T.s.some(s=>new RegExp(`(${s.re.source}) (are|were|is|was) (about |almost |nearly |around |roughly |only |just over |just under |approximately )?\\d`).test(x))&&!/\b(figure|percentage|number|rate|proportion|consumption|income|sales|that|this)\b/.test(x))a('tip',`People or places are not numbers. “The figure for ${T.s[0].n} is …” is more accurate.`);
+ if(/, however,? /.test(x))a('tip','However begins a new sentence: “… 18%. However, …”. In the middle, use but or while.');
+ return o}
+const PRES=/\b(is|are|has|have|like|likes|prefer|prefers|earn|earns|enjoy|enjoys|choose|chooses|sell|sells)\b/,PAST=/\b(was|were|had|liked|preferred|earned|enjoyed|chose|took|received|made|did|spent|sold)\b/;
+function truth(x,T,c){ // checks who-has-more claims and numbers for one category
+ const o=[],a=(k,m)=>o.push([k,m]),A=c.v[0],B=c.v[1],d=Math.abs(A-B),same=d<=T.max*.002,close=!same&&d<=T.max*.1,E=ent(x,T),kE=new Set(E.map(e=>e.k));let rel=0;
+ const w=Math.max(A,B)===A?0:1;
+ for(const m of x.matchAll(new RegExp(`\\b(${HI}|${LO})\\b[^.]*?\\bthan\\b(?=([^.]*))`,'g'))){const S1=E.filter(e=>e.i<m.index&&!/[.]\s/.test(x.slice(e.i,m.index)))[0]||E[0],th=m.index+m[0].length,S2=E.find(e=>e.i>=th&&e.i-th<30);if(!S1||!S2||S1.k===S2.k)continue;rel=1;const hi=new RegExp(`^(${HI})$`).test(m[1]);if(same)a('fix','Look at the two bars. Is one really higher?');else if((S1.k===w)!==hi)a('fix',`Check the comparison. Which bar is higher for ${c.n.toLowerCase()}?`)}
+ const sm=/\b(same|equal|equally|identical)\b/.test(x),al=/\b(almost|nearly|similar|close|roughly the same|about the same|slightly)\b/.test(x);
+ if(!rel&&(sm||/\bsimilar\b/.test(x))){rel=1;if(!same&&!close)a('fix','The two bars are quite different. Use higher, lower or more … than.');else if(close&&!al)a('fix','The bars are close but not equal. Write “almost the same”.');else if(same&&/\b(almost|nearly) (the )?(same|equal)/.test(x))a('tip','The bars are exactly equal, so you can write “the same”.')}
+ if(!rel&&kE.size>1&&/\b(while|whereas|but|compared|however|although|only|both)\b/.test(x))rel=1;
+ const ns=nums(x,T);let nf=0;const has=(n,v)=>near(n,v,T)||noUnit(n,v,T);
+ ns.forEach((n,i)=>{if(!has(n,A)&&!has(n,B)&&!(Math.abs(A-B)>T.tol&&has(n,d))){nf=1;a('fix',`Check the number ${n.raw}. Read the bars for ${c.n.toLowerCase()} again.`)}});
+ if(!nf&&ns.length&&!same&&d>T.tol){const done=new Set();
+  ns.forEach((n,i)=>{if(done.has(i)||(has(n,d)&&/^\s*(%|percent|million|cups|dollars)?\s*(points )?(more|higher|less|lower|fewer|difference)\b/.test(x.slice(n.e))))return;const nx=ns[i+1],gap=nx&&x.slice(n.e,nx.i);
+   if(nx&&/^( ?%| percent| million| thousand| cups| usd| dollars)?,? (and|compared to|compared with|against|versus)( about| around| almost| nearly| roughly| only| approximately| just over| just under)* ?\$?$/.test(gap)&&!/^\s*(%|percent|million|thousand|cups|usd|dollars)?\s*(of|for|in|by|at)\s+(the )?(?:(?:figure|number) (?:for|of) )?/.test(x.slice(nx.e)+' ')|| (nx&&/respectively/.test(x.slice(nx.e)))){done.add(i+1);const pre=E.filter(e=>e.i<n.i);const seen=[...new Set(pre.map(e=>e.k))].slice(0,2);const st=pre.length>1?pre[pre.length-2].k!==pre.at(-1).k?pre[pre.length-2].k:seen[0]:seen[0];if(st!=null&&seen.length>1&&!(has(n,c.v[st])&&has(nx,c.v[1-st])))nf=2;return}
+   const af=x.slice(n.e).match(/^\s*(%|percent|million|thousand|cups|usd|dollars)?\s*(a day |per day )?(of|for|in|by|at)\s+(the )?/);let k;if(af){const q=n.e+af[0].length;const e=E.find(e=>e.i===q||e.i===q-4);if(e)k=e.k}
+   if(k==null){const pre=E.filter(e=>e.i<n.i&&!/[.] /.test(x.slice(e.i,n.i)));if(!pre.length)return;let p=pre.at(-1);if(/\($/.test(x.slice(0,n.i))&&n.i-p.e<3){}else if(pre.length>1&&/\bthan (the |that of |those of |in |for |at )*$/.test(x.slice(0,p.i)))p=pre[pre.length-2];else if(pre.length>1&&/\band $|\bor $/.test(x.slice(0,p.i))&&/both/.test(x))return;k=p.k}
+   if(!has(n,c.v[k]))nf=2})}
+ if(nf===2)a('fix',`Check which number belongs to ${T.s[0].n} and which belongs to ${T.s[1].n}.`);
+ return{o,rel,ns,nf,kE,same}}
+function cat(raw,g,T){const t=clean(raw),[f,bad]=spell(t),x=f.toLowerCase(),o=spellFb(bad),a=(k,m)=>o.push([k,m]),c={...T.c[g.c],v:T.s.map(s=>s.v[g.c])},r=truth(x,T,c);
+ if(!c.re.test(x))a('fix',`Say what you are comparing: ${c.n.toLowerCase()}.`);
+ const two=r.kE.size>1||/\b(both|two)\b/.test(x);if(!two)a('fix',`Write about both groups: ${T.s[0].n} and ${T.s[1].n}.`);
+ o.push(...r.o);if(two&&!r.rel)a('fix','Compare the two bars. Use higher than, more than, or the same.');
+ else if(two&&!r.o.some(k=>k[0]==='fix'&&/bars?|comparison/.test(k[1])))a('ok','Your comparison matches the chart.');
+ if(!r.ns.length)a('fix','Add the numbers from the chart.');else if(!r.nf){if(r.ns.length<2&&!r.same)a('tip','Give the numbers for both groups.');const un=r.ns.filter(n=>c.v.some(v=>noUnit(n,v,T))&&!c.v.some(v=>near(n,v,T)));if(un.length&&!r.ns.some(n=>n.u))a('fix',`The numbers are in ${T.uw}s. Add “${T.uw}”.`);else if(T.pc&&!/%|percent|per cent/.test(x))a('fix','The numbers are percentages. Add %.');else a('ok','Your numbers match the chart.')}
+ if(T.past&&PRES.test(x)&&!PAST.test(x))a('tip',`The chart is about ${T.past}, so past verbs are better: was, were, had.`);
+ o.push(...grammarB(x,T),...mech(t,1));return rank(o)}
+function over(raw,g,T){const t=clean(raw),[f,bad]=spell(t),x=f.toLowerCase(),o=spellFb(bad),a=(k,m)=>o.push([k,m]),E=ent(x,T),both=/\b(both|two)\b/.test(x);let b2=0,claim=0;
+ if(!both&&new Set(E.map(e=>e.k)).size<2)a('fix',`Write about both groups: ${T.s[0].n} and ${T.s[1].n}.`);
+ const sp=x.split(/(?<=[a-z%])[.;] |, |\bwhile\b|\bwhereas\b|\bbut\b|\bon the other hand\b|\bin contrast\b/);
+ for(const q of sp){const h=/\b(highest|most|largest|biggest)\b/.test(q),l=/\b(lowest|least|smallest|fewest)\b/.test(q),cs=T.c.map((c,i)=>c.re.test(q)?i:-1).filter(i=>i>=0);if(h===l||!cs.length||/most (regions|products|activities|drinks|places|cases)/.test(q))continue;claim=1;const e=ent(q,T).map(z=>z.k),ks=/both/.test(q)||new Set(e).size>1?[0,1]:e.length?[e[0]]:/both/.test(x)?[0,1]:[];for(const k of ks){const v=T.s[k].v,z=(h?Math.max:Math.min)(...v);if(!cs.some(i=>v[i]===z)){b2=1;a('fix',`Check the ${h?'highest':'lowest'} bar for ${T.s[k].n}.`)}}}
+ const cm=new RegExp(`\\b(${HI}|${LO})\\b.*\\bthan\\b`).test(x)||/\b(popular|preferred|difference|different|similar)\b/.test(x);
+ if(!claim&&!cm)a('fix','Say which is the highest or the lowest for each group.');else if(!b2)a('ok','You give a main feature of the chart.');
+ if(nums(x,T).length)a('tip','Save the numbers for the body paragraph.');if(!/\b(overall|in general|it is clear|generally)\b/.test(x))a('tip','Begin with an overview phrase, such as Overall.');
+ o.push(...grammarB(x,T),...mech(t,1));return rank(o)}
+const check=(t,g,T)=>g.k==='cat'?cat(t,g,T):g.k==='over'?over(t,g,T):generic(t,g);
+const reportType=(x,T,add)=>{T.s.forEach(s=>{if(!s.re.test(x))add('fix',`Write about ${s.n}.`)});const miss=T.c.filter(c=>!c.re.test(x)).map(c=>c.n.toLowerCase());miss.length?add('fix','You did not write about: '+miss.join(', ')+'.'):add('ok','You write about every part of the chart.');
+ const cp=new Set(x.match(/\b(higher|lower|more|less|fewer|larger|smaller|greater|same|similar|highest|lowest|while|whereas|compared|but|both|difference|in contrast)\b/g)||[]);cp.size>=5?add('ok',`You use ${cp.size} different comparison words.`):add('tip',`You use ${cp.size} different comparison words. Try while, whereas, compared to or in contrast.`);if(T.past&&(x.match(new RegExp(PRES,'g'))||[]).length>4&&!(x.match(new RegExp(PAST,'g'))||[]).length)add('tip',`The chart is about ${T.past}, so past verbs are better.`);grammarB(x,T).filter((v,i,a)=>a.findIndex(z=>z[1]===v[1])===i).forEach(m=>add(...m))};
+const bk=s=>s.split('|'),W=(r,m)=>[r,m];
+const mk=(T,d)=>{T.scale=T.uw==='million'?1e6:1;T.tol=T.max*.035;const e=T.s.map(s=>s.n);
+ T.cards=[{t:'Opening sentence',p:[0],hint:'Type of chart + verb + title + when or where. Change some words from the question.',bank:bk('The bar chart|shows|presents|compares|'+d.bk),g:[{must:[W(/\b(chart|graph)\b/,'Begin with the type: “The bar chart”.'),W(/\b(shows?|presents?|compares?|illustrates?|gives?|describes?|provides?)\b/,'Add a verb with -s: shows, presents or compares.'),...d.must],yes:'Your opening sentence says what the chart is about.',not:[W(/\bbelow\b/,'Leave out “below”. The reader of your report does not need it.'),W(/(chart|graph) (show|present|compare|illustrate|give)\b/,'“The bar chart” is singular, so the verb needs -s.')],ex:d.i}]},
+ {t:'Measurement',p:[0],hint:'Say what the numbers on the vertical axis are, and what is on the horizontal axis.',bank:bk('The graph measures|The vertical axis shows|and the horizontal axis shows|'+d.mb),g:[{must:[W(/\b(measures|shows|lists|gives|presents|measured|are|is)\b/,'Add a verb: measures or shows.'),W(d.my[0],d.my[1]),W(d.mx[0],d.mx[1])],not:[W(/\b(graph|axis) (measure|show|list)\b/,'The subject is singular, so the verb needs -s.')],yes:'You explain both axes.',ex:d.m}]},
+ {t:'Overview',p:[0],ph:'Write one or two sentences',hint:`Find the highest and lowest bars for ${e[0]} and for ${e[1]}. Do not give numbers.`,bank:bk(`Overall|the highest|the lowest|while|on the other hand|${e[0]}|${e[1]}`),g:[{k:'over',ex:d.o}]},
+ ...d.b.map((x,i)=>({t:T.c[i].n,hl:i,br:i===0||i===Math.ceil(d.b.length/2),p:[0],ph:'Write one or two sentences',hint:'First compare the two groups. Then give both numbers. Use but, while or whereas to join them.',bank:bk(`${e[0]}|${e[1]}|higher than|lower than|the same|almost the same|while|whereas|compared to`),g:[{k:'cat',c:i,ex:x}]}))];return T};
+const PR='Practice data, not real statistics.',cc=(n,r)=>({n,re:r});
+const TASKS=[
+mk({id:'activities',name:'Children’s activities',sub:'Worksheet example',title:'Favourite activities of Australian and New Zealand children, 2007',ask:'The chart shows information about the activities that Australian and New Zealand children enjoyed most in 2007. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.',src:'Numbers are read from the worksheet chart (IELTS Answers, 2014).',uw:'%',pc:1,past:2007,max:30,step:5,
+ c:[cc('Art and craft',/\b(art|crafts?)\b/),cc('Books',/\b(books?|reading)\b/),cc('Computer games',/\b(computer|games|gaming)\b/),cc('DVDs',/\bdvds?\b/),cc('Going to the park',/\bparks?\b/),cc('Sports',/\bsports?\b/)],
+ s:[{n:'Australians',re:/\baustralian children|\baustralians?\b|\baustralia\b/,v:[7,10,15,15,25,28]},{n:'New Zealanders',re:/\bnew zealand children|\bnew zealanders?\b|\bnew zealand\b/,v:[25,18,15,18,12,12]}],
+ q:[['What type of chart is this?',['A line graph','A bar chart','A pie chart'],1,'Look at the shapes. They are bars.'],['What does the vertical axis measure?',['Percentages','Millions','Years'],0,'Look at the sign beside the numbers.'],['Which activity was most popular with Australians?',['Going to the park','Sports','Books'],1,'Find the tallest bar for Australians.'],['Which activity was most popular with New Zealanders?',['Art and craft','DVDs','Books'],0,'Find the tallest bar for New Zealanders.'],['For which activity were the two groups equal?',['Books','DVDs','Computer games'],2,'Find two bars with the same height.'],['Where is the biggest difference?',['Art and craft','Books','DVDs'],0,'Compare the space between each pair of bars.']]},
+ {bk:'activities|Australian and New Zealand children|in 2007',must:[W(/activit/,'Say what the chart is about: activities.'),W(/australia/,'Mention Australian children.'),W(/new zealand/,'Mention New Zealand children.'),W(/2007/,'Say when: add the year.')],i:'The bar chart presents the activities that children in Australia and New Zealand enjoyed most in 2007.',
+ mb:'the percentage of children|six activities',my:[/percent/,'Say what the numbers are: percentages.'],mx:[/activit/,'Say what is on the horizontal axis: activities.'],m:'The vertical axis shows the percentage of children, and the horizontal axis lists six activities.',o:'Overall, sports were the most popular activity in Australia, while art and craft was the most popular in New Zealand.',
+ b:['First, New Zealanders liked art and craft more than Australians. The figure for New Zealanders was 25%, but it was only about 7% for Australians.','Similarly, books were more popular with New Zealanders than with Australians, at 18% and 10%.','For computer games, both Australians and New Zealanders had the same percentage, at 15%.','For DVDs, the percentage for New Zealanders was slightly higher than the percentage for Australians. The figures were 18% and 15%.','In contrast, the figure for going to the park was higher for Australians than for New Zealanders. It was 25% for Australians, whereas it was around 12% for New Zealanders.','Finally, Australians enjoyed sports more than New Zealanders. About 28% of Australians chose this activity, compared to 12% of New Zealanders.']}),
+mk({id:'food',name:'Food in two countries',sub:'Worksheet practice',title:'Food consumption by product in Country X and Country Y (millions)',ask:'The bar chart shows food consumption by product in two countries, in millions. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.',src:PR+' Numbers are read from the worksheet chart.',uw:'million',max:40,step:5,
+ c:[cc('Rice',/\brice\b/),cc('Bread',/\bbread\b/),cc('Meat',/\bmeat\b/),cc('Fish',/\bfish\b/),cc('Vegetables',/\bvegetables?\b/),cc('Fruits',/\bfruits?\b/)],
+ s:[{n:'Country X',re:/\bcountry x\b/,v:[30,25,20,15,35,40]},{n:'Country Y',re:/\bcountry y\b/,v:[20,30,25,20,30,28]}],
+ q:[['What two things are compared?',['Two countries','Two years','Two foods'],0,'Look at the names beside the colours.'],['What does the vertical axis measure?',['Prices','Consumption in millions','Percentages'],1,'Read the title of the chart.'],['What is the highest bar for Country X?',['Vegetables','Rice','Fruits'],2,'Find the tallest bar for Country X.'],['What is the lowest bar for Country X?',['Fish','Meat','Bread'],0,'Find the shortest bar for Country X.'],['Which foods are higher in Country Y?',['Rice, vegetables and fruits','Bread, meat and fish','Only bread'],1,'Look for pairs where Country Y is taller.']]},
+ {bk:'food consumption|Country X and Country Y',must:[W(/food|consum/,'Say what the chart is about: food consumption.'),W(/country x|two (different )?countries/,'Say where: Country X and Country Y.')],i:'The bar chart compares the consumption of six food products in Country X and Country Y.',mb:'food consumption in millions|six products',my:[/consum|million/,'Say what the numbers are: consumption in millions.'],mx:[/product|food|type/,'Say what is on the horizontal axis: the products.'],m:'The graph measures consumption in millions and the type of product.',o:'Overall, fruits have the highest consumption in Country X. On the other hand, bread and vegetables are the highest in Country Y.',
+ b:['First, Country X consumes more rice than Country Y. The figure for Country X is 30 million, but it is only 20 million for Country Y.','For bread, the consumption in Country Y is higher than in Country X, at 30 million and 25 million.','Similarly, Country Y eats more meat than Country X. Country Y consumes 25 million, while Country X consumes 20 million.','Next, the figure for fish is lower in Country X than in Country Y. It is 15 million in Country X, compared to 20 million in Country Y.','In contrast, Country X has a higher consumption of vegetables than Country Y. The figures are 35 million and 30 million.','Finally, Country X consumes more fruits than Country Y. The number is 40 million in Country X, whereas it is about 28 million in Country Y.']}),
+mk({id:'income',name:'Income by region',sub:'Worksheet practice',title:'Average income of males and females by region, 2011 (US dollars)',ask:'The bar chart shows the average income in US dollars by region and gender in 2011. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.',src:'Fictional data, as on the worksheet. Numbers are read from the chart.',uw:'',past:2011,max:60000,step:10000,
+ c:[cc('North America',/\bnorth america/),cc('Europe',/\beurope/),cc('Australia',/\baustralia/),cc('Middle East',/\bmiddle east/),cc('Asia',/\basia/),cc('South America',/\bsouth america/),cc('Africa',/\bafrica/)],
+ s:[{n:'males',re:/\bmales?\b|\bmen\b/,v:[60000,55000,50000,45000,40000,30000,20000]},{n:'females',re:/\bfemales?\b|\bwomen\b/,v:[60000,54500,48000,35000,35000,25000,18000]}],
+ q:[['What does the vertical axis measure?',['Average income in dollars','Number of workers','Percentages'],0,'Read the words beside the vertical axis.'],['Which region had the highest income?',['Europe','North America','Asia'],1,'Find the tallest bars.'],['Which region had the lowest income?',['South America','Asia','Africa'],2,'Find the shortest bars.'],['Where were males and females equal?',['North America','Middle East','Africa'],0,'Find two bars with the same height.'],['Where was the biggest difference?',['Asia','Middle East','Australia'],1,'Compare the space between each pair of bars.']]},
+ {bk:'average income|males and females|by region|in 2011',must:[W(/income|earn/,'Say what the chart is about: average income.'),W(/region|part|area/,'Say that it compares regions.'),W(/gender|male|men/,'Mention males and females.'),W(/2011/,'Say when: add the year.')],i:'The bar chart illustrates the average income of males and females in seven regions in 2011.',mb:'average income in US dollars|seven regions',my:[/income|dollar|usd/,'Say what the numbers are: income in US dollars.'],mx:[/region/,'Say what is on the horizontal axis: regions.'],m:'The vertical axis shows income in US dollars, and the horizontal axis shows the regions.',o:'Overall, North America had the highest income for both males and females, while Africa had the lowest for both groups.',
+ b:['First, in North America, both males and females had the same average income, at about $60,000.','In Europe, the incomes were almost the same. Males earned $55,000, while females earned around $54,500.','In Australia, males earned slightly more than females, at $50,000 and $48,000.','The biggest difference was in the Middle East. Males earned $45,000, whereas females earned only $35,000.','In Asia, the average income of males was higher than that of females. It was $40,000 for males, compared to $35,000 for females.','Next, females earned less than males in South America. The figure was $25,000 for females, but it was $30,000 for males.','Finally, the incomes in Africa were similar. Males earned $20,000, and females earned about $18,000.']}),
+mk({id:'travel',name:'Travel to college',sub:'New practice',title:'How male and female students travelled to a college in Salalah, 2024',ask:'The bar chart shows how male and female students travelled to a college in Salalah in 2024. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.',src:PR,uw:'%',pc:1,past:2024,max:50,step:10,
+ c:[cc('Car',/\b(cars?|drove|driving)\b/),cc('Bus',/\b(bus|buses)\b/),cc('Taxi',/\btaxis?\b/),cc('Walking',/\b(walk|walked|walking|on foot)\b/),cc('Bicycle',/\b(bicycles?|bikes?|cycl\w+)\b/)],
+ s:[{n:'male students',re:/\bmales?( students)?\b|\bmen\b/,v:[40,20,15,20,5]},{n:'female students',re:/\bfemales?( students)?\b|\bwomen\b/,v:[25,45,15,10,5]}],
+ q:[['What does the vertical axis measure?',['Percentages of students','Minutes','Kilometres'],0,'Look at the sign beside the numbers.'],['How did most male students travel?',['By bus','By car','On foot'],1,'Find the tallest bar for male students.'],['How did most female students travel?',['By bus','By car','By taxi'],0,'Find the tallest bar for female students.'],['Which two types were equal for both groups?',['Car and bus','Taxi and bicycle','Bus and walking'],1,'Find pairs of bars with the same height.'],['Which type was least popular?',['Taxi','Walking','Bicycle'],2,'Find the shortest bars.']]},
+ {bk:'how|travelled to|male and female students|a college in Salalah|in 2024',must:[W(/travel|transport|went|go to/,'Say what the chart is about: how students travelled.'),W(/student/,'Say who: students.'),W(/salalah/,'Say where: Salalah.'),W(/2024/,'Say when: add the year.')],i:'The bar chart compares how male and female students travelled to a college in Salalah in 2024.',mb:'the percentage of students|five types of transport',my:[/percent/,'Say what the numbers are: percentages.'],mx:[/transport|travel/,'Say what is on the horizontal axis: types of transport.'],m:'The vertical axis shows the percentage of students, and the horizontal axis shows five types of transport.',o:'Overall, the car was the most popular choice for male students, while the bus was the most popular for female students.',
+ b:['First, male students used the car more than female students. The figure was 40% for male students, but it was only 25% for female students.','The bus was much more popular with female students than with male students. About 45% of female students took the bus, whereas the figure for male students was 20%.','For taxis, both male students and female students had the same percentage, at 15%.','Walking was more common for male students than for female students. The figures were 20% and 10%, so the difference was quite large.','Finally, bicycles were equally unpopular with both groups. Only 5% of male students and 5% of female students travelled in this way.']}),
+mk({id:'cafes',name:'Drinks in two cafés',sub:'New practice',title:'Drinks sold per day at two cafés in Oman (cups)',ask:'The bar chart shows the average number of drinks sold each day at two cafés in Oman. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.',src:PR,uw:'',max:200,step:50,
+ c:[cc('Karak tea',/\b(karak|tea)\b/),cc('Coffee',/\bcoffee\b/),cc('Juice',/\bjuices?\b/),cc('Water',/\bwater\b/),cc('Hot chocolate',/\bchocolate\b/)],
+ s:[{n:'Café A',re:/\bcaf[eé] a\b/,v:[180,120,90,100,40]},{n:'Café B',re:/\bcaf[eé] b\b/,v:[150,160,60,100,30]}],
+ q:[['What does the vertical axis measure?',['Cups sold per day','Prices in rials','Percentages'],0,'Read the title of the chart.'],['Which drink is most popular at Café A?',['Coffee','Karak tea','Water'],1,'Find the tallest bar for Café A.'],['Which drink is most popular at Café B?',['Coffee','Karak tea','Juice'],0,'Find the tallest bar for Café B.'],['Which drink sells equally at both cafés?',['Juice','Hot chocolate','Water'],2,'Find two bars with the same height.'],['Which drink sells least at both cafés?',['Hot chocolate','Juice','Water'],0,'Find the shortest bars.']]},
+ {bk:'the number of drinks|sold each day|Café A and Café B|in Oman',must:[W(/drink/,'Say what the chart is about: drinks.'),W(/caf[eé]/,'Mention the two cafés.'),W(/oman/,'Say where: Oman.')],i:'The bar chart presents the average number of drinks sold each day at two cafés in Oman.',mb:'the number of cups|five drinks',my:[/number|cups/,'Say what the numbers are: cups sold per day.'],mx:[/drink/,'Say what is on the horizontal axis: drinks.'],m:'The graph measures the number of cups sold per day and the type of drink.',o:'Overall, karak tea is the most popular drink at Café A, while coffee is the most popular at Café B.',
+ b:['First, Café A sells more karak tea than Café B. The figure for Café A is 180 cups, but it is 150 cups for Café B.','On the other hand, sales of coffee are higher at Café B than at Café A. Café B sells 160 cups per day, whereas Café A sells only 120 cups.','For juice, the number at Café A is higher than the number at Café B, at 90 cups and 60 cups.','Both Café A and Café B sell the same number of cups of water, at 100 per day.','Finally, hot chocolate has almost the same sales at both cafés. Café A sells 40 cups, while Café B sells 30 cups, so this is the least popular drink.']})];
+setKeys('australian australians zealand zealanders children activities activity computer sports country consumption consumes consumed vegetables fruits bread average income region regions males females america europe australia africa middle earned dollars travelled transport percentage percentages bicycle walking karak coffee chocolate juice water highest lowest higher lower popular similar difference compared whereas while overall finally similarly contrast vertical horizontal measures presents compares illustrates million almost nearly approximately students figure figures');
+// ---------- exercises ----------
+const dt=(l,h)=>l.split('|').map(p=>{const[a,b,z]=p.split('>');return{q:a.trim(),a:b.split('/').map(s=>s.trim()),h:z||h}}),pk=l=>l.map(a=>({svg:a[4],q:a[0],o:a[1],a:a[2],why:a[3]}));
+const mb=(a,b)=>`<svg viewBox="0 0 120 60" role="img" aria-label="Two bars"><path d="M4 56H116" stroke="var(--line)" stroke-width="2"/><rect x="28" y="${56-a}" width="28" height="${a}" rx="3" fill="var(--c0)"/><rect x="60" y="${56-b}" width="28" height="${b}" rx="3" fill="var(--c1)"/><text x="42" y="${52-a}" font-size="11" font-weight="700" text-anchor="middle" fill="currentColor">A</text><text x="74" y="${52-b}" font-size="11" font-weight="700" text-anchor="middle" fill="currentColor">B</text></svg>`;
+const DRILLS=[
+{n:'Verb + s',t:'Is it singular or plural?',how:'Write the verb in the present simple. Look carefully at the subject.',h:'One thing takes -s, is or has. Two or more things take no -s, are or have.',items:dt('The bar chart ____ (show) six activities.>shows|The graph ____ (measure) the percentage.>measures|The vertical axis ____ (present) income in dollars.>presents|Both countries ____ (have) the same number.>have|Country X ____ (have) a higher number than Country Y.>has|Country Y ____ (eat) more bread than Country X.>eats|New Zealanders ____ (like) art and craft.>like|The figure for fruits ____ (be) 40 million.>is|The figures for DVDs ____ (be) almost the same.>are|Females ____ (earn) less than males in Asia.>earn|Café A ____ (sell) more tea than Café B.>sells|Country X ____ (consume) 30 million.>consumes')},
+{n:'Past verbs',t:'Write the past simple',how:'Charts about a past year need past verbs. Write the past form.',h:'Regular verbs end in -ed. Irregular verbs change: check yours.',items:dt('like>liked|enjoy>enjoyed|prefer>preferred>Double the last letter before -ed.|earn>earned/earnt|consume>consumed|choose>chose>This verb is irregular: choose, ch_se.|eat>ate>This verb is irregular.|drink>drank>This verb is irregular: drink, dr_nk.|spend>spent>This verb is irregular.|sell>sold>This verb is irregular.|buy>bought>This verb is irregular.|take>took>This verb is irregular.|have>had>This verb is irregular.|is>was|are>were|travel>travelled/traveled>Double the last letter before -ed.')},
+{n:'Verbs in sentences',t:'Complete the sentences',how:'Put the verb in the past simple. All the charts are about past years.',h:'Use one past verb. For be, choose was or were.',items:dt('Australians ____ (like) sports more than New Zealanders.>liked|In 2007, 25% of New Zealanders ____ (choose) art and craft.>chose|Males in Europe ____ (earn) $55,000.>earned|Females in Africa ____ (have) the lowest income.>had|The figures for computer games ____ (be) equal.>were|The percentage for sports ____ (be) 28%.>was|Most female students ____ (take) the bus.>took|Male students ____ (prefer) the car.>preferred|Children ____ (spend) more time on sports.>spent|Both groups ____ (enjoy) computer games.>enjoyed')},
+{n:'Compare',t:'Write the comparative or superlative',how:'Change the word in brackets. Add than or the only if the sentence needs it.',h:'Short words take -er or -est. Long words take more or most.',items:dt('Country X is ____ (high) than Country Y for rice.>higher|The figure for fish is ____ (low) in Country X than in Country Y.>lower|Fruits are the ____ (high) in Country X.>highest|Africa had the ____ (low) income.>lowest|Sports were ____ (popular) in Australia than in New Zealand.>more popular|Bicycles were the ____ (popular) choice, with only 5%. (negative)>least popular>Use least for the smallest number.|The difference is ____ (big) in the Middle East than in Asia.>bigger>Double the last letter before -er.|The bar for Europe is ____ (small) than the bar for North America.>smaller|Karak tea is the ____ (popular) drink at Café A.>most popular|Females earned ____ (little) than males.>less>This word is irregular.')},
+{n:'Read the bars',t:'Which sentence is true?',how:'Look at the two bars. Choose the correct sentence.',items:pk([['',['A is higher than B.','A is lower than B.','A and B are the same.'],0,'Bar A is taller.',mb(44,22)],['',['Both A and B have the same number.','A has a higher number than B.','A has a lower number than B.'],0,'The bars are equal.',mb(34,34)],['',['A is much higher than B.','A and B have almost the same number.','A is much lower than B.'],1,'The bars are very close.',mb(38,35)],['',['A has a lower number than B.','A has a higher number than B.','A and B are equal.'],0,'Bar A is shorter.',mb(14,42)],['',['A is slightly higher than B.','A is slightly lower than B.','A is much lower than B.'],1,'Bar A is only a little shorter.',mb(32,37)],['',['A is twice as high as B.','B is twice as high as A.','A and B are similar.'],1,'Bar B is two times bigger.',mb(20,40)]])},
+{n:'Joining words',t:'Choose the best joining word',how:'Choose the word that fits the meaning and the punctuation.',items:pk([['Males earned $45,000, ____ females earned $35,000.',['while','however'],0,'While joins two parts of one sentence.'],['Country X eats more rice. ____, Country Y eats more bread.',['But','In contrast'],1,'In contrast begins a new sentence, with a comma.'],['The figure was 25% for New Zealanders, ____ only 7% for Australians.',['but','both'],0,'But shows a difference.'],['____ groups had the same percentage.',['Both','While'],0,'Both means the two groups together.'],['Country X has 40 million, ____ 28 million in Country Y.',['compared to','whereas'],0,'Compared to is followed by a number or noun.'],['New Zealanders liked books more. ____, they liked DVDs more.',['Similarly','In contrast'],0,'The second idea is the same kind of idea.'],['____ computer games, the figures were equal.',['For','While'],0,'Use For + category to begin a new comparison.']])},
+{n:'Same meaning',t:'Say it in another way',how:'Complete the second sentence so that it means the same as the first.',h:'Turn the comparison around. Check the verb too.',items:dt('Country X is higher than Country Y. = Country Y is ____ than Country X.>lower|Males earned more than females. = Females earned ____ than males.>less|The two numbers are equal. = Both countries have the ____ number.>same|No bar is higher than fruits. = Fruits are the ____.>highest|A has 40 and B has 20. = A has ____ as many as B.>twice|Sports were more popular than books. = Books were ____ popular than sports.>less|The bars are 35 and 34. = The numbers are ____ the same. (one word)>almost/nearly/about')},
+{n:'Fix the mistake',t:'Correct each sentence',how:'Each sentence has one mistake. Write the whole sentence correctly.',h:'Check the comparison, the verb and small words such as the and than. Copy the rest exactly.',items:dt('Country X is more higher than Country Y.>Country X is higher than Country Y>Do not use two comparison forms together.|Rice is higher in Country X then in Country Y.>Rice is higher in Country X than in Country Y>Check the word after the comparison.|Both countries has the same number.>Both countries have the same number>Both is plural.|Both groups have same percentage.>Both groups have the same percentage>A small word is missing before same.|Fruits are highest in Country X.>Fruits are the highest in Country X>A small word is missing before highest.|They have the almost the same percentage.>They have almost the same percentage>There is one word too many.|The bar chart show six products.>The bar chart shows six products>The subject is singular.|Country Y eat more fish than Country X.>Country Y eats more fish than Country X>The subject is singular.|The figure for females are 45%.>The figure for females is 45%/The figure for females was 45%>The subject is figure, not females.|Males earned more from females.>Males earned more than females>Check the word after more.')}];
+// ---------- unlimited practice ----------
+function gen(){const R=a=>a[Math.floor(Math.random()*a.length)],[ti,c,re,s1,r1,s2,r2]=R([['Hours students spend on each activity',['Reading','Sleeping','Studying'],[/reading/,/sleeping/,/studying/],'Group A',/\bgroup a\b/,'Group B',/\bgroup b\b/],['Favourite sports',['Football','Swimming','Tennis'],[/football/,/swimming/,/tennis/],'boys',/\bboys?\b/,'girls',/\bgirls?\b/],['How visitors travel',['Car','Bus','Plane'],[/\bcars?\b/,/\bbus(es)?\b/,/\bplanes?\b/],'Country A',/\bcountry a\b/,'Country B',/\bcountry b\b/]]),i=Math.floor(Math.random()*3),V=()=>10*(1+Math.floor(Math.random()*9)),v=[[V(),V(),V()],[V(),V(),V()]],z=Math.random();if(z<.25)v[1][i]=v[0][i];else if(z<.4)v[1][i]=v[0][i]+(v[0][i]>80?-4:4);
+ const T={title:ti,uw:'%',pc:1,scale:1,max:100,step:20,tol:2,c:c.map((n,k)=>({n,re:re[k]})),s:[{n:s1,re:r1,v:v[0]},{n:s2,re:r2,v:v[1]}]},a=v[0][i],b=v[1][i],d=Math.abs(a-b),n=c[i].toLowerCase();
+ const ex=!d?`For ${n}, both ${s1} and ${s2} have the same percentage, at ${a}%.`:d<=10?`For ${n}, ${s1} and ${s2} have almost the same percentage. The figure is ${a}% for ${s1} and ${b}% for ${s2}.`:`For ${n}, the percentage for ${s1} is ${a>b?'higher':'lower'} than the percentage for ${s2}. The figure is ${a}% for ${s1}, while it is ${b}% for ${s2}.`;
+ return{T,g:{k:'cat',c:i,ex},svg:`<div class="leg"><span><i></i>${s1}</span><span><i class="b"></i>${s2}</span></div>`+chart(T,cw(),230,{hl:i}),note:`Compare the two groups for ${n}. The numbers are percentages.`}}
+
+// ---------- app shared by the chart tools ----------
+const TASK=id=>TASKS.find(t=>t.id===id);
+const blank=()=>({step:0,q:{},a:{},ck:{},fin:'',edited:false,fc:false});
+let S={task:TASKS[0].id,tasks:{},dr:{},dt:{},set:0,name:'',url:'',nums:false},G=null,gt=0;
+const save=()=>{try{localStorage.setItem(KEYN,JSON.stringify(S))}catch{}},load=d=>{if(d&&d.tasks){S={...S,...d};if(!TASK(S.task))S.task=TASKS[0].id}};
+const P=()=>S.tasks[S.task]=S.tasks[S.task]||blank(),C=()=>TASK(S.task),id=(i,j)=>i+'-'+j,val=(i,j)=>P().a[id(i,j)]||'';
+const good=r=>!r.some(x=>x[0]==='fix'),fbs=r=>r.map(([k,m])=>`<div class="fb ${k}"><b>${{ok:'Correct.',fix:'Fix this.',tip:'Make it stronger.'}[k]}</b>${m}</div>`).join('');
+const chk=(t,g,T)=>clean(t)?check(t,g,T):[['fix','Write your answer first, then check it.']];
+const cardRes=i=>C().cards[i].g.map((g,j)=>chk(val(i,j),g,C())),cardGood=i=>P().ck[i]&&cardRes(i).every(good);
+const norm=s=>clean(s).toLowerCase().replace(/[.,]+$/,'').replace(/ ,/g,',');
+const dOk=(k,i)=>{const it=DRILLS[k].items[i],v=(S.dr[k]||{})[i];return v!=null&&(it.o?v===it.a:it.a.map(norm).includes(norm(v)))};
+const dDone=k=>DRILLS[k].items.filter((_,i)=>(S.dt[k]||{})[i]&&dOk(k,i)).length;
+const cnt=k=>{const p=P(),c=C();return k===0?[c.q.filter((q,i)=>p.q[i]===q[2]).length,c.q.length]:k===1?[DRILLS.reduce((s,_,i)=>s+dDone(i),0),DRILLS.reduce((s,d)=>s+d.items.length,0)]:k===2?[c.cards.filter((_,i)=>cardGood(i)).length,c.cards.length]:0};
+const join=(T,f)=>{let o='';T.cards.forEach((d,i)=>{const v=d.g.map((g,j)=>f(i,j,g).trim());if(v.every(s=>!s))return;const s=d.p.map(x=>typeof x==='string'?x:d.g[x].kind==='phrase'?(v[x].replace(/[.,]+$/,'')||'_____'):v[x]).join('');if(d.br&&o)o=o.trimEnd()+'\n\n';o+=s+' '});return o.trim()};
+const compile=()=>join(C(),(i,j)=>val(i,j)),model=T=>join(T,(i,j,g)=>g.ex);
+const nav=()=>{$('nav').innerHTML=['Read','Verbs','Write','Report'].map((n,i)=>{const c=cnt(i);return`<button data-s="${i}" ${P().step===i?'aria-current="step"':''}>${n}<small>${c?c[0]+' of '+c[1]:'check it'}</small></button>`}).join('')};
+const big=()=>{const n=innerWidth<640;$('big').innerHTML=chart(C(),n?360:760,n?290:330,{nums:S.nums})};
+const top=()=>{const c=C();$('tasks').innerHTML=TASKS.map(t=>`<button data-t="${t.id}" aria-pressed="${t===c}">${t.name}<small>${t.sub}</small></button>`).join('');$('ask').textContent=c.ask;$('ct').textContent=c.title;$('src').textContent=c.src;
+ $('leg').innerHTML=c.s.map((s,i)=>`<span><i class="${i?'b':''}"></i>${s.n}</span>`).join('')+`<button id="nb" aria-pressed="${S.nums}">${S.nums?'Hide numbers':'Show numbers'}</button>`;big()};
+const vRead=()=>{const p=P();return`<h2>Read the graph</h2><p>Answer these questions before you write.</p>${C().q.map((q,i)=>`<div class="card ${p.q[i]===q[2]?'good':''}"><h3>${q[0]}</h3><div class="row" style="margin-top:12px">${q[1].map((a,j)=>`<button class="opt" data-q="${i},${j}" aria-pressed="${p.q[i]===j}">${a}</button>`).join('')}</div>${p.q[i]==null?'':p.q[i]===q[2]?`<div class="fb ok"><b>Correct.</b>${q[1][q[2]]}.</div>`:`<div class="fb fix"><b>Look again.</b>${q[3]}</div>`}</div>`).join('')}<div class="row end"><span></span><button class="go" data-s="1">Go to verbs</button></div>`};
+const dFb=(k,i)=>{const it=DRILLS[k].items[i],n=(S.dt[k]||{})[i];if(!n)return'';return dOk(k,i)?`<div class="fb ok"><b>Correct.</b>${it.why||''}</div>`:`<div class="fb fix"><b>Not yet.</b>${it.h||it.why||DRILLS[k].h||'Try again.'}</div>`+(!it.o&&n>1?`<details><summary>Show the answer</summary><p>${it.a[0]}</p></details>`:'')};
+const vEx=k=>{const d=DRILLS[k],r=S.dr[k]||{};return`<h3>${d.t}</h3><p>${d.how}</p>${d.items.map((it,i)=>`<div class="ex">${it.svg||''}<label class="q" ${it.o?'':`for="d${k}-${i}"`}>${i+1}. ${it.q}</label>${it.o?`<div class="row" style="margin-top:8px">${it.o.map((o,j)=>`<button class="opt" data-do="${k},${i},${j}" aria-pressed="${r[i]===j}">${o}</button>`).join('')}</div>`:`<div class="in2"><input id="d${k}-${i}" data-di="${k},${i}" value="${esc(r[i]??'')}" autocapitalize="off" autocomplete="off" autocorrect="off" spellcheck="false"><button data-dc="${k},${i}">Check</button></div>`}<div id="df${k}-${i}" aria-live="polite">${dFb(k,i)}</div></div>`).join('')}`};
+const vGen=()=>{G=G||gen();return`<h3>New graph practice</h3><p>Write one or two sentences about the graph. You can make a new graph as many times as you like.</p><div class="card">${G.svg}<p class="soft">${G.note}</p><textarea id="gen" rows="2" aria-label="Your sentence" placeholder="Write a full sentence">${esc(G.v||'')}</textarea><div class="row" style="margin-top:10px"><button class="go" id="gck">Check</button><button id="gnew">New graph</button></div><div id="gfb" aria-live="polite">${gFb()}</div></div>`};
+const gFb=()=>{if(!gt)return'';const r=chk(G.v||'',G.g,G.T);return fbs(r)+(gt>1||good(r)?`<details><summary>Compare with an example</summary><p>${G.g.ex}</p></details>`:'')};
+const sets=()=>DRILLS.map((d,i)=>`<button data-set="${i}" aria-pressed="${S.set===i}">${d.n}<small>${dDone(i)} of ${d.items.length}</small></button>`).join('')+`<button data-set="-1" aria-pressed="${S.set===-1}">New graphs<small>no limit</small></button>`;
+const vVerb=()=>`<h2>${LANG}</h2><div class="sets" id="sets">${sets()}</div><div id="exs">${S.set<0?vGen():vEx(S.set)}</div><div class="row end"><button data-s="0">Back</button><button class="go" data-s="2">Go to writing</button></div>`;
+const cardFb=i=>{const n=P().ck[i],d=C().cards[i];if(!n)return'';const r=cardRes(i);return r.map((x,j)=>(r.length>1?`<p class="soft" style="margin-bottom:0">Gap ${j+1}</p>`:'')+fbs(x)).join('')+(n>1||r.every(good)?`<details><summary>Compare with an example</summary><p>${d.p.map(x=>typeof x==='string'?x:d.g[x].ex).join('')}</p></details>`:'')};
+const vWrite=()=>{const c=C();return`<h2>Write one part at a time</h2><p>Press Check for feedback. Then correct your sentence, and the feedback changes as you type.</p>${c.cards.map((d,i)=>`<section class="card ${cardGood(i)?'good':''}" id="c${i}" data-c="${i}"><h3>${d.t}</h3>${chart(c,cw(),230,{hl:d.hl,nums:S.nums})}<div class="frame">${d.p.map(x=>typeof x==='string'?(x==='.'?'':`<span>${x}</span>`):`<textarea id="g${id(i,x)}" data-g="${id(i,x)}" rows="2" aria-label="${d.t}, answer ${x+1}" placeholder="${d.g.length>1?'Gap '+(x+1):d.g[x].kind==='phrase'?'Complete the sentence':d.ph||'Write a full sentence'}">${esc(val(i,x))}</textarea>`).join('')}</div>
+<details><summary>Help me</summary><p>${d.hint}</p><div class="bank">${d.bank.map(b=>`<button data-b="${b}">${b}</button>`).join('')}</div></details><button class="go" data-ck="${i}">Check</button><div id="f${i}" aria-live="polite">${cardFb(i)}</div></section>`).join('')}<div class="row end"><button data-s="1">Back</button><button class="go" data-s="3">Build my report</button></div>`};
+const wn=t=>(t.match(/[A-Za-z0-9$][\w'’,.%é-]*/g)||[]).length;
+function report(t,T){const o=[],n=wn(t),[f,bad]=spell(clean(t)),x=f.toLowerCase(),add=(k,m)=>o.push([k,m]);
+ if(n<10)return[['fix','Write your report first. Your sentences from the Write step appear here.']];
+ if(/_{3}/.test(t))add('fix','There are still empty gaps (_____). Complete them.');
+ const ps=t.trim().split(/\n\s*\n/).length;ps<2?add('fix','Use paragraphs. Leave an empty line after the introduction and overview.'):add('ok',`You have ${ps} paragraphs.`);
+ /\b(overall|in general|it is clear|generally)\b/.test(x)?add('ok','You have an overview.'):add('fix','Add an overview sentence, beginning with Overall.');
+ const all=T.s.flatMap(s=>s.v),df=T.s[0].v.map((a,i)=>Math.abs(a-T.s[1].v[i])),wr=nums(x.replace(/\b(two|six|seven|five)\b/g,''),T).filter(a=>![...all,...df].some(d=>near(a,d,T)||noUnit(a,d,T))&&!T.s.some(s=>s.v.some((p,i)=>s.v.some(q=>near(a,Math.abs(p-q),T)))));
+ wr.length?add('fix',`Check ${wr.length>1?'these numbers':'this number'}: ${[...new Set(wr.map(a=>a.raw))].slice(0,3).join(', ')}. I cannot find ${wr.length>1?'them':'it'} in the graph.`):add('ok','Your numbers match numbers in the graph.');
+ reportType(x,T,add);
+ spellFb(bad).forEach(b=>o.push(b));mech(clean(t),1).forEach(b=>o.push(b));
+ n<150?add('tip',`You have ${n} words. The task asks for at least 150. Add more details or comparisons.`):add('ok',`You have ${n} words.`);return rank(o)}
+const repFb=()=>P().fc?fbs(report(P().fin,C()))+`<details><summary>Compare with a model report</summary><p class="model">${model(C())}</p></details>`:'';
+const vRep=()=>{const p=P();if(!p.edited)p.fin=compile();return`<h2>Check your report</h2><p>Your sentences are together now. Read them, improve them here, then check the whole report.</p><textarea id="fin" rows="14" aria-label="My report" placeholder="Complete the Write step, or type your report here.">${esc(p.fin)}</textarea><p class="soft" id="wc"></p><div class="row"><button class="go" id="fck">Check my report</button><button id="reb">Use my sentences again</button></div><div id="ffb" aria-live="polite">${repFb()}</div>
+<div class="card"><h3>Send it to your teacher</h3><label class="l" for="nm">Name</label><input id="nm" value="${esc(S.name)}" autocomplete="name"><p class="soft">Copy the report and paste it where your teacher asks. Your writing stays on this device until you do.</p><button class="go" id="cp">Copy my report</button> <span id="cm" role="status"></span></div>
+<div class="row end"><button data-s="2">Back</button></div><details><summary>Start this task again</summary><p>This deletes your answers for ${C().name}.</p><button id="rst">Delete my answers</button></details>`};
+const wc=()=>{if($('wc'))$('wc').textContent=wn(P().fin)+' words'};
+const draw=()=>{nav();$('view').innerHTML=[vRead,vVerb,vWrite,vRep][P().step]();wc()},all=()=>{top();draw()},setTask=k=>{S.task=k;save();all()};
+const upCard=i=>{$('f'+i).innerHTML=cardFb(i);$('c'+i).classList.toggle('good',!!cardGood(i));nav()};
+const upD=(k,i)=>{$(`df${k}-${i}`).innerHTML=dFb(k,i);$('sets').innerHTML=sets();nav();save()};
+const put=(o,k,i,v)=>{(o[k]=o[k]||{})[i]=v};
+let last=null;document.addEventListener('focusin',e=>{if(e.target.dataset.g)last=e.target});
+document.addEventListener('input',e=>{const d=e.target.dataset,p=P(),v=e.target.value;
+ if(d.di){const[k,i]=d.di.split(',');put(S.dr,k,i,v);if((S.dt[k]||{})[i])upD(+k,+i)}
+ else if(d.g){p.a[d.g]=v;const i=+d.g.split('-')[0];if(p.ck[i])upCard(i)}
+ else if(e.target.id==='gen'){G.v=v;if(gt)$('gfb').innerHTML=gFb();return}
+ else if(e.target.id==='fin'){p.fin=v;p.edited=true;wc();if(p.fc)$('ffb').innerHTML=repFb()}
+ else if(e.target.id==='nm')S.name=v;else if(e.target.id==='url'){S.url=v.trim();qr()}else if(e.target.id==='qt')qr();save()});
+document.addEventListener('keydown',e=>{const d=e.target.dataset;if(e.key!=='Enter'||e.shiftKey||e.isComposing)return;const b=d.di?`[data-dc="${d.di}"]`:d.g?`[data-ck="${d.g.split('-')[0]}"]`:e.target.id==='gen'?'#gck':0;if(b){e.preventDefault();document.querySelector(b).click()}});
+document.addEventListener('click',async e=>{const b=e.target.closest('button');if(!b)return;const d=b.dataset,p=P();
+ if(d.t){setTask(d.t);return}
+ if(d.s){p.step=+d.s;save();draw();$('nav').scrollIntoView();return}
+ if(d.q){const[i,j]=d.q.split(',').map(Number);p.q[i]=j;save();draw();return}
+ if(d.set){S.set=+d.set;save();draw();return}
+ if(d.do){const[k,i,j]=d.do.split(',').map(Number);put(S.dr,k,i,j);put(S.dt,k,i,1);b.parentNode.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));upD(k,i);return}
+ if(d.dc){const[k,i]=d.dc.split(',').map(Number);put(S.dt,k,i,((S.dt[k]||{})[i]||0)+1);if((S.dr[k]||{})[i]==null)put(S.dr,k,i,'');upD(k,i);return}
+ if(d.ck){const i=+d.ck;p.ck[i]=(p.ck[i]||0)+1;upCard(i);save();return}
+ if(d.b){const c=b.closest('[data-c]');let t=last&&c.contains(last)?last:null;if(!t){const g=[...c.querySelectorAll('[data-g]')];t=g.find(x=>!x.value)||g[0]}t.value=(t.value.trimEnd()+' '+d.b).trim();t.dispatchEvent(new Event('input',{bubbles:true}));last=t;return}
+ switch(b.id){
+ case'nb':S.nums=!S.nums;save();top();if(p.step===2)draw();break;
+ case'gck':gt++;$('gfb').innerHTML=gFb();break;case'gnew':G=null;gt=0;draw();$('gen').focus({preventScroll:true});break;
+ case'fck':p.fc=true;$('ffb').innerHTML=repFb();save();break;case'reb':p.edited=false;draw();save();break;case'rst':S.tasks[S.task]=blank();save();all();break;
+ case'cp':{const t=`Name: ${S.name}\nTask: ${C().name}\n\n${p.fin}`;try{await navigator.clipboard.writeText(t);$('cm').textContent='Copied. Now paste it.'}catch{$('fin').focus();$('fin').select();$('cm').textContent='Copying is blocked here. Your report is selected, so copy it yourself.'}break}
+ case'qrbtn':$('url').value=base();qr();$('dlg').showModal();break;case'qx':$('dlg').close()}});
+const here=()=>/^https?:$/.test(location.protocol)&&!/claude|localhost|127\.0/.test(location.hostname)?location.href.split('#')[0]:HOME,base=()=>S.url||here();
+$('qt').innerHTML=`<option value="">Whole tool</option>`+TASKS.map(t=>`<option value="${t.id}">${t.name}</option>`).join('');
+function qr(){const h=$('qt').value;try{const q=qrcode(0,'M');q.addData(base().split('#')[0]+(h?'#'+h:''));q.make();$('qr').innerHTML=q.createSvgTag({cellSize:4,margin:16,scalable:true})}catch{$('qr').textContent='This link is too long for a QR code.'}}
+const route=()=>{const h=location.hash.slice(1);if(TASK(h)&&h!==S.task)setTask(h)};addEventListener('hashchange',route);
+let rw=innerWidth;addEventListener('resize',()=>{if((rw<640)!==(innerWidth<640))big();rw=innerWidth});
+const start=d=>{try{load(JSON.parse(localStorage.getItem(KEYN)))}catch{}load(d);all();route()};
+window.claude?.hot?.snapshot?.(()=>S);window.claude?.hot?.ready?window.claude.hot.ready(start):start(window.claude?.hot?.data);
+window.coach={TASKS,DRILLS,chk,report,model,gen};
+
+}
+</script></body></html>
