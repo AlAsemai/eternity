@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Text Level Checker for English Teachers | Eternity</title>
+<meta name="claude:search" content="A free vocabulary profiler for English teachers. Paste a reading text, choose the class level and see what share of the words students should know, with a use, support or rewrite verdict. Difficult words are marked and sorted into teach, replace or known, then turned into a prompt or word list. Ivory and gold with lilac headings. Similar to VocabProfile.">
+<meta name="description" content="Free text level checker for English teachers. Paste a reading text, choose your class level and see how many words students are likely to know, which words to teach and which to replace. No sign-up.">
+<link rel="canonical" href="https://eternity.alasemai.com/text-level-checker/">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Text Level Checker","url":"https://eternity.alasemai.com/text-level-checker/","description":"Free text level checker for English teachers. Paste a reading text, choose your class level and see how many words students are likely to know, which words to teach and which to replace. No sign-up.","applicationCategory":"EducationalApplication","operatingSystem":"Any","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Person","name":"Dr. Kholoud Ismail Srour AlZaanin"}}</script>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600&family=Cormorant+Garamond:wght@600;700&family=Manrope:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#FAF8F2;--ink:#3f3266;--card:#fff;--soft:#75562a;--line:#dccba7;--edge:#a48648;--teal:#6f4fbf;--claret:#a02c50;--amber:#80602D;--on:#fff;--m1:#f3dd9f;--m2:#f8c9d5}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Manrope,system-ui,sans-serif;overflow-x:clip}
+main,header,footer{max-width:1240px;margin:auto;padding:0 max(4vw,16px)}
+h1,h2,h3{line-height:1.1;font-weight:600;margin:0;text-wrap:balance;font-family:"Cormorant Garamond",Georgia,serif;color:var(--teal)}h1{font-size:clamp(38px,5.4vw,58px)}h2{font-size:32px;margin:40px 0 6px}p{margin:0 0 12px;max-width:70ch}
+button,select,textarea{font:inherit;color:inherit}button,select{min-height:44px;border:1px solid var(--edge);background:var(--card);padding:0 14px;border-radius:4px;cursor:pointer}
+button.go,a.go{background:var(--amber);border-color:var(--amber);color:var(--on);font-weight:600}
+:focus-visible{outline:3px solid var(--claret);outline-offset:2px}.note{color:var(--soft);font-size:14px}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>
+header{padding-top:28px}header p{margin:8px 0 18px}
+.set{display:flex;flex-wrap:wrap;gap:12px 18px;align-items:end;margin-bottom:18px}.set label{display:grid;gap:4px;font-size:14px;font-weight:600}.set label.c{display:flex;align-items:center;gap:8px;min-height:44px}.set input{width:20px;height:20px;accent-color:var(--teal)}
+.two{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:20px}@media(max-width:680px){.two{grid-template-columns:minmax(0,1fr)}}
+textarea{width:100%;height:330px;padding:14px;background:var(--card);border:1px solid var(--edge);border-radius:4px;resize:vertical;display:block}
+.row{display:flex;flex-wrap:wrap;gap:10px;margin-top:10px;align-items:center}
+#v{padding:22px;color:var(--on);background:var(--teal);border-radius:4px;display:flex;flex-direction:column}
+#v.mid{background:var(--amber)}#v.low{background:var(--claret)}#v b{font-size:clamp(60px,9vw,96px);line-height:1;font-weight:800;font-variant-numeric:tabular-nums}#v h2{margin:12px 0 6px;font-size:32px;color:inherit}#v p{margin:0 0 8px}#v .e{margin-top:auto;padding-top:12px;border-top:1px solid;font-size:14px}
+</style>
+<style>.top{border-bottom:1px solid var(--line);background:#fff}.top div{max-width:1240px;margin:auto;padding:12px max(4vw,16px);display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;justify-content:space-between}.top a{display:flex;align-items:center;gap:10px;min-height:44px;text-decoration:none;color:var(--teal);font:600 20px Cinzel,Georgia,serif;letter-spacing:.08em}.top a.all{font:600 15px Manrope,system-ui,sans-serif;letter-spacing:0;color:var(--amber)}.top svg{width:42px;height:28px}</style>
+<div class="top"><div><a href="https://eternity.alasemai.com/"><svg viewBox="0 0 44 30" aria-hidden="true"><path d="M22 15c-4-6-8-9-12-9a9 9 0 0 0 0 18c4 0 8-3 12-9zm0 0c4 6 8 9 12 9a9 9 0 0 0 0-18c-4 0-8 3-12 9z" fill="none" stroke="#a48648" stroke-width="3.2"/></svg>ETERNITY</a><a class="all" href="https://eternity.alasemai.com/#cat">All tools</a></div></div>
+<header><h1>Text Level Checker</h1><p>Paste a reading text and see whether your students can read it. Free, with no sign-up. Your text stays in your browser.</p>
+<div class="set">
+<label for="lv">Class level<select id="lv"><option value="0">A1 (first 1,000 words)</option><option value="1">A2 (first 2,000)</option><option value="2">B1 (first 3,000)</option><option value="3">B2 (first 5,000)</option></select></label>
+<label for="by">Judge words by<select id="by"><option value="c">CEFR level</option><option value="k">Frequency (K-1, K-2…)</option></select></label>
+<label class="c" for="nm"><input type="checkbox" id="nm">Count names as known</label></div>
+</header>
+<main><div class="two"><div><textarea id="t" aria-label="Text to check" spellcheck="false" placeholder="Paste the text here"></textarea>
+<div class="row"><button id="ct">Copy text</button><button id="cl">Clear</button><button id="ex">Load example</button><button type="button" id="un" hidden>Bring back previous text</button><span class="note" id="st"></span></div><label class="note" for="ai" hidden style="gap:8px;align-items:center;min-height:44px"><input type="checkbox" id="ai" style="width:20px;height:20px;accent-color:var(--teal)">Add an AI-use note when I copy a text written here</label></div>
+<section id="v" aria-live="polite"></section></div>
+
+<style>
+#k{display:grid;grid-template-columns:repeat(auto-fit,minmax(84px,1fr));gap:6px;margin-top:12px}
+#k div{background:var(--card);padding:8px 10px;border-radius:4px;border:2px solid transparent}#k .on{border-color:var(--ink)}#k span{display:block;font-size:14px;color:var(--soft)}#k b{font-size:20px;font-variant-numeric:tabular-nums}#k i{display:block;height:6px;margin-top:4px;background:var(--claret)}#k .mid i{background:var(--amber)}#k .ok i{background:var(--teal)}
+#m{background:var(--card);padding:18px 20px;border-radius:4px;white-space:pre-wrap;line-height:1.9;overflow-wrap:break-word;margin-top:12px;max-width:none}
+#m button{all:unset;cursor:pointer;background:var(--m2);padding:1px 3px;border-radius:3px}#m button.teach{background:var(--m1)}#m button:focus-visible{outline:3px solid var(--claret)}
+.key span{padding:1px 6px;border-radius:3px;color:var(--ink)}
+</style>
+<h2 id="kh"></h2><p class="note" id="kn"></p><div id="k"></div>
+<h2>Marked Text</h2><p class="note key"><span style="background:var(--m2)">Pink</span> = replace. <span style="background:var(--m1)">Yellow</span> = teach as new vocabulary. Tap a word if your students already know it.</p><div id="m"></div>
+
+<style>
+table{width:100%;border-collapse:collapse;margin-top:12px;background:var(--card);border-radius:4px}th,td{text-align:start;padding:10px 12px;border-bottom:1px solid var(--line)}th{font-size:14px}td b{font-size:17px}
+.seg{display:flex}.seg button{border-radius:0;margin-inline-start:-1px;padding:0 10px;font-size:14px}.seg button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+#kw button{margin:0 6px 6px 0;font-size:14px}
+@media(max-width:600px){table thead{display:none}tr{display:grid;grid-template-columns:minmax(0,1fr) auto;padding:10px 12px;border-bottom:1px solid var(--line)}td{border:0;padding:3px 0}td.a{grid-column:1/-1}.seg button{flex:1}}
+</style>
+<h2>Words Above the Level</h2><p id="wn"></p><table><thead><tr><th>Word</th><th>Band and level</th><th>Uses</th><th>What to do</th></tr></thead><tbody id="w"></tbody></table>
+<div id="kb"><h3 style="margin:24px 0 6px;font-size:18px">Words you marked as known</h3><p class="note">Saved in this browser and used for every text. Tap one to remove it.</p><div id="kw"></div></div>
+
+<style>pre{white-space:pre-wrap;font:15px/1.5 Manrope,system-ui,sans-serif;background:var(--card);padding:16px;border-radius:4px;max-height:300px;overflow:auto;margin:12px 0 0}#ls{padding-inline-start:20px}#ls li{margin-bottom:8px;max-width:80ch}</style>
+<h2>Fix This Text</h2><p>Copy this prompt into any AI tool. It follows your choices above. Then paste the new text back at the top and check it again.</p><div class="row"><button id="fx" hidden>Rewrite</button><button class="go" id="cp">Copy prompt</button><button id="cg">Copy word list to teach</button><span id="cs" class="note" role="status"></span></div><pre id="p"></pre>
+<h2>Need a New Text?</h2><p>Fill this in to get a writing prompt for your class level. Paste it into any AI tool, then check the result here.</p><style>#g{background:var(--card);border-radius:4px;padding:16px 18px 18px;margin-bottom:20px}#g h2{margin:0 0 10px;font-size:20px}#g .f{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr) minmax(0,1fr);gap:12px}#g label{display:grid;gap:4px;font-size:14px;font-weight:600}#g .w{grid-column:1/-1}#g input{font:inherit;font-size:16px;font-weight:400;color:inherit;min-height:44px;width:100%;padding:0 12px;border:1px solid var(--edge);border-radius:4px;background:#fff}#g select{width:100%;font-weight:400;font-size:16px}#lg{list-style:none;margin:12px 0 0;padding:0}#lg li{display:grid;grid-template-columns:64px minmax(0,1fr) 60px;gap:10px;align-items:center;padding:4px 0;font-size:15px}#lg i{height:12px;background:var(--claret);border-radius:2px}#lg .mid i{background:var(--amber)}#lg .ok i{background:var(--teal)}@media(max-width:600px){#g .f{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}#g .f label:first-child{grid-column:1/-1}}[hidden]{display:none!important}</style>
+<form id="g"><div class="f">
+<label for="tp">Topic<input id="tp" maxlength="200" placeholder="For example, saving water in Oman"></label>
+<label for="ty">Text type<select id="ty"><option>Article</option><option>Story</option><option>Description</option><option>Dialogue</option><option>Email</option><option>Opinion text</option></select></label>
+<label for="ln2">Length<select id="ln2"><option value="100">100 words</option><option value="150">150 words</option><option value="200">200 words</option><option value="300">300 words</option><option value="400">400 words</option></select></label>
+<label class="w" for="vo">New words to include (optional, separate with commas)<input id="vo" maxlength="300" placeholder="For example, reservoir, shortage, irrigation"></label></div>
+<div class="row"><button class="go" id="mk" type="submit">Copy writing prompt</button><button type="button" id="sp" hidden>Stop</button><span class="note" id="gs" role="status"></span></div><ul id="lg"></ul></form>
+<h2>Long Sentences</h2><p id="ln"></p><ul id="ls"></ul>
+<h2>What This Can't Check</h2><p>Facts, grammar, idioms, cultural fit, and meanings: "bank" counts as easy even when it means a river bank. Read the text yourself before you use it.</p></main>
+<style>.next{background:#EEE5D4;border-block:1px solid var(--line);margin-top:48px}.next div{max-width:1240px;margin:auto;padding:40px max(4vw,16px)}.next h2{margin:0 0 8px;font-size:clamp(30px,4vw,40px)}a.go{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:4px;text-decoration:none;font-weight:600;color:#fff}</style>
+<section class="next"><div><h2>Turn a Text Into a Whole Lesson</h2><p>Eternity Assistant builds an interactive lesson from your own material, adapted to your learners' age, level, setting and the teaching approach you choose.</p><a class="go" href="https://eternity.alasemai.com/?request=Eternity%20Assistant">Request access to Eternity Assistant</a></div></section>
+<footer style="padding-block:28px 48px"><details><summary style="cursor:pointer;min-height:44px;font-weight:600">Method and references</summary>
+<p>Words are counted as flemmas: a headword with its inflected forms, whatever the part of speech. Numbers count as known. Bands come from a different corpus than Lextutor's BNC lists, so scores will differ from Lextutor. The link between class levels and word counts is a working guide, not a fixed standard. Sentence limits are also a guide.</p>
+<p>98% and 95% are common targets, not strict cut-offs. A 2025 partial replication found no significant difference between 90%, 95% and 98% with advanced learners.</p>
+<p>Hu, M., &amp; Nation, P. (2000). Unknown vocabulary density and reading comprehension. Reading in a Foreign Language, 13(1).<br>Laufer, B., &amp; Ravenhorst-Kalovski, G. C. (2010). Lexical threshold revisited. Reading in a Foreign Language, 22(1).<br>Webb, S., Pellicer-Sánchez, A., &amp; Wang, A. (2025). Lexical coverage and reading comprehension revisited. Reading in a Foreign Language, 37(1).</p>
+<p>Word data: CEFR-J Wordlist 1.5, compiled by Yukio Tono, Tokyo University of Foreign Studies. Octanove Vocabulary Profile C1/C2 1.0 (CC BY-SA 4.0). wordfreq by Robyn Speer (CC BY-SA 4.0). The combined list is shared under CC BY-SA 4.0.</p></details></footer>
+<script src="words.js"></script>
+<script>
+{
+const $=i=>document.getElementById(i),esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const LV=['A1','A2','B1','B2','C1','C2'],CAP=[1,2,3,5],SEN=[10,15,20,25];
+const EX=`Every summer, thousands of visitors travel to Salalah in the south of Oman. From June to September, light rain and thick fog cover the mountains, and the dry hills turn green. This season is called the khareef. While other cities in the region suffer from extreme heat, Salalah stays cool and pleasant.
+
+Families often drive to Wadi Darbat, where they can see waterfalls and camels near the river. Many visitors also buy frankincense, a fragrant resin that people in Dhofar have harvested for centuries. Local farmers sell coconuts, bananas and papayas at small shops beside the road.
+
+Tourism brings new jobs to the city, but it also creates challenges. Heavy traffic causes long delays, and some visitors leave rubbish near the waterfalls. The government is encouraging everyone to protect the environment, so that future generations can enjoy the same beautiful landscape.`;
+const F=new Map;
+for(const l of WORDS.split('\n')){const p=l.split(' '),[h,i]=p[0].split(':'),[k,c]=i.split('.'),o={h,k:+k,c:c==='-'?9:+c};p[0]=h;for(const f of p)if(!F.has(f)||f===h)F.set(f,o)}
+let S={t:EX,lv:2,by:'c',nm:true,known:[],pick:{},tp:'',ty:'Article',ln:'200',vo:'',ai:false,note:true,prev:null},A;
+const save=()=>{try{localStorage.setItem('eternity-tlc1',JSON.stringify(S))}catch(e){}};
+const NUM={k:1,c:0};
+function look(w){
+ let x=w.toLowerCase().replace(/[’‘]/g,"'");
+ if(F.has(x))return F.get(x);
+ const b=x.replace(/n't$|'(s|re|ve|ll|d|m)$|'$/,'');
+ if(x!==b){const q={ca:'can',wo:'will',sha:'shall'}[b]||b;if(F.has(q))return F.get(q);x=q}
+ for(const [a,c] of [[/is(e|es|ed|ing|ation)$/,'iz$1'],[/our/,'or'],[/lled$/,'led'],[/lling$/,'ling']]){const y=x.replace(a,c);if(y!==x&&F.has(y))return F.get(y)}
+ if(x.includes('-')){const p=x.split('-').filter(Boolean).map(y=>/^\d+$/.test(y)?{h:y,...NUM}:F.get(y));if(p.length&&p.every(Boolean))return{h:x,k:Math.max(...p.map(y=>y.k)),c:Math.max(...p.map(y=>y.c))}}
+ return{h:x,k:99,c:9}}
+const hard=o=>S.by==='k'?o.k>CAP[S.lv]:o.c===9?o.k>CAP[S.lv]:o.c>S.lv;
+function analyse(s=S.t){
+ const T=[],re=/[A-Za-zÀ-ɏ]+(?:[’'\-][A-Za-zÀ-ɏ]+)*|\d[\d,.]*\d|\d/g;let m,e=0;
+ while(m=re.exec(s)){const w=m[0],gap=s.slice(e,m.index);T.push({w,i:m.index,start:!T.length||/[.!?:\n]/.test(gap)||/^\s*["“'‘(]*$/.test(gap)&&/["“]/.test(gap),cap:/^[A-ZÀ-Þ]/.test(w),o:/^\d/.test(w)?{h:w,...NUM}:look(w)});e=m.index+w.length}
+ const inName=new Set,title=new Set;
+ let p=0;for(const l of s.split('\n')){const q=T.filter(t=>t.i>=p&&t.i<p+l.length);if(q.length>1&&!/[.!?]["”']?\s*$/.test(l)&&q.filter(t=>t.cap).length/q.length>.5)q.forEach(t=>title.add(t));p+=l.length+1}
+ for(const t of T)if(t.cap&&!t.start&&!title.has(t)&&t.w.length>1)inName.add(t.o.h);
+ const K=new Set(S.known);
+ for(const t of T){t.name=S.nm&&t.cap&&(t.o.k===99||inName.has(t.o.h)&&t.o.k>1&&hard(t.o));t.kn=K.has(t.o.h);t.hard=!t.name&&!t.kn&&hard(t.o)}
+ const G=new Map;for(const t of T)if(t.hard){const g=G.get(t.o.h)||{o:t.o,n:0,i:t.i,w:t.w};g.n++;G.set(t.o.h,g)}
+ const W=[...G.values()].sort((a,b)=>b.n-a.n||a.o.k-b.o.k);
+ for(const g of W)g.act=S.pick[g.o.h]||(g.n>1||(S.by==='k'||g.o.c===9?g.o.k<=CAP[S.lv]+1:g.o.c===S.lv+1)?'teach':'swap');
+ const sent=s.split(/(?<=[.!?]["”']?)\s+|\n+/).map(x=>x.trim()).filter(Boolean).map(x=>({x,n:(x.match(re)||[]).length})).filter(x=>x.n);
+ return{T,W,sent,n:T.length,bad:T.filter(t=>t.hard).length}}
+const pc=(a,b)=>b?Math.floor(a/b*1000+1e-9)/10:0,f1=x=>x.toFixed(1)+'%',pl=(n,w)=>n+' '+w+(n===1?'':'s');
+const lab=o=>(o.k>20?(o.k===99?'Not in lists':'Beyond 20K'):'K-'+o.k)+(o.c<9?', '+LV[o.c]:'');
+const rules=()=>`- Use only the ${(CAP[S.lv]*1000).toLocaleString('en')} most frequent English words and words at ${LV[S.lv]} level or below, plus real names.
+- Keep every sentence to ${SEN[S.lv]} words or fewer.`;
+function fixPrompt(a,t){const sw=a.W.filter(g=>g.act==='swap').map(g=>g.o.h),te=a.W.filter(g=>g.act==='teach').map(g=>g.o.h);
+ return `Rewrite the text below for ${LV[S.lv]} learners of English.
+${rules()}${sw.length?'\n- Replace these words with simpler ones: '+sw.join(', ')+'.':''}${te.length?'\n- Keep these words, because I will teach them: '+te.join(', ')+'.':''}
+- Keep the same meaning and about ${a.n} words. Do not add new facts.
+- Give only the rewritten text.
+
+Text:
+${t.trim()}`}
+function draw(){
+ A=analyse();const{T,W,n,bad}=A,p=pc(n-bad,n),v=$('v'),sw=W.filter(g=>g.act==='swap'),te=W.filter(g=>g.act==='teach');
+ $('st').textContent=pl(n,'word')+(n&&n<100?'. Under 100 words, one word changes the score a lot.':'');
+ const c=p>=98?0:p>=95?1:p>=90&&!sw.length?3:2;v.className=n?['','mid','low','mid'][c]:'';
+ const aft=pc(n-te.reduce((a,g)=>a+g.n,0),n);
+ v.innerHTML=!n?'<h2>Paste a text to begin</h2>':`<b>${f1(p)}</b><h2>${['Ready to use','Use it with support','Rewrite it first','Teach the new words first'][c]}</h2><p>${['At least 98% of the words are within '+LV[S.lv]+' level.','Pre-teach or gloss the marked words.','Too many words are above '+LV[S.lv]+' level.','Every word above '+LV[S.lv]+' is one you chose to teach. Explain them before reading.'][c]}${bad?' About 1 word in '+Math.round(n/bad)+' may be unknown.':''}</p>${sw.length?`<p>Replacing the ${pl(sw.length,'pink word')} would bring it to about ${f1(aft)}.</p>`:''}<p class="e">98% or more: use it. 95–98%: give support. Below 95%: rewrite.</p>`;
+ const kk=S.by==='k',steps=kk?[1,2,3,4,5,6,7,8,9,10]:[0,1,2,3,4,5],
+ cum=steps.map(s=>pc(T.filter(t=>t.name||t.kn||(kk?t.o.k:t.o.c)<=s).length,n)),
+ hit=cum.findIndex(x=>x>=98),nm=s=>kk?'K-'+s:LV[s],cur=kk?CAP[S.lv]:S.lv;
+ $('kh').textContent=!n?'Cumulative coverage':hit<0?`The text does not reach 98% by ${nm(steps[steps.length-1])}`:`The text reaches 98% at ${nm(steps[hit])}`;
+ $('kn').textContent=(kk?'Share of the text covered by the first 1,000 words, 2,000 words and so on.':'Share of the text covered up to each level. Words with no CEFR level are left out here; the score above judges them by frequency.')+' Your class is outlined.';
+ $('k').innerHTML=steps.map((s,i)=>`<div class="${cum[i]>=98?'ok':cum[i]>=95?'mid':''} ${s===cur?'on':''}"><span>${nm(s)}</span><b>${cum[i].toFixed(1)}</b><i style="width:${cum[i]}%"></i></div>`).join('');
+ const act=new Map(W.map(g=>[g.o.h,g.act]));let h='',e=0;
+ for(const t of T){if(!t.hard)continue;h+=esc(S.t.slice(e,t.i))+`<button data-k="${esc(t.o.h)}" class="${act.get(t.o.h)}" title="${esc(lab(t.o))}">${esc(t.w)}</button>`;e=t.i+t.w.length}
+ $('m').innerHTML=h+esc(S.t.slice(e));
+ $('wn').textContent=W.length?`${pl(W.length,'word')} above ${LV[S.lv]}. Suggested to teach: words that are repeated or just above the level. Change any choice.`:'No words above the level.';
+ $('w').innerHTML=W.map(g=>`<tr><td><b>${esc(g.o.h)}</b></td><td>${lab(g.o)}</td><td>${g.n}×</td><td class="a"><div class="seg" role="group" aria-label="${esc(g.o.h)}">${[['teach','Teach'],['swap','Replace'],['known','Known']].map(([a,l])=>`<button data-w="${esc(g.o.h)}" data-a="${a}" aria-pressed="${g.act===a}">${l}</button>`).join('')}</div></td></tr>`).join('');
+ $('kb').hidden=!S.known.length;$('kw').innerHTML=S.known.map(w=>`<button data-r="${esc(w)}" aria-label="Remove ${esc(w)}">${esc(w)} ×</button>`).join('');
+ const lim=SEN[S.lv],L=A.sent.filter(x=>x.n>lim).sort((a,b)=>b.n-a.n);
+ $('ln').textContent=n?`The average sentence has ${Math.round(n/A.sent.length)} words. `+(L.length?`${L.length} of ${A.sent.length} go over ${lim} words, a guide limit for ${LV[S.lv]}.`:`None go over ${lim} words, a guide limit for ${LV[S.lv]}.`):'';
+ $('ls').innerHTML=L.map(x=>`<li><b>${x.n} words:</b> ${esc(x.x)}</li>`).join('');
+ $('p').textContent=n?fixPrompt(A,S.t):'';
+ $('un').hidden=S.prev==null;$('fx').disabled=!n;
+ save()}
+const know=w=>{if(!S.known.includes(w))S.known.push(w);draw()};
+document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const d=b.dataset;
+ if(d.k)know(d.k);else if(d.r){S.known=S.known.filter(x=>x!==d.r);draw()}
+ else if(d.w){if(d.a==='known')know(d.w);else{S.pick[d.w]=d.a;draw();document.querySelector(`[data-w="${CSS.escape(d.w)}"][data-a="${d.a}"]`)?.focus()}}});
+const copy=async(x,ok)=>{try{await navigator.clipboard.writeText(x);$('cs').textContent=ok}catch(e){$('cs').textContent='Copying was blocked. Select the text and copy it.'}};
+$('cp').onclick=()=>copy($('p').textContent,'Prompt copied');
+$('cg').onclick=()=>{const g=A.W.filter(x=>x.act==='teach');if(!g.length)return $('cs').textContent='No words are set to Teach';
+ copy('Word\tLevel\tSentence\n'+g.map(x=>`${x.o.h}\t${lab(x.o)}\t${A.sent.find(q=>q.x.includes(x.w))?.x||''}`).join('\n'),'Word list copied. It pastes into Word or Excel.')};
+const ids={tp:'tp',ty:'ty',ln2:'ln',vo:'vo'},targets=()=>S.vo.split(/[,;\n]/).map(x=>x.trim()).filter(Boolean);
+const newPrompt=()=>`Write a reading text for ${LV[S.lv]} learners of English at university.
+- Topic: ${S.tp.trim()}
+- Text type: ${S.ty}
+- Length: about ${S.ln} words, in short paragraphs, with no title.
+${rules()}${targets().length?'\n- Use each of these new words at least twice, in sentences that make the meaning clear: '+targets().join(', ')+'.':''}
+- Sound natural, not like a list. Do not invent statistics, quotations or research. Use only facts you are sure of.
+- Give only the text, in plain text with no markdown.`;
+// Score for the writing loop: words the teacher asked to include or chose to teach are allowed.
+function rate(t,ok){const a=analyse(t),bad=a.T.filter(x=>x.hard&&!ok.has(x.o.h)),lim=SEN[S.lv],long=a.sent.filter(x=>x.n>lim);
+ return{a,t,p:pc(a.n-bad.length,a.n),words:[...new Set(bad.map(x=>x.o.h))],long,raw:pc(a.n-a.bad,a.n)}}
+let sample=null,ctl=null;
+const say=x=>$('gs').textContent=x,busy=b=>{$('mk').disabled=b;$('fx').disabled=b||!S.t.trim();$('sp').hidden=!b;for(const i of['lv','by','nm','t'])$(i).disabled=b};
+async function run(first,ok,want){
+ const log=[],from=S.t,max=4;ctl=new AbortController;busy(true);let q=first,err='';
+ const show=()=>$('lg').innerHTML=log.map((d,i)=>`<li class="${d.p>=98?'ok':d.p>=95?'mid':''}"><span>Draft ${i+1}</span><i style="width:${d.p}%"></i><b>${f1(d.p)}</b></li>`).join('');
+ show();$('g').scrollIntoView({block:'nearest'});
+ try{for(let i=0;i<max;i++){
+  say(i?`Rewriting: draft ${i+1} of up to ${max}…`:'Writing the first draft…');
+  const x=await sample(q,{signal:ctl.signal,cache:false,modelTier:'default',onText:({text})=>{$('t').value=text}});
+  if(x.truncated)throw{code:'truncated'};
+  const t=x.text.replace(/\*\*|^#+ /gm,'').trim();if(!t)throw{code:'empty'};
+  const d=rate(t,ok);log.push(d);show();
+  if(d.p>=98&&!d.long.length)break;
+  q=`Edit this text for ${LV[S.lv]} learners of English. Change only what is needed.
+${rules()}${d.words.length?'\n- These words are too difficult. Replace every one with simpler words, or rewrite the sentence without it: '+d.words.join(', ')+'.':''}${d.long.length?'\n- Split these long sentences:\n'+d.long.map(z=>'  '+z.x).join('\n'):''}${ok.size?'\n- Keep these words, because they are being taught: '+[...ok].join(', ')+'.':''}
+- Keep the meaning, a natural style and about ${want} words. Do not add new facts.
+- Give only the edited text, in plain text.
+
+Text:
+${t}`}
+ }catch(e){err=ctl.signal.aborted?'Stopped.':({not_granted:'Permission to use Claude was not given, so nothing was written.',rate_limited:'Your Claude limit was reached. Try again later.',truncated:'The draft was cut off. Try a shorter text.'})[e&&e.code]||'The writing stopped because of an error. Try again.'}
+ const best=log.slice().sort((x,y)=>(y.p-y.long.length*.3)-(x.p-x.long.length*.3))[0];
+ if(best){S.prev=from;S.t=best.t;S.ai=true;for(const w of ok)S.pick[w]='teach'}
+ busy(false);put();
+ const miss=best&&targets().filter(w=>ok.has(look(w).h)&&!best.t.toLowerCase().includes(w.toLowerCase().slice(0,Math.max(3,w.length-2))));
+ say(err+(best?`${err?' ':''}Showing draft ${log.indexOf(best)+1}: ${f1(best.p)}${best.raw<best.p?`, or ${f1(best.raw)} if your new words count as unknown`:''}.${best.p<98?' It is still under 98%. Replace the marked words or try again.':''}${miss&&miss.length?' Not found in the text: '+miss.join(', ')+'.':''} Read it before you use it.`:''))}
+$('g').onsubmit=e=>{e.preventDefault();if(!S.tp.trim()){say('Type a topic first.');return $('tp').focus()}
+ if(!sample)return navigator.clipboard.writeText(newPrompt()).then(()=>say('Prompt copied. Paste it into an AI tool, then paste the new text at the top of this page.'),()=>say('Copying was blocked.'));
+ S.pick={};run(newPrompt(),new Set(targets().flatMap(w=>w.split(/\s+/)).map(w=>look(w).h)),S.ln)};
+$('fx').onclick=()=>run(fixPrompt(A,S.t),new Set(A.W.filter(g=>g.act==='teach').map(g=>g.o.h)),A.n);
+$('sp').onclick=()=>ctl&&ctl.abort();
+$('un').onclick=()=>{const p=S.prev;S.prev=S.t;S.t=p;S.ai=false;put();$('st').textContent='Texts swapped'};
+$('ct').onclick=async()=>{const x=S.t.trim()+(S.ai&&S.note?'\n\nAI use: this text was written with Claude (Anthropic).':'');try{await navigator.clipboard.writeText(x);$('st').textContent='Text copied'}catch(e){$('st').textContent='Copying was blocked. Select the text and copy it.'}};
+$('ai').onchange=()=>{S.note=$('ai').checked;save()};
+for(const i in ids)$(i).addEventListener('input',()=>{S[ids[i]]=$(i).value;save()});
+const mode=()=>{$('mk').textContent=sample?'Write and check':'Copy writing prompt';$('fx').hidden=!sample};mode();
+const put=()=>{for(const i in ids)$(i).value=S[ids[i]];$('ai').checked=S.note;$('t').value=S.t;$('lv').value=S.lv;$('by').value=S.by;$('nm').checked=S.nm;draw()};
+let tm;$('t').oninput=()=>{S.t=$('t').value;S.ai=false;clearTimeout(tm);tm=setTimeout(draw,200)};
+$('lv').onchange=()=>{S.lv=+$('lv').value;S.pick={};draw()};$('by').onchange=()=>{S.by=$('by').value;S.pick={};draw()};$('nm').onchange=()=>{S.nm=$('nm').checked;draw()};
+$('cl').onclick=()=>{S.prev=S.t;S.t='';S.ai=false;S.pick={};put();$('t').focus()};$('ex').onclick=()=>{S.prev=S.t;S.t=EX;S.ai=false;S.pick={};put()};
+const start=d=>{try{Object.assign(S,JSON.parse(localStorage.getItem('eternity-tlc1')||'{}'))}catch(e){}if(d&&d.t!=null)Object.assign(S,d);put()};
+const hot=window.claude?.hot;hot?.snapshot?.(()=>S);hot?.ready?hot.ready(start):start(hot?.data);
+}
+</script></body></html>
