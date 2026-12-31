@@ -279,12 +279,12 @@ const READY=[
    [
     "The bank is ___ to the hotel.",
     [
-     "near",
+     "between",
      "behind",
      "next"
     ],
     2,
-    "We say “next to”. We say “near the hotel” without “to”."
+    "We say “next to the hotel”. “Behind” and “between” do not take “to”."
    ],
    [
     "Visitors can ___ a boat on the river.",
