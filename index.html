@@ -189,7 +189,7 @@ const R={
 const TS='https://tools.alasemai.com/',AS='https://alasemai.com/tools/';
 const groups=[
  {id:'sk',name:'The Four Skills',sub:'Listening, reading, writing and speaking companions, with the Mindset Companion in two editions.'},
- {id:'sw',name:'Speaking and Writing Pathways',sub:'Step-by-step pathways from first ideas to a finished paragraph and a short talk, and coaches for describing graphs, charts and processes.'},
+ {id:'wr',name:'Writing',sub:'All the writing tools in one place: guided pathways from first ideas to a finished text, coaches for charts, processes and exam tasks, and tools for teachers.'},
  {id:'gr',name:'Grammar',sub:'The twelve English tenses, each taught through constructivism: learners state what they believe, build sentences from the rule, practise in five stages and write about their own lives. A test on four of the tenses follows.'},
  {id:'ex',name:'Exam Practice',sub:'Timed practice for placement and exit exams.'},
  {id:'vs',name:'Vocabulary',sub:'Everyday words in four dimensions: meaning, sound, picture and use.'},
@@ -207,7 +207,7 @@ const T=[
  {g:'sk',n:'Reading Companion',who:'Students and teachers',u:TS+'english/reading-companion.html',
   d:'Sixteen short texts in eight units, with 192 questions and the proof in the text for every answer.',
   tg:['Teach one question type at a time, then practise it in the tool.','Ask students to show the line in the text that proves each answer.'],rf:['own','ielts']},
- {g:'sk',n:'Writing Companion',who:'Students and teachers',u:TS+'english/writing-companion.html',
+ {g:'sk',also:'wr',n:'Writing Companion',who:'Students and teachers',u:TS+'english/writing-companion.html',
   d:'Plan it, build it, write it and check it: guided practice for charts, processes and essays, with model answers and checklists.',
   tg:['Work through one model answer together before students write their own.','Students use the checklist before handing in.'],rf:['own','ielts']},
  {g:'sk',n:'Speaking Cards',who:'Students and teachers',u:'speaking-cards/',
@@ -219,23 +219,23 @@ const T=[
  {g:'sk',n:'Mindset Companion: Global Edition',who:'Students and teachers',u:'mindset-companion-global/',
   d:'The same eight unit topics with international texts, such as Living Walls, Why Do We Buy? and the Rise of Board Game Cafés: vocabulary, games and puzzles, reading, grammar and collocations, with teacher notes in Arabic.',
   tg:['Choose this edition for classes outside Oman, or for a change of context.','Teacher notes for each activity are in Arabic.'],rf:['own']},
- {g:'sw',n:'Speak and Write Pathways',who:'Students and teachers',u:'pathways/',
+ {g:'wr',n:'Speak and Write Pathways',who:'Students and teachers',u:'pathways/',
   d:'Six topics, each in six steps: read a model, plan ideas, practise the grammar, write sentence by sentence, check the paragraph, then speak from a cue card with a timer.',
   sx:[['What I Did Last Summer','pathways/#summer'],['Where I See Myself in Ten Years','pathways/#future'],['A Memorable Journey','pathways/#journey'],['A Person I Admire','pathways/#person'],['My Hometown','pathways/#hometown'],['My Favourite Hobby','pathways/#hobby']],
   tg:['Give students one topic link or QR code; work is saved on their phone.','The checker flags common mistakes only; students send you their paragraph for full feedback.','Use the speaking step in class: one minute to prepare, one to two minutes to talk.'],rf:['own','ielts']},
- {g:'sw',n:'My Daily Routine',who:'Students and teachers',u:TS+'english/my-daily-routine.html',
+ {g:'wr',n:'My Daily Routine',who:'Students and teachers',u:TS+'english/my-daily-routine.html',
   d:'Write a paragraph about your day in five small steps: read a model, plan, practise the grammar, write and check.',
   tg:['Ideal for early learners: model the first sentence together.'],rf:['own']},
- {g:'sw',n:'Writing Pathways',who:'Students and teachers',u:'writing-pathways/',
+ {g:'wr',n:'Writing Pathways',who:'Students and teachers',u:'writing-pathways/',
   d:'Nine guided writing lessons: family, a city, emails, a story, a description, essays and a summary.',
   tg:['Each lesson has its own link and QR code; choose the one that matches your unit.','Ask students to bring their checked draft for peer review.'],rf:['own']},
- {g:'sw',n:'Line Graph Coach',who:'Students and teachers',u:'line-graph-coach/',
+ {g:'wr',n:'Line Graph Coach',who:'Students and teachers',u:'line-graph-coach/',
   d:'Describe line graphs step by step: read a two-line graph, practise the language of change, write sentence by sentence with instant feedback on direction, numbers and grammar, then check a full report. Five graphs, nine exercise sets and endless new practice graphs.',
   tg:['Start with the guided graph, which has gaps to complete; the other graphs ask for full sentences.','Use “New graphs” for quick extra practice with the language of change.','Students press “Copy my report” and send it to you for full feedback.'],rf:['inside','ielts']},
- {g:'sw',n:'Bar Chart Coach',who:'Students and teachers',u:'bar-chart-coach/',
+ {g:'wr',n:'Bar Chart Coach',who:'Students and teachers',u:'bar-chart-coach/',
   d:'Describe and compare bar charts step by step: read the chart, practise verbs, comparatives and joining words, write each comparison with instant feedback on numbers and grammar, then check a full report. Five charts, eight exercise sets and endless new practice charts.',
   tg:['Model the overview sentence together before students write alone.','Students press “Copy my report” and send it to you for full feedback.'],rf:['inside','ielts']},
- {g:'sw',n:'Process Writing Coach',who:'Students and teachers',u:'process-writing-coach/',
+ {g:'wr',n:'Process Writing Coach',who:'Students and teachers',u:'process-writing-coach/',
   d:'Describe a process diagram step by step: order the stages, practise the passive, write sentence by sentence with instant feedback, then check a full report. Two tasks: sugar production (guided) and apple juice production (independent).',
   tg:['Start with sugar, which has guided paragraphs; then students write the apple juice report alone.','Show the QR code on the projector to open one task directly.','Students press “Copy my report” and send it to you for full feedback.'],rf:['inside','ielts']},
  {g:'gr',n:'Present Simple',who:'Students and teachers',u:'tenses/present-simple.html',
@@ -281,7 +281,7 @@ const T=[
   d:'Six full timed mock exams for placement and exit exams: reading, listening, grammar and vocabulary, with built-in recordings and a report showing which skills to practise next.',
   sx:[['Version 1',TS+'english/exit-exam-1.html'],['Version 2',TS+'english/exit-exam-2.html'],['Version 3',TS+'english/exit-exam-3.html'],['Version 4',TS+'english/exit-exam-4.html'],['Version 5',TS+'english/exit-exam-5.html'],['Version 6',TS+'english/exit-exam-6.html']],
   tg:['Use one version in class first, then let students practise the others on their phones.','Go through each student\'s report and set the skills it names.'],rf:['own','cam']},
- {g:'ex',n:'Exam Writing Coach',who:'Students',u:'exam-writing-coach/',
+ {g:'ex',also:'wr',n:'Exam Writing Coach',who:'Students',u:'exam-writing-coach/',
   d:'Write a story or an advice email for an exam, one small step at a time: each step asks one question, with sentence starters, Arabic hints and an example on a different topic. Then a quick check of length, capitals, full stops and linking words, and a 20-minute timer to write it again on paper.',
   tg:['Let students build the text step by step in class, then write it again on paper from memory with the timer.','The quick check covers form only; read the final text yourself for meaning and grammar.'],rf:['own']},
  {g:'ex',n:'Exit Exam Mock with Lessons',who:'Students and teachers',u:A+'Vi8TE7vedKQRNxmMbLz4a8',
@@ -299,13 +299,13 @@ const T=[
  {g:'tc',n:'Eternity Assistant',who:'Teachers and early researchers',lock:1,
   d:'Upload a lesson or type a topic and get an interactive lesson tool, adapted to learners\' age, level, setting and the teaching approach you choose.',
   tg:['Choose level, setting and approach before generating; check every item before class.'],rf:['gen']},
- {g:'tc',n:'Writing Pathway Maker',who:'Teachers',lock:1,
+ {g:'tc',also:'wr',n:'Writing Pathway Maker',who:'Teachers',lock:1,
   d:'Type a writing topic and level; AI drafts a five-step guided lesson with a model text, planning questions, language practice, useful words and a checklist, which you edit and try as a student.',
   tg:['Edit the model text so it matches your students\' context before sharing.'],rf:['gen']},
  {g:'tc',n:'Set Maker',who:'Teachers',lock:1,
   d:'Type one topic and get a whole practice set: vocabulary, two reading texts, a listening with recording, two writing tasks, a speaking card and a mini test, with answers checked twice.',
   tg:['Build extra practice for a unit topic; review the answers before class.'],rf:['gen','ielts']},
- {g:'tc',n:'Writing Marker',who:'Teachers',lock:1,
+ {g:'tc',also:'wr',n:'Writing Marker',who:'Teachers',lock:1,
   d:'Add your rubric, the writing question and numbered student texts without names. AI suggests a mark and a reason for each criterion; you change and confirm every mark.',
   tg:['Never enter student names or IDs; add them only after you have your numbered scoresheet.'],rf:['rub','gen']},
  {g:'rs',n:'Eternity Proposal Builder',who:'Researchers and postgraduates',lock:1,
@@ -336,10 +336,10 @@ const card=t=>{const ref=t.rf.map(k=>R[k]).map(r=>`<li>${r[1]?`<a href="${esc(r[
  <details><summary>Teacher Guide</summary><ul>${t.tg.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></details>
  <details><summary>References</summary><ul>${ref}</ul></details>
  <div class="act">${act}</div></article>`};
-const draw=()=>{const s=q.toLowerCase().trim();let n=0;
- $('cat').innerHTML=groups.filter(g=>pick==='all'||g.id===pick).map(g=>{const list=T.filter(t=>t.g===g.id&&(!s||(t.n+' '+t.d+' '+g.name+' '+t.who).toLowerCase().includes(s)));n+=list.length;if(!list.length&&s)return'';
+const draw=()=>{const s=q.toLowerCase().trim();const seen=new Set;
+ $('cat').innerHTML=groups.filter(g=>pick==='all'||g.id===pick).map(g=>{const list=T.filter(t=>(t.g===g.id||t.also===g.id)&&(!s||(t.n+' '+t.d+' '+g.name+' '+t.who).toLowerCase().includes(s)));list.forEach(t=>seen.add(t));if(!list.length&&s)return'';
  return `<section class="sec" id="g-${g.id}"><div class="wrap"><h2>${esc(g.name)}</h2><p class="sub">${esc(g.sub)}</p><div class="grid">${list.map(card).join('')}</div></div></section>`}).join('')||'<section class="sec"><div class="wrap"><p class="none">No tools match your search.</p></div></section>';
- $('count').textContent=`${n} tool${n===1?'':'s'} shown`};
+ const n=seen.size;$('count').textContent=`${n} tool${n===1?'':'s'} shown`};
 $('chips').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;pick=b.dataset.k;chips();draw();$('c-'+pick).focus()});
 $('q').addEventListener('input',e=>{q=e.target.value;draw()});
 const open=id=>{const d=$(id);try{d.showModal()}catch(_){d.setAttribute('open','')}};
